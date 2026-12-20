@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0.0",
+  "gate_id": "H1",
+  "gate_name": "HARD STOP GATE H1 — External Licensed Counsel Legal Sign-Off & Vendor § 312.8(c) Dispatch",
+  "task_slug": "12-19-aha-learning-m1-assembly",
+  "owner_workstream": "W1 (wt-counsel-pack)",
+  "status": "PENDING_COUNSEL_SIGNOFF",
+  "blocks_production_deploy": true,
+  "allows_staging_assembly": true,
+  "enforcement_policy": {
+    "staging": "PERMITTED — Downstream workstreams (W2, W3, W4, W5) may assemble, wire, and run Playwright Sentinel against local/preview staging builds with counsel-locked legal slots explicitly marked PENDING_COUNSEL_SIGNOFF.",
+    "production": "HARD BLOCKED — Production DNS cutover and public release are programmatically halted by W5 check-release-gates.mjs until status == 'APPROVED_BY_COUNSEL', blocks_production_deploy == false, all required_signoffs are complete, and counsel_signoff_record contains verified bar credentials and artifact hashes."
+  },
+  "required_signoffs": {
+    "D-LEGAL-001": {
+      "status": "PENDING",
+      "description": "Written legal ruling on Brighter Bee Academy corporate entity nexus with Ahalearning Inc. (EIN 92-2493977), FTC Amended COPPA (90 FR 16918 / 16 C.F.R. § 312.8(b)-(c)) & NJDPA A5328 scope, and FERPA non-applicability + Y3-Y4 School Official trigger checklist.",
+      "evidence_artifact": null,
+      "signed_at": null
+    },
+    "D-LEGAL-002": {
+      "status": "PENDING",
+      "description": "Written NJ/NY/federal child labor and worker classification ruling for Learning Peers 14-17 student tutors selecting OPTION_A_VOLUNTEER_SCHOLARSHIP, OPTION_B_W2_WORKING_PAPERS, or OPTION_C_CONTRACTOR_18_PLUS.",
+      "selected_option": null,
+      "evidence_artifact": null,
+      "signed_at": null
+    },
+    "D-LEGAL-003": {
+      "status": "PENDING",
+      "description": "Final counsel-authored legal texts replacing all locked slots: privacy_policy (zero 'Advertising partners' § 5.2.6), terms_of_service, vpc_recording_consent_and_ttl (with numeric deletion TTL), refund_policy, photo_release_agreement (/agreements), sawyer_parent_handoff_notice (D-ARCH-001 Mode B), and minor_tutor_eligibility_clause.",
+      "recording_retention_ttl_days": null,
+      "evidence_artifact": null,
+      "signed_at": null
+    },
+    "vendor_312_8c_dispatched": {
+      "status": "PENDING",
+      "description": "Counsel-reviewed compliance and 16 C.F.R. § 312.8(c) written-assurance outreach letters formally dispatched to all 5 vendors (including urgent NJDPA A5328 pixel-disablement demand to Sawyer location_id[]=47110).",
+      "vendors": {
+        "sawyer_for_business": {
+          "dispatched": false,
+          "dispatched_at": null,
+          "ticket_or_case_id": null,
+          "pixel_disablement_confirmed": false,
+          "written_assurance_received": false
+        },
+        "course_pod": {
+          "dispatched": false,
+          "dispatched_at": null,
+          "ticket_or_case_id": null,
+          "recording_ttl_confirmed": false,
+          "written_assurance_received": false
+        },
+        "key_us": {
+          "dispatched": false,
+          "dispatched_at": null,
+          "ticket_or_case_id": null,
+          "written_assurance_received": false
+        },
+        "zeffy": {
+          "dispatched": false,
+          "dispatched_at": null,
+          "ticket_or_case_id": null,
+          "zero_ad_tech_confirmed": false,
+          "written_assurance_received": false
+        },
+        "cloudflare": {
+          "dispatched": false,
+          "dispatched_at": null,
+          "dpa_executed": false,
+          "written_assurance_received": false
+        }
+      }
+    }
+  },
+  "counsel_locked_legal_slots": [
+    "privacy_policy",
+    "terms_of_service",
+    "vpc_recording_consent_and_ttl",
+    "refund_policy",
+    "photo_release_agreement",
+    "sawyer_parent_handoff_notice",
+    "minor_tutor_eligibility_clause"
+  ],
+  "counsel_signoff_record": {
+    "attorney_full_name": null,
+    "law_firm_name": null,
+    "bar_jurisdiction": null,
+    "bar_license_number": null,
+    "board_representative_name": null,
+    "signed_memo_path": null,
+    "signed_memo_sha256": null,
+    "approved_at": null
+  },
+  "unlock_protocol": {
+    "summary": "Only External Licensed US Counsel and an authorized Board Representative of Ahalearning Inc. (e.g., President Lin Chen) may unlock HARD STOP GATE H1. Engineering agents are strictly prohibited from self-approving H1.",
+    "steps": [
+      "1. Transmit aha-learning-5yr/m1-assembly/counsel-pack/01-external-counsel-engagement-brief.md, 02-vendor-coppa-312-8c-outreach-pack.md, 03-live-defect-baseline.json, and Day-1 documents (DOC-01 through DOC-06) to External Licensed US Privacy/Nonprofit Counsel.",
+      "2. Receive Counsel's signed Written Legal Opinion Memorandum (resolving D-LEGAL-001 and D-LEGAL-002) and finalized Markdown/text files for all 7 counsel_locked_legal_slots (D-LEGAL-003 + D-ARCH-001 handoff notice).",
+      "3. Populate finalized counsel texts into aha-learning-5yr/m1-assembly/site/legal/counsel-slots.json and aha-learning-5yr/m1-assembly/lp-rescue/ (configuring D-LEGAL-002 mode switch to the counsel-selected option).",
+      "4. Dispatch all 5 letters in 02-vendor-coppa-312-8c-outreach-pack.md from Info@ahalearninginc.org and record dispatch timestamps and ticket IDs under required_signoffs.vendor_312_8c_dispatched.",
+      "5. Archive the signed legal memorandum PDF/Markdown in Ahalearning Inc.'s compliance vault and compute its SHA-256 digest.",
+      "6. Update aha-learning-5yr/m1-assembly/decisions/decision-register.json so D-LEGAL-001, D-LEGAL-002, and D-LEGAL-003 record status 'APPROVED_BY_COUNSEL' with ruling_payload and signed_at.",
+      "7. Update this file (gates/h1-counsel-signoff.json): mark all 4 required_signoffs items 'APPROVED' / 'DISPATCHED', populate counsel_signoff_record (attorney_full_name, law_firm_name, bar_jurisdiction, bar_license_number, board_representative_name, signed_memo_path, signed_memo_sha256, approved_at), set status to 'APPROVED_BY_COUNSEL', and set blocks_production_deploy to false.",
+      "8. Re-run W5 Playwright Compliance Sentinel (Suites A-F) and check-release-gates.mjs to verify H1 passes before proceeding to H3/H4 production DNS cutover."
+    ]
+  }
+}

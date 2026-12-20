@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "gate_id": "H3",
+  "gate_name": "HARD STOP GATE H3 — Playwright 6-Suite Compliance & Conversion Sentinel Evidence",
+  "task_slug": "12-19-aha-learning-m1-assembly",
+  "owner_workstream": "W5 (wt-compliance-sentinel)",
+  "staging_sentinel_status": "PASS_100_PERCENT",
+  "production_post_cutover_status": "PENDING_H4_DNS_CUTOVER",
+  "blocks_staging_promotion": false,
+  "blocks_production_deploy": false,
+  "transport_mode": "IN_PROCESS_PAGES_DISPATCH_SANDBOX_LOOPBACK_EPERM",
+  "verified_at_utc": "2026-12-20T04:00:41.781Z",
+  "started_at_utc": "2026-12-20T04:00:41.737Z",
+  "site_manifest_sha256": "e6c46bb02590a82ebc28167abc40bfcfd67cc5745ffed7f85d31facf1e44c0a7",
+  "playwright_ci_spec_ref": "aha-learning-5yr/m1-assembly/compliance-sentinel/tests/compliance-sentinel.spec.ts",
+  "github_workflow_ref": "aha-learning-5yr/m1-assembly/compliance-sentinel/.github/workflows/compliance-sentinel.yml",
+  "metrics": {
+    "routes_audited": 16,
+    "assets_audited": 12,
+    "redirects_verified": 6,
+    "api_tests_verified": 5,
+    "schedules_offerings_count": 18,
+    "counsel_slots_count": 7,
+    "ad_tech_requests_detected": 0,
+    "sawyer_iframes_detected": 0,
+    "inline_scripts_detected": 0,
+    "inline_styles_detected": 0,
+    "legal_placeholders_detected": 0,
+    "forbidden_leaks_detected": 0,
+    "internal_http_errors_detected": 0,
+    "passed_assertions": 386,
+    "failed_assertions": 0
+  },
+  "suites": {
+    "Suite A": {
+      "name": "NJDPA A5328 Zero-Ad-Tech & Strict CSP",
+      "passed": 108,
+      "failed": 0,
+      "failures": []
+    },
+    "Suite B": {
+      "name": "SEO & Brand Metadata Hygiene",
+      "passed": 97,
+      "failed": 0,
+      "failures": []
+    },
+    "Suite C": {
+      "name": "Zero Legal Placeholders & /agreements Availability",
+      "passed": 30,
+      "failed": 0,
+      "failures": []
+    },
+    "Suite D": {
+      "name": "Link Integrity, Zero 404 & Info-Leak Guard",
+      "passed": 120,
+      "failed": 0,
+      "failures": []
+    },
+    "Suite E": {
+      "name": "Core Conversion & Multi-Rail Payment Smoke",
+      "passed": 12,
+      "failed": 0,
+      "failures": []
+    },
+    "Suite F": {
+      "name": "Redirects (301), Edge Security Headers & /api/receipt API",
+      "passed": 19,
+      "failed": 0,
+      "failures": []
+    }
+  },
+  "audited_routes": [
+    "/",
+    "/about",
+    "/programs",
+    "/register",
+    "/math",
+    "/english",
+    "/chinese",
+    "/chinese-storytime",
+    "/chinese-special-events",
+    "/donate",
+    "/payment",
+    "/learning-peers",
+    "/brighter-bee-register",
+    "/agreements",
+    "/privacy-policy",
+    "/terms"
+  ],
+  "post_cutover_verification_requirements": {
+    "status": "PENDING_H4_DNS_CUTOVER",
+    "t_plus_1h_command": "cd aha-learning-5yr/m1-assembly/compliance-sentinel && SENTINEL_MODE=production BASE_URL=https://ahalearninginc.org RECORD_HAR=1 npx playwright test",
+    "required_artifacts": [
+      "Zero-ad-tech HAR archive (njdpa-zero-adtech-audit.har) across ahalearninginc.org",
+      "Playwright HTML & JSON report confirming 100% pass across Suites A–F on live DNS",
+      "Live $1 Zeffy 501(c)(3) donation receipt & /payment structured receipt smoke proof"
+    ]
+  }
+}

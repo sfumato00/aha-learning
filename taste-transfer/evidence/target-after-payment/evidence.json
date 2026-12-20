@@ -1,0 +1,2617 @@
+{
+  "schema": "website-taste-transfer.evidence.v1",
+  "sourceUrl": "local://site/payment.html",
+  "transportUsed": "route",
+  "capturedAt": "2026-12-20T03:11:22.173Z",
+  "viewports": {
+    "1440x900": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-1440x900-full.png",
+        "fold": "viewport-1440x900-fold.png",
+        "clip": null
+      },
+      "title": "Tuition Payment & 30-Second Receipt Portal | Aha Learning Inc.",
+      "bodyCanvasHex": "#FFFFFF",
+      "bodyInkHex": "#183F34",
+      "bodyFontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 26,
+            "sampleSelectors": [
+              "body",
+              "header.site-header",
+              "div.alert-box",
+              "section#payment-rails.section"
+            ]
+          },
+          {
+            "hex": "#F6F8F5",
+            "raw": "rgb(246, 248, 245)",
+            "count": 12,
+            "sampleSelectors": [
+              "code",
+              "span.badge",
+              "th"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 4,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "section.hero",
+              "button#copy-zelle-btn.btn.btn-primary",
+              "button#receipt-submit-btn.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#EEF5F1",
+            "raw": "rgb(238, 245, 241)",
+            "count": 4,
+            "sampleSelectors": [
+              "span.badge.badge-ok",
+              "p#copy-zelle-feedback.badge.badge-ok"
+            ]
+          },
+          {
+            "hex": "#FDF9EC",
+            "raw": "rgb(253, 249, 236)",
+            "count": 2,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.btn.btn-gold",
+              "button#qb-download-csv.btn.btn-gold"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.12)",
+            "raw": "rgba(255, 255, 255, 0.12)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-ok"
+            ]
+          },
+          {
+            "hex": "#E9C756 (a=0.16)",
+            "raw": "rgba(233, 199, 86, 0.16)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#F4F6F3",
+            "raw": "rgb(244, 246, 243)",
+            "count": 1,
+            "sampleSelectors": [
+              "footer.site-footer"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 41,
+            "sampleSelectors": [
+              "span.brand-name",
+              "a",
+              "a.is-active",
+              "strong"
+            ]
+          },
+          {
+            "hex": "#183F34",
+            "raw": "rgb(24, 63, 52)",
+            "count": 28,
+            "sampleSelectors": [
+              "body",
+              "div.alert-box",
+              "dt",
+              "strong"
+            ]
+          },
+          {
+            "hex": "#526058",
+            "raw": "rgb(82, 96, 88)",
+            "count": 15,
+            "sampleSelectors": [
+              "span.brand-sub",
+              "p",
+              "dd"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 8,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "span.badge.badge-ok",
+              "h1",
+              "strong"
+            ]
+          },
+          {
+            "hex": "#6B5208",
+            "raw": "rgb(107, 82, 8)",
+            "count": 2,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.92)",
+            "raw": "rgba(255, 255, 255, 0.92)",
+            "count": 1,
+            "sampleSelectors": [
+              "p"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#DFE5DF",
+            "raw": "rgb(223, 229, 223)",
+            "count": 28,
+            "sampleSelectors": [
+              "header.site-header",
+              "div.alert-box",
+              "code",
+              "article.card"
+            ]
+          },
+          {
+            "hex": "#C8D2C8",
+            "raw": "rgb(200, 210, 200)",
+            "count": 12,
+            "sampleSelectors": [
+              "input#parentName",
+              "input#studentName",
+              "select#program",
+              "input#term"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 8,
+            "sampleSelectors": [
+              "a.is-active",
+              "a.btn.btn-primary",
+              "button#copy-zelle-btn.btn.btn-primary",
+              "a.btn.btn-outline"
+            ]
+          },
+          {
+            "hex": "#BFD6C7",
+            "raw": "rgb(191, 214, 199)",
+            "count": 4,
+            "sampleSelectors": [
+              "span.badge.badge-ok",
+              "p#copy-zelle-feedback.badge.badge-ok"
+            ]
+          },
+          {
+            "hex": "#E4CF86",
+            "raw": "rgb(228, 207, 134)",
+            "count": 2,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.btn.btn-gold",
+              "button#qb-download-csv.btn.btn-gold"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.26)",
+            "raw": "rgba(255, 255, 255, 0.26)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-ok"
+            ]
+          },
+          {
+            "hex": "#E9C756 (a=0.5)",
+            "raw": "rgba(233, 199, 86, 0.5)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "brand",
+          "selector": "a.brand",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "18.4px",
+          "fontWeight": "800",
+          "lineHeight": "29.808px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 90,
+            "y": 23,
+            "width": 163,
+            "height": 36
+          },
+          "estimatedLines": 1,
+          "charCount": 36,
+          "textSnippet": "Aha Learning Wonder. Create. Uplift."
+        },
+        {
+          "role": "brand",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "600",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "6px 0px 6px 0px",
+          "borderLeft": "none",
+          "borderBottom": "2px solid null",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 637,
+            "y": 22,
+            "width": 42,
+            "height": 38
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        },
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "54px",
+          "fontWeight": "800",
+          "lineHeight": "58.32px",
+          "letterSpacing": "-0.81px",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 190,
+            "width": 571,
+            "height": 117
+          },
+          "estimatedLines": 2,
+          "charCount": 42,
+          "textSnippet": "Tuition Payment & 30-Second Receipt Portal"
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "40px",
+          "fontWeight": "800",
+          "lineHeight": "46px",
+          "letterSpacing": "-0.6px",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 792,
+            "width": 1180,
+            "height": 92
+          },
+          "estimatedLines": 2,
+          "charCount": 55,
+          "textSnippet": "Step 1: Choose Your Tuition Payment Rail (第一步：选择学费支付通道)"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "800",
+          "lineHeight": "27.28px",
+          "letterSpacing": "-0.33px",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 157,
+            "y": 974,
+            "width": 523,
+            "height": 27
+          },
+          "estimatedLines": 1,
+          "charCount": 22,
+          "textSnippet": "Zelle (USD · Zero Fee)"
+        },
+        {
+          "role": "p",
+          "selector": "p",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "28.05px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF (a=0.92)",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 325,
+            "width": 529,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 22,
+          "textSnippet": "多通道学费支付与 30 秒结构化收据登记门户"
+        },
+        {
+          "role": "p",
+          "selector": "p#copy-zelle-feedback.badge.badge-ok",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "11.52px",
+          "fontWeight": "700",
+          "lineHeight": "18.6624px",
+          "letterSpacing": "0.9216px",
+          "textTransform": "uppercase",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#EEF5F1",
+          "padding": "4px 10.4px 4px 10.4px",
+          "borderLeft": "1px solid #BFD6C7",
+          "borderBottom": "1px solid #BFD6C7",
+          "borderRadius": "6px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 157,
+            "y": 1315,
+            "width": 23,
+            "height": 10
+          },
+          "estimatedLines": 1,
+          "charCount": 0,
+          "textSnippet": ""
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "600",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "6px 0px 6px 0px",
+          "borderLeft": "none",
+          "borderBottom": "2px solid null",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 637,
+            "y": 22,
+            "width": 42,
+            "height": 38
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a.is-active",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "6px 0px 6px 0px",
+          "borderLeft": "none",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1003,
+            "y": 22,
+            "width": 63,
+            "height": 38
+          },
+          "estimatedLines": 1,
+          "charCount": 7,
+          "textSnippet": "Payment"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "11px 22px 11px 22px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1168,
+            "y": 19,
+            "width": 182,
+            "height": 44
+          },
+          "estimatedLines": 1,
+          "charCount": 18,
+          "textSnippet": "Explore & Register"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "11px 22px 11px 22px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1168,
+            "y": 19,
+            "width": 182,
+            "height": 44
+          },
+          "estimatedLines": 1,
+          "charCount": 18,
+          "textSnippet": "Explore & Register"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#copy-zelle-btn.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 157,
+            "y": 1253,
+            "width": 254,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Copy Zelle Email (复制邮箱)"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-outline",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 424,
+            "y": 1253,
+            "width": 208,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 20,
+          "textSnippet": "Submit Zelle Receipt"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-gold",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": "#E9C756",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #E9C756",
+          "borderBottom": "2px solid #E9C756",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 759,
+            "y": 1240,
+            "width": 367,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 33,
+          "textSnippet": "Open key.us RMB Portal (打开人民币收款页)"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#receipt-submit-btn.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 157,
+            "y": 2826,
+            "width": 353,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 33,
+          "textSnippet": "Submit 30-Second Receipt (提交收据登记)"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#qb-download-csv.btn.btn-gold",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#E9C756",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #E9C756",
+          "borderBottom": "2px solid #E9C756",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 157,
+            "y": 3497,
+            "width": 546,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 57,
+          "textSnippet": "Download QuickBooks Online Plus CSV (一键下载 QuickBooks CSV)"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "12.48px",
+          "fontWeight": "700",
+          "lineHeight": "20.2176px",
+          "letterSpacing": "1.248px",
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#F6F8F5",
+          "padding": "12.8px 16px 12.8px 16px",
+          "borderLeft": "none",
+          "borderBottom": "1px solid #DFE5DF",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 158,
+            "y": 3322,
+            "width": 155,
+            "height": 46
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Receipt ID"
+        },
+        {
+          "role": "footer-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "14.56px",
+          "fontWeight": "400",
+          "lineHeight": "23.296px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 188,
+            "y": 3768,
+            "width": 159,
+            "height": 16
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Info@ahalearninginc.org"
+        },
+        {
+          "role": "code",
+          "selector": "code",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+          "fontSize": "13.0848px",
+          "fontWeight": "400",
+          "lineHeight": "21.1974px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#F6F8F5",
+          "padding": "1.83187px 5.49562px 1.83187px 5.49562px",
+          "borderLeft": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "borderRadius": "5px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 185,
+            "y": 588,
+            "width": 257,
+            "height": 21
+          },
+          "estimatedLines": 1,
+          "charCount": 31,
+          "textSnippet": "gates/h2-financial-binding.json"
+        }
+      ],
+      "fonts": {
+        "loadedWebfonts": [],
+        "hasOsLockedFonts": false,
+        "portabilityRisk": "low",
+        "stacks": [
+          {
+            "declared": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+            "roles": [
+              "body",
+              "brand",
+              "h1",
+              "h2",
+              "h3",
+              "p",
+              "nav-link",
+              "button-cta",
+              "table-th",
+              "footer-link"
+            ],
+            "resolvedFamily": "Arial",
+            "resolutionSource": "local-os",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          },
+          {
+            "declared": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+            "roles": [
+              "code"
+            ],
+            "resolvedFamily": "ui-monospace",
+            "resolutionSource": "generic-fallback",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          }
+        ]
+      },
+      "landmarks": [
+        {
+          "selector": "header.site-header",
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 83
+          }
+        },
+        {
+          "selector": "nav#primary-nav.site-nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "25.6px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 637,
+            "y": 19,
+            "width": 713,
+            "height": 44
+          }
+        },
+        {
+          "selector": "main.main-content",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 83,
+            "width": 1440,
+            "height": 3585
+          }
+        },
+        {
+          "selector": "section.hero",
+          "display": "block",
+          "position": "relative",
+          "maxWidth": "none",
+          "padding": "68px 0px 68px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 83,
+            "width": 1440,
+            "height": 615
+          }
+        },
+        {
+          "selector": "section#payment-rails.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "93.6px 0px 93.6px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 698,
+            "width": 1440,
+            "height": 1181
+          }
+        },
+        {
+          "selector": "article.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 130,
+            "y": 906,
+            "width": 578,
+            "height": 474
+          }
+        },
+        {
+          "selector": "article.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 732,
+            "y": 906,
+            "width": 578,
+            "height": 474
+          }
+        },
+        {
+          "selector": "article.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 130,
+            "y": 1404,
+            "width": 578,
+            "height": 382
+          }
+        },
+        {
+          "selector": "article.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 732,
+            "y": 1404,
+            "width": 578,
+            "height": 382
+          }
+        },
+        {
+          "selector": "section#receipt-portal.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "93.6px 0px 93.6px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 1880,
+            "width": 1440,
+            "height": 1117
+          }
+        },
+        {
+          "selector": "section.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "93.6px 0px 93.6px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 2997,
+            "width": 1440,
+            "height": 672
+          }
+        },
+        {
+          "selector": "footer.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 0px 40px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3668,
+            "width": 1440,
+            "height": 238
+          }
+        }
+      ],
+      "layoutWrappers": [
+        {
+          "selector": "div.container.nav-inner",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "1260px",
+          "padding": "14.4px 0px 14.4px 0px",
+          "marginBottom": "0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 90,
+            "y": 0,
+            "width": 1260,
+            "height": 82
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1260px",
+          "padding": "0px 40px 0px 40px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 90,
+            "y": 151,
+            "width": 1260,
+            "height": 479
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1260px",
+          "padding": "0px 40px 0px 40px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 90,
+            "y": 792,
+            "width": 1260,
+            "height": 994
+          }
+        },
+        {
+          "selector": "div.card-grid.card-grid-2",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "24px",
+          "gridTemplateColumns": "578px 578px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 130,
+            "y": 906,
+            "width": 1180,
+            "height": 880
+          }
+        },
+        {
+          "selector": "div.modal-actions",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 157,
+            "y": 1253,
+            "width": 523,
+            "height": 50
+          }
+        },
+        {
+          "selector": "div.modal-actions",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 759,
+            "y": 1240,
+            "width": 523,
+            "height": 112
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1260px",
+          "padding": "0px 40px 0px 40px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 90,
+            "y": 1973,
+            "width": 1260,
+            "height": 930
+          }
+        },
+        {
+          "selector": "div.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 130,
+            "y": 1973,
+            "width": 1180,
+            "height": 930
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1260px",
+          "padding": "0px 40px 0px 40px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 90,
+            "y": 3090,
+            "width": 1260,
+            "height": 484
+          }
+        },
+        {
+          "selector": "div#receipt-confirmation.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 130,
+            "y": 3090,
+            "width": 1180,
+            "height": 55
+          }
+        },
+        {
+          "selector": "div#qb-export-panel.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 130,
+            "y": 3145,
+            "width": 1180,
+            "height": 430
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1260px",
+          "padding": "0px 40px 0px 40px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 90,
+            "y": 3725,
+            "width": 1260,
+            "height": 141
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": false,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [
+          {
+            "selector": "a.btn.btn-primary",
+            "borderRadius": "12px"
+          },
+          {
+            "selector": "span.badge.badge-ok",
+            "borderRadius": "6px"
+          },
+          {
+            "selector": "span.badge.badge-gold",
+            "borderRadius": "6px"
+          },
+          {
+            "selector": "div.alert-box",
+            "borderRadius": "12px"
+          },
+          {
+            "selector": "code",
+            "borderRadius": "5px"
+          },
+          {
+            "selector": "article.card",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "span.badge.badge-ok",
+            "borderRadius": "6px"
+          },
+          {
+            "selector": "code",
+            "borderRadius": "5px"
+          }
+        ],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    },
+    "375x812": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-375x812-full.png",
+        "fold": "viewport-375x812-fold.png",
+        "clip": null
+      },
+      "title": "Tuition Payment & 30-Second Receipt Portal | Aha Learning Inc.",
+      "bodyCanvasHex": "#FFFFFF",
+      "bodyInkHex": "#183F34",
+      "bodyFontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 27,
+            "sampleSelectors": [
+              "body",
+              "header.site-header",
+              "button.nav-toggle",
+              "div.alert-box"
+            ]
+          },
+          {
+            "hex": "#F6F8F5",
+            "raw": "rgb(246, 248, 245)",
+            "count": 12,
+            "sampleSelectors": [
+              "code",
+              "span.badge",
+              "th"
+            ]
+          },
+          {
+            "hex": "#EEF5F1",
+            "raw": "rgb(238, 245, 241)",
+            "count": 4,
+            "sampleSelectors": [
+              "span.badge.badge-ok",
+              "p#copy-zelle-feedback.badge.badge-ok"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 3,
+            "sampleSelectors": [
+              "section.hero",
+              "button#copy-zelle-btn.btn.btn-primary",
+              "button#receipt-submit-btn.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#FDF9EC",
+            "raw": "rgb(253, 249, 236)",
+            "count": 2,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.btn.btn-gold",
+              "button#qb-download-csv.btn.btn-gold"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.12)",
+            "raw": "rgba(255, 255, 255, 0.12)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-ok"
+            ]
+          },
+          {
+            "hex": "#E9C756 (a=0.16)",
+            "raw": "rgba(233, 199, 86, 0.16)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#F4F6F3",
+            "raw": "rgb(244, 246, 243)",
+            "count": 1,
+            "sampleSelectors": [
+              "footer.site-footer"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 36,
+            "sampleSelectors": [
+              "span.brand-name",
+              "button.nav-toggle",
+              "strong",
+              "code"
+            ]
+          },
+          {
+            "hex": "#183F34",
+            "raw": "rgb(24, 63, 52)",
+            "count": 28,
+            "sampleSelectors": [
+              "body",
+              "div.alert-box",
+              "dt",
+              "strong"
+            ]
+          },
+          {
+            "hex": "#526058",
+            "raw": "rgb(82, 96, 88)",
+            "count": 15,
+            "sampleSelectors": [
+              "span.brand-sub",
+              "p",
+              "dd"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 7,
+            "sampleSelectors": [
+              "span.badge.badge-ok",
+              "h1",
+              "strong",
+              "button#copy-zelle-btn.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#6B5208",
+            "raw": "rgb(107, 82, 8)",
+            "count": 2,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.92)",
+            "raw": "rgba(255, 255, 255, 0.92)",
+            "count": 1,
+            "sampleSelectors": [
+              "p"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#DFE5DF",
+            "raw": "rgb(223, 229, 223)",
+            "count": 29,
+            "sampleSelectors": [
+              "header.site-header",
+              "button.nav-toggle",
+              "div.alert-box",
+              "code"
+            ]
+          },
+          {
+            "hex": "#C8D2C8",
+            "raw": "rgb(200, 210, 200)",
+            "count": 12,
+            "sampleSelectors": [
+              "input#parentName",
+              "input#studentName",
+              "select#program",
+              "input#term"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 6,
+            "sampleSelectors": [
+              "button#copy-zelle-btn.btn.btn-primary",
+              "a.btn.btn-outline",
+              "button#receipt-submit-btn.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#BFD6C7",
+            "raw": "rgb(191, 214, 199)",
+            "count": 4,
+            "sampleSelectors": [
+              "span.badge.badge-ok",
+              "p#copy-zelle-feedback.badge.badge-ok"
+            ]
+          },
+          {
+            "hex": "#E4CF86",
+            "raw": "rgb(228, 207, 134)",
+            "count": 2,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.btn.btn-gold",
+              "button#qb-download-csv.btn.btn-gold"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.26)",
+            "raw": "rgba(255, 255, 255, 0.26)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-ok"
+            ]
+          },
+          {
+            "hex": "#E9C756 (a=0.5)",
+            "raw": "rgba(233, 199, 86, 0.5)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.badge.badge-gold"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "brand",
+          "selector": "a.brand",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "18.4px",
+          "fontWeight": "800",
+          "lineHeight": "29.808px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 0,
+            "y": 23,
+            "width": 163,
+            "height": 36
+          },
+          "estimatedLines": 1,
+          "charCount": 36,
+          "textSnippet": "Aha Learning Wonder. Create. Uplift."
+        },
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "34px",
+          "fontWeight": "800",
+          "lineHeight": "36.72px",
+          "letterSpacing": "-0.51px",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 228,
+            "width": 335,
+            "height": 110
+          },
+          "estimatedLines": 3,
+          "charCount": 42,
+          "textSnippet": "Tuition Payment & 30-Second Receipt Portal"
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "28px",
+          "fontWeight": "800",
+          "lineHeight": "32.2px",
+          "letterSpacing": "-0.42px",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 1024,
+            "width": 335,
+            "height": 97
+          },
+          "estimatedLines": 3,
+          "charCount": 55,
+          "textSnippet": "Step 1: Choose Your Tuition Payment Rail (第一步：选择学费支付通道)"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "19.2px",
+          "fontWeight": "800",
+          "lineHeight": "23.808px",
+          "letterSpacing": "-0.288px",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 47,
+            "y": 1204,
+            "width": 280,
+            "height": 24
+          },
+          "estimatedLines": 1,
+          "charCount": 22,
+          "textSnippet": "Zelle (USD · Zero Fee)"
+        },
+        {
+          "role": "p",
+          "selector": "p",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "28.05px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF (a=0.92)",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 356,
+            "width": 335,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 22,
+          "textSnippet": "多通道学费支付与 30 秒结构化收据登记门户"
+        },
+        {
+          "role": "p",
+          "selector": "p#copy-zelle-feedback.badge.badge-ok",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "11.52px",
+          "fontWeight": "700",
+          "lineHeight": "18.6624px",
+          "letterSpacing": "0.9216px",
+          "textTransform": "uppercase",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#EEF5F1",
+          "padding": "4px 10.4px 4px 10.4px",
+          "borderLeft": "1px solid #BFD6C7",
+          "borderBottom": "1px solid #BFD6C7",
+          "borderRadius": "6px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 47,
+            "y": 1701,
+            "width": 23,
+            "height": 10
+          },
+          "estimatedLines": 1,
+          "charCount": 0,
+          "textSnippet": ""
+        },
+        {
+          "role": "button-cta",
+          "selector": "button.nav-toggle",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "14.08px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#FFFFFF",
+          "padding": "8px 14.4px 8px 14.4px",
+          "borderLeft": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "borderRadius": "8px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 307,
+            "y": 19,
+            "width": 68,
+            "height": 44
+          },
+          "estimatedLines": 2,
+          "charCount": 4,
+          "textSnippet": "Menu"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#copy-zelle-btn.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 47,
+            "y": 1577,
+            "width": 254,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Copy Zelle Email (复制邮箱)"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-outline",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 47,
+            "y": 1639,
+            "width": 208,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 20,
+          "textSnippet": "Submit Zelle Receipt"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-gold",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#123F32",
+          "backgroundColor": "#E9C756",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #E9C756",
+          "borderBottom": "2px solid #E9C756",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 47,
+            "y": 2233,
+            "width": 280,
+            "height": 68
+          },
+          "estimatedLines": 2,
+          "charCount": 33,
+          "textSnippet": "Open key.us RMB Portal (打开人民币收款页)"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#receipt-submit-btn.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 47,
+            "y": 5290,
+            "width": 280,
+            "height": 68
+          },
+          "estimatedLines": 2,
+          "charCount": 33,
+          "textSnippet": "Submit 30-Second Receipt (提交收据登记)"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#qb-download-csv.btn.btn-gold",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#E9C756",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #E9C756",
+          "borderBottom": "2px solid #E9C756",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 47,
+            "y": 6106,
+            "width": 280,
+            "height": 86
+          },
+          "estimatedLines": 3,
+          "charCount": 57,
+          "textSnippet": "Download QuickBooks Online Plus CSV (一键下载 QuickBooks CSV)"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "12.48px",
+          "fontWeight": "700",
+          "lineHeight": "20.2176px",
+          "letterSpacing": "1.248px",
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#F6F8F5",
+          "padding": "12.8px 16px 12.8px 16px",
+          "borderLeft": "none",
+          "borderBottom": "1px solid #DFE5DF",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 48,
+            "y": 5868,
+            "width": 95,
+            "height": 67
+          },
+          "estimatedLines": 2,
+          "charCount": 10,
+          "textSnippet": "Receipt ID"
+        },
+        {
+          "role": "footer-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+          "fontSize": "14.56px",
+          "fontWeight": "400",
+          "lineHeight": "23.296px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "3px",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 78,
+            "y": 6425,
+            "width": 159,
+            "height": 16
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Info@ahalearninginc.org"
+        },
+        {
+          "role": "code",
+          "selector": "code",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+          "fontSize": "13.0848px",
+          "fontWeight": "400",
+          "lineHeight": "21.1974px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#F6F8F5",
+          "padding": "1.83187px 5.49562px 1.83187px 5.49562px",
+          "borderLeft": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "borderRadius": "5px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 46,
+            "y": 777,
+            "width": 243,
+            "height": 45
+          },
+          "estimatedLines": 2,
+          "charCount": 31,
+          "textSnippet": "gates/h2-financial-binding.json"
+        }
+      ],
+      "fonts": {
+        "loadedWebfonts": [],
+        "hasOsLockedFonts": false,
+        "portabilityRisk": "low",
+        "stacks": [
+          {
+            "declared": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+            "roles": [
+              "body",
+              "brand",
+              "h1",
+              "h2",
+              "h3",
+              "p",
+              "button-cta",
+              "table-th",
+              "footer-link"
+            ],
+            "resolvedFamily": "Arial",
+            "resolutionSource": "local-os",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          },
+          {
+            "declared": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+            "roles": [
+              "code"
+            ],
+            "resolvedFamily": "ui-monospace",
+            "resolutionSource": "generic-fallback",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          }
+        ]
+      },
+      "landmarks": [
+        {
+          "selector": "header.site-header",
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 375,
+            "height": 83
+          }
+        },
+        {
+          "selector": "main.main-content",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 83,
+            "width": 375,
+            "height": 6196
+          }
+        },
+        {
+          "selector": "section.hero",
+          "display": "block",
+          "position": "relative",
+          "maxWidth": "none",
+          "padding": "48px 0px 48px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 83,
+            "width": 375,
+            "height": 881
+          }
+        },
+        {
+          "selector": "section#payment-rails.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "60px 0px 60px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 964,
+            "width": 375,
+            "height": 2499
+          }
+        },
+        {
+          "selector": "article.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 1136,
+            "width": 335,
+            "height": 602
+          }
+        },
+        {
+          "selector": "article.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 1763,
+            "width": 335,
+            "height": 628
+          }
+        },
+        {
+          "selector": "article.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 2414,
+            "width": 335,
+            "height": 492
+          }
+        },
+        {
+          "selector": "article.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 2930,
+            "width": 335,
+            "height": 474
+          }
+        },
+        {
+          "selector": "section#receipt-portal.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "60px 0px 60px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3464,
+            "width": 375,
+            "height": 1982
+          }
+        },
+        {
+          "selector": "section.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "60px 0px 60px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 5446,
+            "width": 375,
+            "height": 834
+          }
+        },
+        {
+          "selector": "footer.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 0px 40px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 6279,
+            "width": 375,
+            "height": 331
+          }
+        }
+      ],
+      "layoutWrappers": [
+        {
+          "selector": "div.container.nav-inner",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "1220px",
+          "padding": "14.4px 0px 14.4px 0px",
+          "marginBottom": "0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 375,
+            "height": 82
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1220px",
+          "padding": "0px 20px 0px 20px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 131,
+            "width": 375,
+            "height": 785
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1220px",
+          "padding": "0px 20px 0px 20px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 375,
+            "height": 2379
+          }
+        },
+        {
+          "selector": "div.card-grid.card-grid-2",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "24px",
+          "gridTemplateColumns": "335px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 1136,
+            "width": 335,
+            "height": 2267
+          }
+        },
+        {
+          "selector": "div.modal-actions",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 47,
+            "y": 1577,
+            "width": 280,
+            "height": 112
+          }
+        },
+        {
+          "selector": "div.modal-actions",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 47,
+            "y": 2233,
+            "width": 280,
+            "height": 130
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1220px",
+          "padding": "0px 20px 0px 20px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3524,
+            "width": 375,
+            "height": 1862
+          }
+        },
+        {
+          "selector": "div.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 3524,
+            "width": 335,
+            "height": 1862
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1220px",
+          "padding": "0px 20px 0px 20px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 5506,
+            "width": 375,
+            "height": 714
+          }
+        },
+        {
+          "selector": "div#receipt-confirmation.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 5506,
+            "width": 335,
+            "height": 55
+          }
+        },
+        {
+          "selector": "div#qb-export-panel.card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "26.4px 26.4px 26.4px 26.4px",
+          "marginBottom": "0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 5560,
+            "width": 335,
+            "height": 659
+          }
+        },
+        {
+          "selector": "div.container",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "1220px",
+          "padding": "0px 20px 0px 20px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 6336,
+            "width": 375,
+            "height": 234
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": false,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [
+          {
+            "selector": "button.nav-toggle",
+            "borderRadius": "8px"
+          },
+          {
+            "selector": "span.badge.badge-ok",
+            "borderRadius": "6px"
+          },
+          {
+            "selector": "span.badge.badge-gold",
+            "borderRadius": "6px"
+          },
+          {
+            "selector": "div.alert-box",
+            "borderRadius": "12px"
+          },
+          {
+            "selector": "code",
+            "borderRadius": "5px"
+          },
+          {
+            "selector": "article.card",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "span.badge.badge-ok",
+            "borderRadius": "6px"
+          },
+          {
+            "selector": "code",
+            "borderRadius": "5px"
+          }
+        ],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    }
+  },
+  "interactions": null,
+  "reducedMotion": null,
+  "screenshots": [
+    "viewport-1440x900-full.png",
+    "viewport-1440x900-fold.png",
+    "viewport-375x812-full.png",
+    "viewport-375x812-fold.png"
+  ]
+}

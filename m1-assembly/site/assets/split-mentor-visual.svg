@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="Mentorship and community education illustration">
+  <rect width="720" height="480" fill="#EBF0EA"/>
+  <!-- Clean flat botanical & mentorship geometry (zero gradients, zero shadows) -->
+  <circle cx="170" cy="135" r="120" fill="#DFE7DF"/>
+  <circle cx="565" cy="365" r="145" fill="#DCE5DC"/>
+  <!-- Mentor + Learner collaborative studio frame -->
+  <rect x="88" y="76" width="544" height="328" rx="18" fill="#FFFFFF" stroke="#DFE5DF" stroke-width="2"/>
+  <!-- Left card: Guided Session -->
+  <rect x="122" y="112" width="224" height="256" rx="14" fill="#F6F8F5" stroke="#DFE5DF" stroke-width="1.5"/>
+  <circle cx="182" cy="176" r="32" fill="#123F32"/>
+  <circle cx="242" cy="176" r="24" fill="#E9C756"/>
+  <rect x="148" y="232" width="172" height="12" rx="6" fill="#123F32"/>
+  <rect x="148" y="256" width="136" height="10" rx="5" fill="#647069"/>
+  <rect x="148" y="278" width="152" height="10" rx="5" fill="#647069"/>
+  <rect x="148" y="314" width="108" height="30" rx="10" fill="#123F32"/>
+  <rect x="168" y="325" width="68" height="8" rx="4" fill="#FFFFFF"/>
+  <!-- Right card: Four-Pillar Journey -->
+  <rect x="372" y="112" width="226" height="256" rx="14" fill="#123F32"/>
+  <rect x="398" y="140" width="56" height="8" rx="4" fill="#E9C756"/>
+  <rect x="398" y="162" width="164" height="14" rx="7" fill="#FFFFFF"/>
+  <rect x="398" y="186" width="128" height="14" rx="7" fill="#FFFFFF"/>
+  <!-- Step markers 01-04 -->
+  <line x1="398" y1="226" x2="572" y2="226" stroke="#275E4D" stroke-width="1.5"/>
+  <circle cx="408" cy="248" r="6" fill="#E9C756"/>
+  <rect x="426" y="243" width="120" height="10" rx="5" fill="#DFE5DF"/>
+  <circle cx="408" cy="278" r="6" fill="#E9C756"/>
+  <rect x="426" y="273" width="138" height="10" rx="5" fill="#DFE5DF"/>
+  <circle cx="408" cy="308" r="6" fill="#E9C756"/>
+  <rect x="426" y="303" width="104" height="10" rx="5" fill="#DFE5DF"/>
+  <circle cx="408" cy="338" r="6" fill="#E9C756"/>
+  <rect x="426" y="333" width="130" height="10" rx="5" fill="#DFE5DF"/>
+  <!-- Discovery flag accent -->
+  <line x1="596" y1="54" x2="596" y2="112" stroke="#123F32" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="598,56 648,74 598,92" fill="#E9C756"/>
+</svg>

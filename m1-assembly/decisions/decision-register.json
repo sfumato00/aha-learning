@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0.0",
+  "task_slug": "12-19-aha-learning-m1-assembly",
+  "maintained_by": "W1 (wt-counsel-pack)",
+  "last_updated": "2026-12-20T02:25:00Z",
+  "governance_rule": "Any mutation to a D-* contract automatically marks all dependent_workstreams stale and re-locks production release gates H3/H4 until Playwright Compliance Sentinel re-passes 100% green.",
+  "decisions": [
+    {
+      "decision_id": "D-LEGAL-001",
+      "version": "1.0.0-pending",
+      "category": "legal",
+      "title": "Brighter Bee Academy Entity Nexus, FTC Amended COPPA (90 FR 16918), NJDPA A5328 Scope & FERPA Trigger Criteria",
+      "authority": "External Licensed US Privacy & Nonprofit Counsel",
+      "gate_id": "H1",
+      "status": "PENDING_COUNSEL_SIGNOFF",
+      "blocks_production_deploy": true,
+      "allows_staging_assembly": true,
+      "summary": "Determines corporate/legal nexus between Brighter Bee Academy (251 Washington St, Jersey City, NJ) and Ahalearning Inc. (501(c)(3), EIN 92-2493977), defines mandatory FTC COPPA 2026 (§ 312.8(b)/(c)) and NJDPA + A5328 remediation scope, and confirms FERPA non-applicability today plus Y3-Y4 public-school 'School Official' trigger rules.",
+      "counsel_brief_ref": "aha-learning-5yr/m1-assembly/counsel-pack/01-external-counsel-engagement-brief.md#question-1-d-legal-001-brighter-bee-academy-entity-nexus--ftc-amended-coppa-rule-90-fr-16918",
+      "dependent_workstreams": ["W2", "W3", "W4", "W5"],
+      "dependent_worktrees": ["wt-umbrella-web", "wt-sawyer-pay", "wt-lp-rescue", "wt-compliance-sentinel"],
+      "ruling_payload": null,
+      "signed_at": null
+    },
+    {
+      "decision_id": "D-LEGAL-002",
+      "version": "1.0.0-pending",
+      "category": "legal",
+      "title": "Learning Peers 14-17 Minor Student Tutor Labor Classification",
+      "authority": "External Licensed US Employment & Nonprofit Counsel",
+      "gate_id": "H1",
+      "status": "PENDING_COUNSEL_SIGNOFF",
+      "blocks_production_deploy": true,
+      "allows_staging_assembly": true,
+      "summary": "Selects legally compliant NJ/NY/federal classification for Learning Peers student tutors aged 14-17 across three defined options, replacing the live '14+ independent contractor' recruitment claim.",
+      "options": [
+        {
+          "option_id": "OPTION_A_VOLUNTEER_SCHOLARSHIP",
+          "label": "Unpaid 501(c)(3) Community Service Volunteers (14-17) + Verified Service Hours / Bona Fide Scholarship"
+        },
+        {
+          "option_id": "OPTION_B_W2_WORKING_PAPERS",
+          "label": "W-2 Employees (14-17) with Mandatory NJ/NY Working Papers, Statutory Hour/Timezone Caps & Payroll Withholding"
+        },
+        {
+          "option_id": "OPTION_C_CONTRACTOR_18_PLUS",
+          "label": "Hard 18+ Age Floor for Paid Tutors (Checkr + ABC-Test Compliant Onboarding); Ages 14-17 Strictly Unpaid Supervised Volunteers or Paused"
+        }
+      ],
+      "selected_option": null,
+      "staging_safe_default": "OPTION_C_CONTRACTOR_18_PLUS",
+      "counsel_brief_ref": "aha-learning-5yr/m1-assembly/counsel-pack/01-external-counsel-engagement-brief.md#question-4-d-legal-002-14-minor-independent-contractor-labor-classification-learning-peers",
+      "dependent_workstreams": ["W2", "W4", "W5"],
+      "dependent_worktrees": ["wt-umbrella-web", "wt-lp-rescue", "wt-compliance-sentinel"],
+      "ruling_payload": null,
+      "signed_at": null
+    },
+    {
+      "decision_id": "D-LEGAL-003",
+      "version": "1.0.0-pending",
+      "category": "legal",
+      "title": "Counsel-Approved Legal Slot Texts (Privacy Policy, ToS, VPC Recording Consent & TTL, Refund Policy, Photo Release, Sawyer Handoff Copy)",
+      "authority": "External Licensed US Privacy & Nonprofit Counsel",
+      "gate_id": "H1",
+      "status": "PENDING_COUNSEL_SIGNOFF",
+      "blocks_production_deploy": true,
+      "allows_staging_assembly": true,
+      "summary": "Provides finalized, binding counsel-authored texts populating all H1-locked legal slots, permanently removing Privacy Policy § 5.2.6 'Advertising partners' disclosures, '[...]' template brackets on learningpeers.net, and broken /agreements Photo Release.",
+      "required_legal_slots": [
+        "privacy_policy",
+        "terms_of_service",
+        "vpc_recording_consent_and_ttl",
+        "refund_policy",
+        "photo_release_agreement",
+        "sawyer_parent_handoff_notice",
+        "minor_tutor_eligibility_clause"
+      ],
+      "recording_retention_ttl_days": null,
+      "counsel_brief_ref": "aha-learning-5yr/m1-assembly/counsel-pack/01-external-counsel-engagement-brief.md#question-3-d-legal-003-k12-100-live-session-recording-vpc-consent-retentiondeletion-ttl-refund-policy--agreements-photo-release",
+      "dependent_workstreams": ["W2", "W3", "W4", "W5"],
+      "dependent_worktrees": ["wt-umbrella-web", "wt-sawyer-pay", "wt-lp-rescue", "wt-compliance-sentinel"],
+      "ruling_payload": null,
+      "signed_at": null
+    },
+    {
+      "decision_id": "D-ARCH-001",
+      "version": "1.0.0-staging-mode-b",
+      "category": "architecture",
+      "title": "Sawyer NJDPA A5328 Pixel Isolation Mode",
+      "authority": "Chief Architect + External Licensed Counsel",
+      "gate_id": "H1",
+      "status": "STAGING_DEFAULT_MODE_B",
+      "blocks_production_deploy": true,
+      "allows_staging_assembly": true,
+      "active_mode": "MODE_B_NATIVE_ZERO_TRACKER_CARDS_AND_PARENT_HANDOFF",
+      "local_decision_ref": "TD-pack-001",
+      "rationale": "Defaults staging and defense-in-depth architecture to Mode B (native zero-tracker static schedule cards rendered from schedules.json + Parent/Guardian-Only external Sawyer checkout handoff), guaranteeing 0 ad-tech/remarketing network calls on Aha Learning domains even if Sawyer delays or regresses pixel disablement.",
+      "modes": {
+        "MODE_A": {
+          "name": "Vendor-Verified Pixel-Free Sawyer Embed",
+          "requirements": "Written Sawyer assurance confirming permanent removal of GTM and AW-664739890/AW-832588953 across location_id[]=47110 PLUS 100% green Playwright Suite A HAR proof. Not permitted without both written proof and counsel approval."
+        },
+        "MODE_B": {
+          "name": "Native Zero-Tracker Static Schedule Cards + Parent/Guardian-Only Sawyer Handoff (DEFAULT)",
+          "requirements": "Zero raw hisawyer.com iframes on any Aha Learning domain; schedules served from static schedules.json; clicking Register opens counsel-approved Parent/Guardian-Only handoff modal before launching Sawyer checkout in a new tab."
+        }
+      },
+      "dependent_workstreams": ["W3", "W4", "W5"],
+      "dependent_worktrees": ["wt-sawyer-pay", "wt-lp-rescue", "wt-compliance-sentinel"],
+      "ruling_payload": {
+        "staging_default": "MODE_B",
+        "vendor_outreach_letter_ref": "aha-learning-5yr/m1-assembly/counsel-pack/02-vendor-coppa-312-8c-outreach-pack.md#letter-1-sawyer-for-business-urgent-njdpa-a5328-pixel-disablement--16-cfr--3128c-written-assurance"
+      },
+      "signed_at": null
+    },
+    {
+      "decision_id": "D-FIN-001",
+      "version": "1.0.0-pending",
+      "category": "financial",
+      "title": "Official Bank Account, Payment Rail & TechSoup QuickBooks 6-Class Verification",
+      "authority": "President (Lin Chen) & Treasurer / Operations Coordinator",
+      "gate_id": "H2",
+      "status": "PENDING_OWNER_VERIFICATION",
+      "blocks_production_deploy": true,
+      "allows_staging_assembly": true,
+      "summary": "Owner sign-off confirming official FY2023-FY2025 IRS Form 990 PDFs, real-time operating cash balance (>= $75,741 post-M1), verified Zeffy 501(c)(3) payout account, Zelle (ahalearninginc@gmail.com), key.us RMB QR (https://key.us/s/YBeyzzNmba), Sawyer pricing/10% sibling rule, TechSoup QuickBooks Online Plus 6-Class schema, and passing $1 live test transactions.",
+      "verified_rails_target": {
+        "zelle_recipient": "AhaLearning Inc",
+        "zelle_email": "ahalearninginc@gmail.com",
+        "rmb_cross_border_url": "https://key.us/s/YBeyzzNmba",
+        "donation_platform": "Zeffy (0% fee, 501(c)(3) EIN 92-2493977)",
+        "quickbooks_classes": [
+          "01-BrighterBee",
+          "02-OnlineMathEng",
+          "03-JJonline",
+          "04-LearningPeers",
+          "05-UnrestrictedDonations",
+          "06-RestrictedGrants"
+        ]
+      },
+      "dependent_workstreams": ["W3", "W5"],
+      "dependent_worktrees": ["wt-sawyer-pay", "wt-compliance-sentinel"],
+      "ruling_payload": null,
+      "signed_at": null
+    },
+    {
+      "decision_id": "D-OPS-001",
+      "version": "1.0.0-pending",
+      "category": "operations",
+      "title": "Zero-Downtime GoDaddy DNS Cutover Window & Brighter Bee Acuity Parallel-Run Exit Criteria",
+      "authority": "President (Lin Chen) + Operations Coordinator",
+      "gate_id": "H4",
+      "status": "PENDING_OWNER_VERIFICATION",
+      "blocks_production_deploy": true,
+      "allows_staging_assembly": true,
+      "summary": "Authorizes T-48h GoDaddy DNS TTL lowering to 300s, off-peak Sunday 21:00 ET cutover to Cloudflare Pages, 30-day GoDaddy read-only snapshot with verified 5-minute rollback drill, 1Password Nonprofit super-admin handover, and Brighter Bee Acuity cancellation only after 1 full enrollment cohort reconciles 100% on Sawyer.",
+      "cutover_preconditions": [
+        "HARD STOP GATES H1, H2, and H3 signed and green",
+        "GoDaddy DNS TTL lowered to 300s at T-48h with full Zone file exported",
+        "5-minute rollback drill verified",
+        "All domain and SaaS super-admin credentials stored in Ahalearning Inc. 1Password Nonprofit vault",
+        "Brighter Bee Acuity kept read-only/parallel for 1 complete enrollment cohort until 100% order and 10% sibling discount reconciliation"
+      ],
+      "dependent_workstreams": ["W5"],
+      "dependent_worktrees": ["wt-compliance-sentinel"],
+      "ruling_payload": null,
+      "signed_at": null
+    }
+  ],
+  "cascade_invalidation_rules": [
+    {
+      "trigger_decision": "D-LEGAL-001",
+      "invalidates_workstreams": ["W2", "W3", "W4", "W5"],
+      "relocks_gates": ["H1", "H3", "H4"]
+    },
+    {
+      "trigger_decision": "D-LEGAL-002",
+      "invalidates_workstreams": ["W2", "W4", "W5"],
+      "relocks_gates": ["H1", "H3", "H4"]
+    },
+    {
+      "trigger_decision": "D-LEGAL-003",
+      "invalidates_workstreams": ["W2", "W3", "W4", "W5"],
+      "relocks_gates": ["H1", "H3", "H4"]
+    },
+    {
+      "trigger_decision": "D-ARCH-001",
+      "invalidates_workstreams": ["W3", "W4", "W5"],
+      "relocks_gates": ["H3", "H4"]
+    },
+    {
+      "trigger_decision": "D-FIN-001",
+      "invalidates_workstreams": ["W3", "W5"],
+      "relocks_gates": ["H2", "H3", "H4"]
+    },
+    {
+      "trigger_decision": "D-OPS-001",
+      "invalidates_workstreams": ["W5"],
+      "relocks_gates": ["H4"]
+    }
+  ]
+}

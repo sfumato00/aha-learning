@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" role="img" aria-label="Warm editorial learning composition">
+  <rect width="1440" height="520" fill="#123F32"/>
+  <rect x="640" y="0" width="800" height="520" fill="#194B3C"/>
+  <!-- Architectural sunlit desk & creative building geometry (flat editorial style, zero gradients, zero drop shadows) -->
+  <circle cx="1160" cy="185" r="210" fill="#215B4A"/>
+  <circle cx="1160" cy="185" r="142" fill="#296A57"/>
+  <!-- Warm sunlight arc -->
+  <path d="M980 520 L1440 120 L1440 520 Z" fill="#1E5544"/>
+  <!-- Geometric paper-craft rocket / learning blocks motif evoking the reference's curiosity & discovery warmth -->
+  <g transform="translate(835, 88)">
+    <!-- Study table plane -->
+    <rect x="0" y="295" width="495" height="16" rx="8" fill="#E9C756"/>
+    <!-- Modular architectural learning blocks -->
+    <rect x="44" y="185" width="132" height="110" rx="14" fill="#F6F8F5"/>
+    <rect x="64" y="208" width="42" height="42" rx="8" fill="#123F32"/>
+    <rect x="118" y="208" width="38" height="42" rx="8" fill="#DFE5DF"/>
+    <rect x="64" y="264" width="92" height="12" rx="6" fill="#C8A12E"/>
+    <!-- Elevated curiosity tower -->
+    <rect x="198" y="112" width="148" height="183" rx="16" fill="#FFFFFF"/>
+    <circle cx="272" cy="176" r="34" fill="#E9C756"/>
+    <path d="M262 162 L288 176 L262 190 Z" fill="#123F32"/>
+    <rect x="224" y="232" width="96" height="12" rx="6" fill="#123F32"/>
+    <rect x="224" y="254" width="68" height="10" rx="5" fill="#647069"/>
+    <!-- Discovery flag atop tower -->
+    <line x1="272" y1="42" x2="272" y2="112" stroke="#E9C756" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="275,44 342,68 275,92" fill="#E9C756"/>
+    <!-- Open notebook / geometry accent card -->
+    <rect x="368" y="156" width="106" height="139" rx="14" fill="#275E4D" stroke="#E9C756" stroke-width="2"/>
+    <line x1="388" y1="190" x2="454" y2="190" stroke="#F6F8F5" stroke-width="4" stroke-linecap="round"/>
+    <line x1="388" y1="212" x2="442" y2="212" stroke="#DFE5DF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="388" y1="234" x2="448" y2="234" stroke="#DFE5DF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="404" cy="266" r="10" fill="#E9C756"/>
+    <circle cx="436" cy="266" r="10" fill="#F6F8F5"/>
+  </g>
+  <!-- Subtle editorial grid marks -->
+  <circle cx="745" cy="96" r="7" fill="#E9C756"/>
+  <circle cx="1376" cy="436" r="11" fill="#E9C756"/>
+  <rect x="708" y="428" width="44" height="6" rx="3" fill="#E9C756"/>
+</svg>

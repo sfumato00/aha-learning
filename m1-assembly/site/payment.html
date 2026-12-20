@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <meta name="description" content="Bilingual English and Chinese multi-rail tuition payment portal for Aha Learning Inc. supporting 0% Zelle, Alipay/WeChat RMB via key.us, Sawyer Card/ACH, PayPal fallback, and 30-second structured receipts." />
+  <title>Tuition Payment &amp; 30-Second Receipt Portal | Aha Learning Inc.</title>
+  <link rel="canonical" href="https://ahalearninginc.org/payment" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script defer src="/assets/site.js"></script>
+  <script defer src="/assets/payment-portal.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/" aria-label="Aha Learning Inc. Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+          <circle cx="13" cy="21" r="8" fill="none" stroke="#6E8F82" stroke-width="4"></circle>
+          <rect x="24" y="13" width="5" height="16" rx="2.5" fill="#123F32"></rect>
+          <circle cx="26.5" cy="8.5" r="3" fill="#E9C756"></circle>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Aha Learning</span>
+          <span class="brand-sub">Wonder. Create. Uplift.</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/programs">Programs</a>
+        <a href="/learning-peers">Learning Peers</a>
+        <a href="/payment" aria-current="page">Payment</a>
+        <a href="/donate">Donate</a>
+        <a href="/register" class="btn btn-primary">Explore &amp; Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero">
+      <div class="container">
+        <span class="badge badge-ok">Bilingual EN / 中文 · Multi-Rail Tuition Router</span>
+        <span class="badge badge-gold">0% Fee Zelle &amp; RMB Rails Preserved</span>
+        <h1>Tuition Payment &amp; 30-Second Receipt Portal</h1>
+        <p lang="zh-Hans"><strong>多通道学费支付与 30 秒结构化收据登记门户</strong></p>
+        <p>
+          Aha Learning preserves all four trusted family tuition rails — including <strong>0%-fee Zelle</strong> and
+          <strong>Alipay / WeChat Pay RMB</strong> — so families are never forced into high-fee international card
+          surcharges. Complete your payment below, then submit the 30-second receipt form for automated coordinator
+          reconciliation.
+        </p>
+        <div class="alert-box" data-gate="H2">
+          <strong>Gate H2 Verification Notice (Staging Mode):</strong>
+          Final production cutover of payment instructions and coordinator QuickBooks ledger sync is gated by
+          <strong>HARD STOP GATE H2</strong> (<code>gates/h2-financial-binding.json</code>) pending President &amp;
+          Treasurer $1 live rail confirmation. For official questions, email
+          <a href="mailto:Info@ahalearninginc.org">Info@ahalearninginc.org</a>.
+        </div>
+      </div>
+    </section>
+
+    <section id="payment-rails" class="section">
+      <div class="container">
+        <h2>Step 1: Choose Your Tuition Payment Rail (第一步：选择学费支付通道)</h2>
+        <div class="card-grid card-grid-2">
+          <article class="card">
+            <span class="badge badge-ok">Rail A · 0% Processing Fee (美国首选)</span>
+            <h3>Zelle (USD · Zero Fee)</h3>
+            <p lang="zh-Hans">美国银行零手续费实时转账，全额用于教学项目。</p>
+            <dl class="schedule-meta">
+              <div><dt>Recipient Name (收款方)</dt><dd><strong>AhaLearning Inc</strong></dd></div>
+              <div><dt>Official Zelle Email (收款邮箱)</dt><dd><code>ahalearninginc@gmail.com</code></dd></div>
+              <div><dt>Transfer Memo (转账备注)</dt><dd>Student Name + Program + Term (e.g., Alex Li - AMC 8 - 2027 Spring)</dd></div>
+            </dl>
+            <div class="modal-actions">
+              <button type="button" id="copy-zelle-btn" class="btn btn-primary">Copy Zelle Email (复制邮箱)</button>
+              <a class="btn btn-outline" href="#receipt-portal">Submit Zelle Receipt</a>
+            </div>
+            <p id="copy-zelle-feedback" class="badge badge-ok" hidden></p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-gold">Rail B · Cross-Border RMB (支付宝 / 微信人民币)</span>
+            <h3>Alipay &amp; WeChat Pay RMB (key.us)</h3>
+            <p lang="zh-Hans">支持中国大陆支付宝与微信人民币直接结算学费，免去高额国际信用卡手续费。</p>
+            <dl class="schedule-meta">
+              <div><dt>Verified Gateway (官方通道)</dt><dd><code>https://key.us/s/YBeyzzNmba</code></dd></div>
+              <div><dt>Scope (适用范围)</dt><dd><strong>Tuition Only (仅限课程学费)</strong> — Not permitted for 501(c)(3) charitable donations (<a href="/donate">use /donate</a>).</dd></div>
+            </dl>
+            <div class="modal-actions">
+              <a class="btn btn-gold" href="https://key.us/s/YBeyzzNmba" target="_blank" rel="noopener noreferrer">
+                Open key.us RMB Portal (打开人民币收款页)
+              </a>
+              <a class="btn btn-outline" href="#receipt-portal">Log RMB Receipt</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="badge">Rail C · Direct Class Checkout (课程直连结账)</span>
+            <h3>Sawyer Card / ACH</h3>
+            <p lang="zh-Hans">在 Sawyer 选课结账时直接使用银行卡或 ACH，自动触发兄弟姐妹 10% 折扣。</p>
+            <p>
+              Best for Online Math, Online English, JJonline Chinese, and Brighter Bee Academy classes, bundles,
+              $30 trials, and 2027 camps with automated 10% sibling discounts.
+            </p>
+            <a class="btn btn-outline" href="/register">Browse Schedules &amp; Register (/register)</a>
+          </article>
+
+          <article class="card">
+            <span class="badge">Rail D · Backup USD Rail (备用支付通道)</span>
+            <h3>PayPal Fallback</h3>
+            <p lang="zh-Hans">当家庭无法使用 Zelle、人民币通道或 Sawyer 时使用的备用美元通道。</p>
+            <p>
+              Use your coordinator-issued Aha Learning PayPal invoice link (or contact
+              <a href="mailto:Info@ahalearninginc.org">Info@ahalearninginc.org</a> if you need a fresh invoice).
+              Legacy uncoordinated links on retired pages are permanently consolidated here.
+            </p>
+            <a class="btn btn-outline" href="#receipt-portal">Record PayPal Reference #</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="receipt-portal" class="section">
+      <div class="container">
+        <div class="card">
+          <span class="badge badge-ok">Step 2 · 30-Second Structured Receipt (第二步：30 秒收据登记)</span>
+          <h2>Submit Your Payment Confirmation (提交缴费确认信息)</h2>
+          <p>
+            Replace manual chat screenshots with one structured entry. Your submission automatically tags the right
+            program fund class in our TechSoup QuickBooks Online Plus ledger so our coordinator can confirm enrollment quickly.
+          </p>
+          <p lang="zh-Hans">
+            无需再通过微信反复发送零散截图。填写下方 30 秒表单后，系统会自动按项目分类生成标准账本记录，便于协调员快速核账并邮件发送正式确认。
+          </p>
+
+          <div id="receipt-form-errors" class="alert-box" role="alert" tabindex="-1" hidden></div>
+
+          <form id="tuition-receipt-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="parentName">Parent / Guardian Full Name (家长姓名) *</label>
+                <input id="parentName" name="parentName" type="text" required autocomplete="name" placeholder="e.g., Mei Lin" />
+              </div>
+
+              <div class="form-field">
+                <label for="studentName">Student Full Name (学生姓名) *</label>
+                <input id="studentName" name="studentName" type="text" required placeholder="e.g., Alex Lin" />
+              </div>
+
+              <div class="form-field">
+                <label for="program">Program / QuickBooks Class (课程项目) *</label>
+                <select id="program" name="program" required>
+                  <option value="">Select Program (请选择课程项目)</option>
+                  <option value="01-BrighterBee">01-BrighterBee · Brighter Bee Academy (Jersey City 线下校区)</option>
+                  <option value="02-OnlineMathEng">02-OnlineMathEng · Online Math &amp; English (线上数学 / 英文写作)</option>
+                  <option value="03-JJonline">03-JJonline · JJonline Chinese / Course Pod (京京中文)</option>
+                  <option value="04-LearningPeers">04-LearningPeers · Learning Peers 1-on-1 Mentoring (同伴辅导)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="term">Term / Session (学期) *</label>
+                <input id="term" name="term" type="text" required value="2027 Spring" list="term-presets" />
+                <datalist id="term-presets">
+                  <option value="2027 Spring"></option>
+                  <option value="2027 Spring Break Camp"></option>
+                  <option value="2027 Summer Camp"></option>
+                  <option value="2027 Fall"></option>
+                </datalist>
+              </div>
+
+              <div class="form-field">
+                <label for="paymentRail">Payment Rail (支付方式) *</label>
+                <select id="paymentRail" name="paymentRail" required>
+                  <option value="Zelle">Zelle (0% Fee · ahalearninginc@gmail.com)</option>
+                  <option value="Alipay_RMB">Alipay RMB (支付宝人民币 · key.us)</option>
+                  <option value="WeChat_RMB">WeChat Pay RMB (微信人民币 · key.us)</option>
+                  <option value="Sawyer">Sawyer Card / ACH</option>
+                  <option value="PayPal">PayPal Fallback</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="currency">Currency (币种) *</label>
+                <select id="currency" name="currency" required>
+                  <option value="USD">USD (美元 $)</option>
+                  <option value="RMB">RMB (人民币 ¥)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="amount">Amount Paid (支付金额) *</label>
+                <input id="amount" name="amount" type="number" step="0.01" min="0.01" max="100000" required placeholder="e.g., 692.38 or 3036.00" />
+              </div>
+
+              <div class="form-field">
+                <label for="referenceNumber">Transaction / Confirmation Reference # (交易流水号 / 转账单号) *</label>
+                <input id="referenceNumber" name="referenceNumber" type="text" required placeholder="e.g., ZELLE-984210 or KEYUS-202701" />
+              </div>
+
+              <div class="form-field">
+                <label for="contactEmail">Parent Email for Receipt (接收确认邮箱) *</label>
+                <input id="contactEmail" name="contactEmail" type="email" required autocomplete="email" placeholder="parent@example.org" />
+              </div>
+
+              <div class="form-field">
+                <label for="wechatId">WeChat ID (微信号，选填 / Optional)</label>
+                <input id="wechatId" name="wechatId" type="text" maxlength="64" placeholder="Optional for bilingual coordinator follow-up" />
+              </div>
+
+              <div class="form-field">
+                <label for="screenshotFile">Payment Confirmation Screenshot Metadata (转账截图，选填 · PNG/JPG/PDF &le; 5MB)</label>
+                <input id="screenshotFile" name="screenshotFile" type="file" accept="image/png,image/jpeg,image/webp,application/pdf" />
+              </div>
+
+              <div class="form-field">
+                <label for="notes">Sibling Discount / Class Notes (备注，选填 / Optional)</label>
+                <input id="notes" name="notes" type="text" maxlength="300" placeholder="e.g., 2-Class Bundle + 10% sibling discount" />
+              </div>
+            </div>
+
+            <div class="modal-actions">
+              <button type="submit" id="receipt-submit-btn" class="btn btn-primary">
+                Submit 30-Second Receipt (提交收据登记)
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="receipt-confirmation" class="card" role="status" aria-live="polite" hidden></div>
+
+        <div id="qb-export-panel" class="card" hidden>
+          <div class="schedule-card-badges">
+            <span class="badge badge-ok">Coordinator Staging Tool</span>
+            <span class="badge badge-gold">TechSoup QuickBooks Online Plus ($80/yr · 6-Class Schema)</span>
+          </div>
+          <h2>Coordinator Ledger &amp; 1-Click QuickBooks CSV Export</h2>
+          <p id="qb-totals-summary"></p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Receipt ID</th>
+                  <th>Date</th>
+                  <th>Parent / Student</th>
+                  <th>QB Class</th>
+                  <th>Payment Rail</th>
+                  <th>Amount</th>
+                  <th>Reference #</th>
+                </tr>
+              </thead>
+              <tbody id="qb-ledger-tbody"></tbody>
+            </table>
+          </div>
+          <h3>QuickBooks Importable CSV Preview (Formula-Injection Sanitized · RFC 4180)</h3>
+          <pre id="qb-csv-preview"></pre>
+          <div class="modal-actions">
+            <button type="button" id="qb-download-csv" class="btn btn-gold" disabled>
+              Download QuickBooks Online Plus CSV (一键下载 QuickBooks CSV)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Aha Learning Inc.</strong> · IRS 501(c)(3) Public Charity (EIN 92-2493977) · Plan · Learn · Connect · Give back</p>
+      <p>
+        Contact: <a href="mailto:Info@ahalearninginc.org">Info@ahalearninginc.org</a> ·
+        <a href="https://www.linkedin.com/company/aha-learning-inc/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+        <a href="https://www.jjonlineedu.com/" target="_blank" rel="noopener noreferrer">JJonline Chinese</a>
+      </p>
+      <p>
+        <a href="/privacy-policy">Privacy Policy</a> ·
+        <a href="/terms">Terms of Service</a> ·
+        <a href="/agreements">Agreements &amp; Photo Release</a>
+      </p>
+      <p>© 2027 Ahalearning Inc. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

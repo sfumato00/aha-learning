@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ahalearninginc.org/schemas/vpc-recording-consent-schema.json",
+  "title": "Aha Learning — Learning Peers Pre-Classroom VPC Recording Consent Record & Retention TTL Policy",
+  "description": "Machine-readable JSON Schema and retention TTL configuration governing 100% live K-12 Course Pod mentoring session recordings for Learning Peers (Homework Hero & THE Elite Edge). Enforces finite numeric retention TTL (indefinite retention strictly prohibited per FTC Amended COPPA 90 FR 16918 and NJDPA data minimization), parent/guardian verification prior to classroom scheduling, and <= 30-day parent deletion SLA. Final statutory wording and numeric TTL are governed by External Licensed Counsel under HARD STOP GATE H1 (D-LEGAL-003).",
+  "schema_version": "1.0.0",
+  "task_slug": "12-19-aha-learning-m1-assembly",
+  "owner_workstream": "W4 (wt-lp-rescue)",
+  "decision_dependencies": [
+    "D-LEGAL-001",
+    "D-LEGAL-003"
+  ],
+  "gate_id": "H1",
+  "gate_ref": "aha-learning-5yr/m1-assembly/gates/h1-counsel-signoff.json",
+  "legal_slot_id": "vpc_recording_consent_and_ttl",
+  "counsel_lock_status": "PENDING_COUNSEL_SIGNOFF",
+  "policy_defaults": {
+    "organization_legal_name": "Ahalearning Inc.",
+    "ein": "92-2493977",
+    "official_privacy_contact_email": "Info@ahalearninginc.org",
+    "classroom_processor": "Course Pod",
+    "recording_scope": "100% of live 1-on-1 K-12 Learning Peers mentoring sessions (Homework Hero and THE Elite Edge; Local Support North America and Global Connection China)",
+    "permitted_purposes": [
+      "Child safety and safeguarding monitoring",
+      "Instructional quality assurance",
+      "Dispute resolution for documented parent or educator concerns"
+    ],
+    "prohibited_uses": [
+      "Advertising, behavioral profiling, or remarketing (NJDPA A5328)",
+      "Third-party commercial sale or licensing",
+      "General-purpose AI or machine-learning model training",
+      "Unauthorized student, parent, or mentor redistribution"
+    ],
+    "retention_ttl_days": 90,
+    "retention_ttl_min_days": 30,
+    "retention_ttl_max_days": 90,
+    "allowed_counsel_ttl_presets_days": [
+      30,
+      60,
+      90
+    ],
+    "indefinite_retention_prohibited": true,
+    "auto_purge_trigger": "Automated purge scheduled exactly retention_ttl_days after each recorded session date unless placed under a documented legal hold",
+    "legal_hold_exception": {
+      "enabled": true,
+      "allowed_trigger": "Active documented child-safety safeguarding investigation or binding legal subpoena only",
+      "requires_written_signoff": [
+        "President (Ahalearning Inc.)",
+        "External Licensed US Counsel"
+      ],
+      "max_review_interval_days": 30
+    },
+    "parent_deletion_request_sla_days": 30,
+    "parent_deletion_target_days": 14,
+    "parent_deletion_intake_channel": "Info@ahalearninginc.org",
+    "pre_classroom_hard_gate": {
+      "enabled": true,
+      "behavior": "Course Pod classroom URL and session scheduling remain locked until a verified adult Parent or Legal Guardian (18+) submits and confirms this VPC recording consent record."
+    },
+    "supported_vpc_verification_methods": [
+      "signed_electronic_consent_plus_parent_email_confirmation",
+      "sawyer_adult_guardian_payment_verification",
+      "live_coordinator_video_or_id_verification"
+    ]
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "consent_record_id",
+    "schema_version",
+    "counsel_slot_version",
+    "parent_guardian",
+    "student",
+    "program_track",
+    "recording_consent_attestations",
+    "retention_policy_snapshot",
+    "verification",
+    "audit_metadata"
+  ],
+  "properties": {
+    "consent_record_id": {
+      "type": "string",
+      "pattern": "^VPC-[0-9]{8}-[A-Z0-9]{6,12}$",
+      "description": "Unique immutable identifier for this verifiable parental consent record."
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "counsel_slot_version": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Version or SHA-256 digest of the counsel-approved vpc_recording_consent_and_ttl legal text displayed to the guardian at signing (H1-PENDING-STAGING until H1 unlock)."
+    },
+    "parent_guardian": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "full_name",
+        "relationship",
+        "email",
+        "phone",
+        "jurisdiction",
+        "confirmed_adult_18_plus"
+      ],
+      "properties": {
+        "full_name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "relationship": {
+          "type": "string",
+          "enum": [
+            "parent",
+            "legal_guardian"
+          ]
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 180
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 7,
+          "maxLength": 32
+        },
+        "jurisdiction": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "US State (e.g., NJ, NY) or country of guardian residence for all-party recording consent verification."
+        },
+        "confirmed_adult_18_plus": {
+          "type": "boolean",
+          "const": true
+        }
+      }
+    },
+    "student": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "first_name",
+        "age_bracket",
+        "grade_level"
+      ],
+      "properties": {
+        "first_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "last_initial": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4
+        },
+        "age_bracket": {
+          "type": "string",
+          "enum": [
+            "under_13",
+            "13_to_15",
+            "16_to_17"
+          ]
+        },
+        "grade_level": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 24
+        }
+      }
+    },
+    "program_track": {
+      "type": "string",
+      "enum": [
+        "homework_hero_local_na",
+        "homework_hero_global_cn",
+        "elite_edge_local_na",
+        "elite_edge_global_cn"
+      ]
+    },
+    "recording_consent_attestations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "acknowledge_100_percent_live_recording",
+        "acknowledge_safeguarding_and_qa_purpose_only",
+        "acknowledge_finite_retention_ttl_and_deletion_rights",
+        "acknowledge_no_ad_tech_or_ai_training_use",
+        "acknowledge_no_unauthorized_redistribution",
+        "electronic_signature_full_name"
+      ],
+      "properties": {
+        "acknowledge_100_percent_live_recording": {
+          "type": "boolean",
+          "const": true
+        },
+        "acknowledge_safeguarding_and_qa_purpose_only": {
+          "type": "boolean",
+          "const": true
+        },
+        "acknowledge_finite_retention_ttl_and_deletion_rights": {
+          "type": "boolean",
+          "const": true
+        },
+        "acknowledge_no_ad_tech_or_ai_training_use": {
+          "type": "boolean",
+          "const": true
+        },
+        "acknowledge_no_unauthorized_redistribution": {
+          "type": "boolean",
+          "const": true
+        },
+        "electronic_signature_full_name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        }
+      }
+    },
+    "retention_policy_snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "retention_ttl_days",
+        "indefinite_retention_prohibited",
+        "parent_deletion_request_sla_days",
+        "auto_purge_enabled"
+      ],
+      "properties": {
+        "retention_ttl_days": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 90,
+          "description": "Hard finite numeric TTL in days (default 90, configurable 30-90 per D-LEGAL-003 counsel ruling; indefinite storage structurally disallowed)."
+        },
+        "indefinite_retention_prohibited": {
+          "type": "boolean",
+          "const": true
+        },
+        "parent_deletion_request_sla_days": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30
+        },
+        "auto_purge_enabled": {
+          "type": "boolean",
+          "const": true
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "verified_at_utc",
+        "submitter_ip_sha256"
+      ],
+      "properties": {
+        "method": {
+          "type": "string",
+          "enum": [
+            "signed_electronic_consent_plus_parent_email_confirmation",
+            "sawyer_adult_guardian_payment_verification",
+            "live_coordinator_video_or_id_verification"
+          ]
+        },
+        "verified_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "submitter_ip_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "description": "Salted SHA-256 hash of submitter IP address (raw IP not retained)."
+        },
+        "user_agent_summary": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "audit_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "created_at_utc",
+        "recording_purge_basis",
+        "storage_processor",
+        "revoked_at_utc",
+        "deletion_requested_at_utc",
+        "deletion_completed_at_utc"
+      ],
+      "properties": {
+        "created_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recording_purge_basis": {
+          "type": "string",
+          "const": "session_date_plus_retention_ttl_days"
+        },
+        "storage_processor": {
+          "type": "string",
+          "const": "Course Pod + Ahalearning Inc. Coordinator Vault"
+        },
+        "revoked_at_utc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "deletion_requested_at_utc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "deletion_completed_at_utc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

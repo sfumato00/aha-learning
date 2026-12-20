@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0.0",
+  "task_slug": "12-19-aha-learning-m1-assembly",
+  "owner_workstream": "W4 (wt-lp-rescue)",
+  "decision_id": "D-LEGAL-002",
+  "gate_id": "H1",
+  "gate_ref": "aha-learning-5yr/m1-assembly/gates/h1-counsel-signoff.json",
+  "legal_slot_id": "minor_tutor_eligibility_clause",
+  "counsel_status": "PENDING_COUNSEL_SIGNOFF",
+  "active_mode": "hold_under_18_pending_counsel_H1",
+  "active_wp_shortcode_mode": "pending_counsel_18_plus_hold",
+  "decision_register_staging_fallback": "OPTION_C_CONTRACTOR_18_PLUS",
+  "hard_invariants": {
+    "minor_under_18_independent_contractor_prohibited": true,
+    "production_minor_intake_requires_h1_counsel_approval": true,
+    "official_compliance_contact": "Info@ahalearninginc.org"
+  },
+  "mode_aliases": {
+    "hold_under_18_pending_counsel_H1": "hold_under_18_pending_counsel_H1",
+    "pending_counsel_18_plus_hold": "hold_under_18_pending_counsel_H1",
+    "volunteer_scholarship": "volunteer_scholarship",
+    "volunteer_service_hours": "volunteer_scholarship",
+    "OPTION_A_VOLUNTEER_SCHOLARSHIP": "volunteer_scholarship",
+    "w2_working_papers": "w2_working_papers",
+    "OPTION_B_W2_WORKING_PAPERS": "w2_working_papers",
+    "contractor_18_plus": "contractor_18_plus",
+    "OPTION_C_CONTRACTOR_18_PLUS": "contractor_18_plus"
+  },
+  "modes": {
+    "hold_under_18_pending_counsel_H1": {
+      "wp_shortcode_key": "pending_counsel_18_plus_hold",
+      "decision_option_id": "PENDING_H1_HOLD",
+      "is_safe_default": true,
+      "requires_h1_unlock_to_activate": false,
+      "minimum_applicant_age": 18,
+      "allows_under_18_intake": false,
+      "allows_under_18_paid_contractor": false,
+      "classification_label": "Under-18 Mentor Onboarding Paused Pending External Licensed Counsel Review (D-LEGAL-002); Adult 18+ Inquiry Intake Only",
+      "compensation_model": "PENDING_COUNSEL_RULING_18_PLUS_INQUIRY_ONLY",
+      "requires_parental_consent": false,
+      "requires_working_papers": false,
+      "requires_checkr_background_check": true,
+      "allowed_tracks": [
+        "local_support_north_america",
+        "global_connection_china"
+      ],
+      "ui_badge_text": "H1 Counsel Review Hold — 18+ Adult Inquiries Only",
+      "ui_notice_en": "Under-18 student mentor onboarding is temporarily paused while External Licensed Counsel finalizes our New Jersey, New York, and federal youth-engagement structure under Governance Gate H1 (D-LEGAL-002). Adult mentors aged 18 and older may submit an initial teaching inquiry below.",
+      "ui_notice_zh": "为严格遵守新泽西州、纽约州及联邦未成年人合规法规，18 周岁以下学生导师招募目前处于外部持牌律师审阅暂缓状态（门禁 H1 / D-LEGAL-002）。年满 18 周岁的成年导师可通过下方表单提交教学意向。",
+      "rejection_message_under_min_age": "Thank you for your interest in Learning Peers. Onboarding for applicants under age 18 is currently paused pending External Licensed Counsel review. Please contact Info@ahalearninginc.org to be notified once our youth volunteer or employment program opens."
+    },
+    "volunteer_scholarship": {
+      "wp_shortcode_key": "volunteer_service_hours",
+      "decision_option_id": "OPTION_A_VOLUNTEER_SCHOLARSHIP",
+      "is_safe_default": false,
+      "requires_h1_unlock_to_activate": true,
+      "minimum_applicant_age": 14,
+      "allows_under_18_intake": true,
+      "allows_under_18_paid_contractor": false,
+      "classification_label": "Unpaid 501(c)(3) Community Service Volunteers (Ages 14-17) — Verified Service Hours & Decoupled Bona Fide Scholarship Eligibility",
+      "compensation_model": "UNPAID_VOLUNTEER_ZERO_WAGE_SUBSTITUTION",
+      "requires_parental_consent": true,
+      "requires_working_papers": false,
+      "requires_checkr_background_check": false,
+      "requires_adult_background_check_18_plus": true,
+      "adult_supervision_required": true,
+      "allowed_tracks": [
+        "local_support_north_america",
+        "global_connection_china"
+      ],
+      "ui_badge_text": "501(c)(3) Youth Volunteer Track (Ages 14+)",
+      "ui_notice_en": "High school mentors aged 14-17 participate strictly as unpaid 501(c)(3) community service volunteers earning verified service hours under adult supervision. Parent or legal guardian consent is required for applicants under 18. No hourly wages or independent-contractor payments apply to youth volunteers.",
+      "ui_notice_zh": "14–17 岁在校学生导师仅以 501(c)(3) 非营利公益志愿者身份参与，在成年导师督导下累计可核验社区服务时长（须提供家长或法定监护人同意，非独立承包商或有薪雇佣）。",
+      "rejection_message_under_min_age": "Learning Peers youth community service volunteers must be at least 14 years old with verified parent or legal guardian consent."
+    },
+    "w2_working_papers": {
+      "wp_shortcode_key": "w2_working_papers",
+      "decision_option_id": "OPTION_B_W2_WORKING_PAPERS",
+      "is_safe_default": false,
+      "requires_h1_unlock_to_activate": true,
+      "minimum_applicant_age": 14,
+      "allows_under_18_intake": true,
+      "allows_under_18_paid_contractor": false,
+      "classification_label": "W-2 Part-Time Student Employees (Ages 14-17) with Mandatory NJ MyWorkingPapers / NY Working Papers & FLSA Hour Caps",
+      "compensation_model": "W2_PAYROLL_WITHHOLDING_AND_WORKERS_COMP",
+      "requires_parental_consent": true,
+      "requires_working_papers": true,
+      "working_papers_portals": [
+        "NJ MyWorkingPapers (myworkingpapers.nj.gov)",
+        "NY Employment Certificate (AT-17)"
+      ],
+      "requires_checkr_background_check": false,
+      "requires_adult_background_check_18_plus": true,
+      "flsa_29_cfr_570_controls": {
+        "ages_14_15": {
+          "max_hours_school_day": 3,
+          "max_hours_school_week": 18,
+          "max_hours_non_school_day": 8,
+          "max_hours_non_school_week": 40,
+          "permitted_local_time_window_school_year": "07:00-19:00",
+          "permitted_local_time_window_summer": "07:00-21:00",
+          "china_timezone_overnight_sessions_blocked": true
+        },
+        "ages_16_17": {
+          "state_school_night_caps_enforced": true,
+          "working_papers_required": true
+        }
+      },
+      "allowed_tracks": [
+        "local_support_north_america",
+        "global_connection_china"
+      ],
+      "ui_badge_text": "W-2 Student Employee Track (Working Papers Required)",
+      "ui_notice_en": "Paid mentors aged 14-17 are onboarded strictly as part-time W-2 employees (never 1099 independent contractors) with mandatory state working papers, parent/guardian consent, payroll withholding, and strict FLSA 29 C.F.R. Part 570 hour and time-of-day scheduling limits.",
+      "ui_notice_zh": "14–17 岁有薪导师一律按兼职 W-2 正式雇员入职（绝不采用 1099 独立承包商），须提交州童工工作证、家长同意并严格遵守联邦 FLSA 工时及禁排时段规定。",
+      "rejection_message_under_min_age": "W-2 student employee applicants must be at least 14 years old and provide valid state working papers and parent/guardian authorization."
+    },
+    "contractor_18_plus": {
+      "wp_shortcode_key": "contractor_18_plus",
+      "decision_option_id": "OPTION_C_CONTRACTOR_18_PLUS",
+      "is_safe_default": false,
+      "requires_h1_unlock_to_activate": true,
+      "minimum_applicant_age": 18,
+      "allows_under_18_intake": false,
+      "allows_under_18_paid_contractor": false,
+      "classification_label": "Strict 18+ Paid Mentor Age Floor (Checkr Background Check + Counsel-Verified NJ ABC-Test / W-2 Engagement)",
+      "compensation_model": "18_PLUS_COUNSEL_VERIFIED_ENGAGEMENT",
+      "requires_parental_consent": false,
+      "requires_working_papers": false,
+      "requires_checkr_background_check": true,
+      "allowed_tracks": [
+        "local_support_north_america",
+        "global_connection_china"
+      ],
+      "ui_badge_text": "18+ Paid Mentor Track (Checkr Verified)",
+      "ui_notice_en": "Paid Learning Peers mentor roles are open exclusively to adults aged 18 and older who pass Checkr background screening and execute counsel-approved onboarding documentation.",
+      "ui_notice_zh": "Learning Peers 有薪导师岗位仅面向年满 18 周岁、通过 Checkr 背景调查并签署律师核准协议的成年教育者开放。",
+      "rejection_message_under_min_age": "Paid Learning Peers mentor applications require applicants to be at least 18 years of age."
+    }
+  },
+  "counsel_activation_instructions": {
+    "summary": "Do NOT switch active_mode away from hold_under_18_pending_counsel_H1 until External Licensed Counsel signs D-LEGAL-002 and unlocks HARD STOP GATE H1 in aha-learning-5yr/m1-assembly/gates/h1-counsel-signoff.json.",
+    "steps": [
+      "1. Confirm gates/h1-counsel-signoff.json records status == APPROVED_BY_COUNSEL and required_signoffs.D-LEGAL-002.selected_option is populated.",
+      "2. Set active_mode in this file to volunteer_scholarship, w2_working_papers, or contractor_18_plus matching Counsel's written ruling.",
+      "3. Update active_wp_shortcode_mode to match the selected mode's wp_shortcode_key and set counsel_status to APPROVED_BY_COUNSEL.",
+      "4. Deploy updated tutor-age-gate-config.json alongside aha-lp-compliance-rescue.php on learningpeers.net and re-run Playwright Compliance Sentinel."
+    ]
+  }
+}

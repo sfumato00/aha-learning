@@ -1,0 +1,30 @@
+# Ahalearning Inc. — Cloudflare Pages HTTP 301 Legacy Redirects
+# Resolves DEF-005 (orphaned GoDaddy Store & /markup/ad 404s) and DEF-006 (fragmented payment pages)
+
+# Legacy indexed payment routes -> unified bilingual /payment portal
+/payment-new /payment 301
+/payment-new/ /payment 301
+/payment-4 /payment 301
+/payment-4/ /payment 301
+
+# Legacy GoDaddy ad-markup 404 noise -> homepage
+/markup/ad / 301
+/markup/ad/ / 301
+/markup/* / 301
+
+# Legacy GoDaddy Online Store sitemap -> canonical sitemap.xml
+/sitemap.ols.xml /sitemap.xml 301
+
+# Orphaned GoDaddy Online Store & legacy appointment routes -> /programs & /register
+/shop /programs 301
+/shop/* /programs 301
+/store /programs 301
+/store/* /programs 301
+/product /programs 301
+/product/* /programs 301
+/products /programs 301
+/products/* /programs 301
+/g/api/cart /programs 301
+/g/api/cart/* /programs 301
+/ola /register 301
+/ola/* /register 301

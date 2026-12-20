@@ -1,0 +1,4379 @@
+{
+  "schema": "website-taste-transfer.evidence.v1",
+  "sourceUrl": "https://headless-loiklidkqha-pamelazhao3-140b.wix-site-host.com/",
+  "transportUsed": "http",
+  "capturedAt": "2026-12-20T03:02:31.961Z",
+  "viewports": {
+    "1440x900": {
+      "httpStatus": 200,
+      "consoleErrors": [
+        "AppId 196175ca-0c1e-41ec-9f9a-ceafda45b2bd does not expose function correctly, error code: Client 404"
+      ],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-1440x900-full.png",
+        "fold": "viewport-1440x900-fold.png",
+        "clip": null
+      },
+      "title": "Aha Learning — Learning that sparks an “aha.”",
+      "bodyCanvasHex": "#FFFFFF",
+      "bodyInkHex": "#183F34",
+      "bodyFontFamily": "Arial, Helvetica, sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 16,
+            "sampleSelectors": [
+              "body",
+              "header.site-header",
+              "a.btn.btn-light",
+              "article.program-card"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 6,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "section.hero",
+              "div.cta-panel",
+              "button.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#F6F8F5",
+            "raw": "rgb(246, 248, 245)",
+            "count": 1,
+            "sampleSelectors": [
+              "section.section.section-programs"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#183F34",
+            "raw": "rgb(24, 63, 52)",
+            "count": 43,
+            "sampleSelectors": [
+              "body",
+              "a",
+              "p.eyebrow.eyebrow-gold",
+              "p"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 20,
+            "sampleSelectors": [
+              "span.brand-name",
+              "a",
+              "a.btn.btn-light",
+              "h2.section-title"
+            ]
+          },
+          {
+            "hex": "#647069",
+            "raw": "rgb(100, 112, 105)",
+            "count": 20,
+            "sampleSelectors": [
+              "span.brand-tagline",
+              "p.eyebrow",
+              "p.section-lead",
+              "p.program-kind"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 7,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "h1",
+              "h2",
+              "em"
+            ]
+          },
+          {
+            "hex": "#C8A12E",
+            "raw": "rgb(200, 161, 46)",
+            "count": 4,
+            "sampleSelectors": [
+              "span.step-num"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.88)",
+            "raw": "rgba(255, 255, 255, 0.88)",
+            "count": 2,
+            "sampleSelectors": [
+              "p.eyebrow.eyebrow-gold",
+              "p"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.accent"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.92)",
+            "raw": "rgba(255, 255, 255, 0.92)",
+            "count": 1,
+            "sampleSelectors": [
+              "p"
+            ]
+          },
+          {
+            "hex": "#90A998",
+            "raw": "rgb(144, 169, 152)",
+            "count": 1,
+            "sampleSelectors": [
+              "p.footer-cycle"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#DFE5DF",
+            "raw": "rgb(223, 229, 223)",
+            "count": 19,
+            "sampleSelectors": [
+              "div.vision-grid",
+              "article.program-card",
+              "hr",
+              "div.consult-strip"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 6,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "a.btn.btn-outline",
+              "button.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#C9D1C9",
+            "raw": "rgb(201, 209, 201)",
+            "count": 6,
+            "sampleSelectors": [
+              "input#consult-name",
+              "input#consult-email",
+              "input#consult-learner",
+              "input#consult-program"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.btn.btn-light"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "brand",
+          "selector": "a.brand",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 22,
+            "width": 181,
+            "height": 37
+          },
+          "estimatedLines": 2,
+          "charCount": 36,
+          "textSnippet": "Aha Learning Wonder. Create. Uplift."
+        },
+        {
+          "role": "brand",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "600",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "6px 0px 6px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 573,
+            "y": 27,
+            "width": 42,
+            "height": 29
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        },
+        {
+          "role": "brand",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "12px 24px 12px 24px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1083,
+            "y": 18,
+            "width": 227,
+            "height": 46
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Schedule a Consultation"
+        },
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "54px",
+          "fontWeight": "800",
+          "lineHeight": "58.32px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 202,
+            "width": 520,
+            "height": 117
+          },
+          "estimatedLines": 2,
+          "charCount": 30,
+          "textSnippet": "Learning that sparks an “aha.”"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "40px",
+          "fontWeight": "800",
+          "lineHeight": "46px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 729,
+            "width": 1180,
+            "height": 92
+          },
+          "estimatedLines": 2,
+          "charCount": 33,
+          "textSnippet": "Reshaping learningfor the AI era."
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "38px",
+          "fontWeight": "800",
+          "lineHeight": "43.7px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 784,
+            "y": 3309,
+            "width": 460,
+            "height": 87
+          },
+          "estimatedLines": 2,
+          "charCount": 34,
+          "textSnippet": "Let’s find the right path for you."
+        },
+        {
+          "role": "h2",
+          "selector": "h2.footer-heading",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "800",
+          "lineHeight": "normal",
+          "letterSpacing": "2.34px",
+          "textTransform": "uppercase",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 4631,
+            "width": 330,
+            "height": 15
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Stay Connected"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "800",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 200,
+            "y": 1661,
+            "width": 235,
+            "height": 26
+          },
+          "estimatedLines": 1,
+          "charCount": 20,
+          "textSnippet": "Brighter Bee Academy"
+        },
+        {
+          "role": "p",
+          "selector": "p",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "28.05px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF (a=0.92)",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 343,
+            "width": 480,
+            "height": 56
+          },
+          "estimatedLines": 2,
+          "charCount": 114,
+          "textSnippet": "Personalized mentorship, online and in your community, helping curious learners build skil"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "12px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "2.64px",
+          "textTransform": "uppercase",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 697,
+            "width": 1180,
+            "height": 14
+          },
+          "estimatedLines": 1,
+          "charCount": 18,
+          "textSnippet": "About Aha Learning"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow.eyebrow-gold",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "27.2px",
+          "letterSpacing": "3.52px",
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 922,
+            "width": 558,
+            "height": 27
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Our Vision"
+        },
+        {
+          "role": "p",
+          "selector": "p.section-lead",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 400,
+            "y": 1428,
+            "width": 640,
+            "height": 51
+          },
+          "estimatedLines": 2,
+          "charCount": 98,
+          "textSnippet": "Led by their own founders and teachers. Sparking “aha” moments and building skills for the"
+        },
+        {
+          "role": "p",
+          "selector": "p.program-kind",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "11px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "3.08px",
+          "textTransform": "uppercase",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 287,
+            "y": 1693,
+            "width": 60,
+            "height": 12
+          },
+          "estimatedLines": 1,
+          "charCount": 6,
+          "textSnippet": "Online"
+        },
+        {
+          "role": "p",
+          "selector": "p.form-note",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 747,
+            "y": 4310,
+            "width": 526,
+            "height": 15
+          },
+          "estimatedLines": 1,
+          "charCount": 69,
+          "textSnippet": "Requests go straight to our inbox. We’ll always reply by email first."
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "600",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "6px 0px 6px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 573,
+            "y": 27,
+            "width": 42,
+            "height": 29
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "12px 24px 12px 24px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1083,
+            "y": 18,
+            "width": 227,
+            "height": 46
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Schedule a Consultation"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "12px 24px 12px 24px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1083,
+            "y": 18,
+            "width": 227,
+            "height": 46
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Schedule a Consultation"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-light",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": "#FFFFFF",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #FFFFFF",
+          "borderBottom": "2px solid #FFFFFF",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 431,
+            "width": 189,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Explore Programs"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-outline",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 614,
+            "y": 1088,
+            "width": 211,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 19,
+          "textSnippet": "Learn More About Us"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 747,
+            "y": 4244,
+            "width": 526,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 22,
+          "textSnippet": "Request a Consultation"
+        },
+        {
+          "role": "footer-link",
+          "selector": "a.brand",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 130,
+            "y": 4509,
+            "width": 181,
+            "height": 37
+          },
+          "estimatedLines": 2,
+          "charCount": 36,
+          "textSnippet": "Aha Learning Wonder. Create. Uplift."
+        },
+        {
+          "role": "footer-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 508,
+            "y": 4664,
+            "width": 40,
+            "height": 17
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        }
+      ],
+      "fonts": {
+        "loadedWebfonts": [],
+        "hasOsLockedFonts": false,
+        "portabilityRisk": "low",
+        "stacks": [
+          {
+            "declared": "Arial, Helvetica, sans-serif",
+            "roles": [
+              "body",
+              "brand",
+              "h1",
+              "h2",
+              "h3",
+              "p",
+              "nav-link",
+              "button-cta",
+              "footer-link"
+            ],
+            "resolvedFamily": "Arial",
+            "resolutionSource": "local-os",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          }
+        ]
+      },
+      "landmarks": [
+        {
+          "selector": "header.site-header",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 82
+          }
+        },
+        {
+          "selector": "nav#site-nav.site-nav",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 573,
+            "y": 18,
+            "width": 737,
+            "height": 46
+          }
+        },
+        {
+          "selector": "main",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 82,
+            "width": 1440,
+            "height": 4390
+          }
+        },
+        {
+          "selector": "section.hero",
+          "display": "block",
+          "position": "relative",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 82,
+            "width": 1440,
+            "height": 519
+          }
+        },
+        {
+          "selector": "section.section.section-about",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "96px 0px 96px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 601,
+            "width": 1440,
+            "height": 634
+          }
+        },
+        {
+          "selector": "section.section.section-programs",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "96px 0px 96px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 1234,
+            "width": 1440,
+            "height": 878
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "44px 32px 32px 32px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 130,
+            "y": 1536,
+            "width": 375,
+            "height": 325
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "44px 32px 32px 32px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 533,
+            "y": 1536,
+            "width": 375,
+            "height": 325
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "44px 32px 32px 32px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 935,
+            "y": 1536,
+            "width": 375,
+            "height": 325
+          }
+        },
+        {
+          "selector": "section.section.section-approach",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "96px 0px 96px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 2113,
+            "width": 1440,
+            "height": 979
+          }
+        },
+        {
+          "selector": "section.cta-split",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "720px 720px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3092,
+            "width": 1440,
+            "height": 590
+          }
+        },
+        {
+          "selector": "section.section.section-consult",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "96px 0px 96px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3682,
+            "width": 1440,
+            "height": 790
+          }
+        },
+        {
+          "selector": "footer.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 4472,
+            "width": 1440,
+            "height": 514
+          }
+        },
+        {
+          "selector": "nav.footer-col",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 508,
+            "y": 4631,
+            "width": 235,
+            "height": 243
+          }
+        },
+        {
+          "selector": "nav.footer-col",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 1075,
+            "y": 4631,
+            "width": 235,
+            "height": 243
+          }
+        }
+      ],
+      "layoutWrappers": [
+        {
+          "selector": "div.container.header-inner",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "18px 0px 18px 0px",
+          "marginBottom": "0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 130,
+            "y": 0,
+            "width": 1180,
+            "height": 82
+          }
+        },
+        {
+          "selector": "div.vision-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "44px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "64px",
+          "gridTemplateColumns": "558px 558px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "none",
+          "rect": {
+            "x": 130,
+            "y": 877,
+            "width": 1180,
+            "height": 168
+          }
+        },
+        {
+          "selector": "div.program-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "28px",
+          "gridTemplateColumns": "374.656px 374.672px 374.656px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 130,
+            "y": 1536,
+            "width": 1180,
+            "height": 325
+          }
+        },
+        {
+          "selector": "div.consult-strip",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "28px 40px 28px 40px",
+          "marginBottom": "0px",
+          "gap": "40px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 130,
+            "y": 1909,
+            "width": 1180,
+            "height": 108
+          }
+        },
+        {
+          "selector": "div.program-card-links",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "8px 18px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 232,
+            "y": 1812,
+            "width": 170,
+            "height": 16
+          }
+        },
+        {
+          "selector": "div.approach-head",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "48px",
+          "gap": "32px",
+          "gridTemplateColumns": "none",
+          "alignItems": "flow-end",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 130,
+            "y": 2209,
+            "width": 1180,
+            "height": 124
+          }
+        },
+        {
+          "selector": "div.cta-panel",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "72px 64px 72px 64px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 720,
+            "y": 3092,
+            "width": 720,
+            "height": 590
+          }
+        },
+        {
+          "selector": "div.cta-panel-inner",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "460px",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 784,
+            "y": 3226,
+            "width": 460,
+            "height": 321
+          }
+        },
+        {
+          "selector": "div.container.consult-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "80px",
+          "gridTemplateColumns": "500px 600px",
+          "alignItems": "start",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 130,
+            "y": 3778,
+            "width": 1180,
+            "height": 598
+          }
+        },
+        {
+          "selector": "div.footer-brand-row",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "36px 0px 36px 0px",
+          "marginBottom": "0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 130,
+            "y": 4473,
+            "width": 1180,
+            "height": 110
+          }
+        },
+        {
+          "selector": "div.footer-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "48px 0px 48px 0px",
+          "marginBottom": "0px",
+          "gap": "48px",
+          "gridTemplateColumns": "329.625px 235.453px 235.453px 235.453px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 130,
+            "y": 4583,
+            "width": 1180,
+            "height": 339
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": false,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [
+          {
+            "selector": "a.btn.btn-primary",
+            "borderRadius": "12px"
+          },
+          {
+            "selector": "a.btn.btn-light",
+            "borderRadius": "12px"
+          },
+          {
+            "selector": "a.btn.btn-outline",
+            "borderRadius": "12px"
+          },
+          {
+            "selector": "article.program-card",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "article.program-card",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "article.program-card",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "div.consult-strip",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "a.btn.btn-primary",
+            "borderRadius": "12px"
+          }
+        ],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    },
+    "768x1024": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-768x1024-full.png",
+        "fold": "viewport-768x1024-fold.png",
+        "clip": null
+      },
+      "title": "Aha Learning — Learning that sparks an “aha.”",
+      "bodyCanvasHex": "#FFFFFF",
+      "bodyInkHex": "#183F34",
+      "bodyFontFamily": "Arial, Helvetica, sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 8,
+            "sampleSelectors": [
+              "span.bar",
+              "a.btn.btn-primary",
+              "a.btn.btn-light",
+              "div.cta-panel"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 4,
+            "sampleSelectors": [
+              "body",
+              "header.site-header",
+              "section.hero",
+              "div.consult-strip"
+            ]
+          },
+          {
+            "hex": "#F6F8F5",
+            "raw": "rgb(246, 248, 245)",
+            "count": 1,
+            "sampleSelectors": [
+              "section.section.section-programs"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn.btn-light"
+            ]
+          },
+          {
+            "hex": "#F4F6F3",
+            "raw": "rgb(244, 246, 243)",
+            "count": 1,
+            "sampleSelectors": [
+              "footer.site-footer"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#183F34",
+            "raw": "rgb(24, 63, 52)",
+            "count": 39,
+            "sampleSelectors": [
+              "body",
+              "p.eyebrow.eyebrow-gold",
+              "p",
+              "a.text-link"
+            ]
+          },
+          {
+            "hex": "#647069",
+            "raw": "rgb(100, 112, 105)",
+            "count": 25,
+            "sampleSelectors": [
+              "span.brand-tagline",
+              "p",
+              "p.eyebrow",
+              "p.section-lead"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 15,
+            "sampleSelectors": [
+              "span.brand-name",
+              "h1",
+              "span.accent",
+              "h2.section-title"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 6,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "a.btn.btn-light",
+              "h2",
+              "em"
+            ]
+          },
+          {
+            "hex": "#C8A12E",
+            "raw": "rgb(200, 161, 46)",
+            "count": 6,
+            "sampleSelectors": [
+              "span.step-num",
+              "p.footer-cycle",
+              "button.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.88)",
+            "raw": "rgba(255, 255, 255, 0.88)",
+            "count": 2,
+            "sampleSelectors": [
+              "p.eyebrow.eyebrow-gold",
+              "p"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#DFE5DF",
+            "raw": "rgb(223, 229, 223)",
+            "count": 12,
+            "sampleSelectors": [
+              "div.vision-grid",
+              "div.consult-strip",
+              "li.step",
+              "li"
+            ]
+          },
+          {
+            "hex": "#C9D1C9",
+            "raw": "rgb(201, 209, 201)",
+            "count": 6,
+            "sampleSelectors": [
+              "input#consult-name",
+              "input#consult-email",
+              "input#consult-learner",
+              "input#consult-program"
+            ]
+          },
+          {
+            "hex": "#C8A12E",
+            "raw": "rgb(200, 161, 46)",
+            "count": 5,
+            "sampleSelectors": [
+              "a.btn.btn-outline",
+              "a.text-link"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 4,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "a.btn.btn-light",
+              "button.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn.btn-light"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "brand",
+          "selector": "a.brand",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 17,
+            "width": 181,
+            "height": 37
+          },
+          "estimatedLines": 2,
+          "charCount": 36,
+          "textSnippet": "Aha Learning Wonder. Create. Uplift."
+        },
+        {
+          "role": "brand",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 72,
+            "width": 728,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Schedule a Consultation"
+        },
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "34px",
+          "fontWeight": "800",
+          "lineHeight": "36.72px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 458,
+            "width": 688,
+            "height": 37
+          },
+          "estimatedLines": 1,
+          "charCount": 30,
+          "textSnippet": "Learning that sparks an “aha.”"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "30px",
+          "fontWeight": "800",
+          "lineHeight": "34.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 809,
+            "width": 688,
+            "height": 69
+          },
+          "estimatedLines": 2,
+          "charCount": 33,
+          "textSnippet": "Reshaping learningfor the AI era."
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "28px",
+          "fontWeight": "800",
+          "lineHeight": "32.2px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 24,
+            "y": 4368,
+            "width": 460,
+            "height": 32
+          },
+          "estimatedLines": 1,
+          "charCount": 34,
+          "textSnippet": "Let’s find the right path for you."
+        },
+        {
+          "role": "h2",
+          "selector": "h2.footer-heading",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "800",
+          "lineHeight": "normal",
+          "letterSpacing": "2.34px",
+          "textTransform": "uppercase",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 5931,
+            "width": 688,
+            "height": 15
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Stay Connected"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "800",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 1633,
+            "width": 688,
+            "height": 59
+          },
+          "estimatedLines": 2,
+          "charCount": 20,
+          "textSnippet": "Brighter Bee Academy"
+        },
+        {
+          "role": "p",
+          "selector": "p",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "28.05px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 519,
+            "width": 480,
+            "height": 56
+          },
+          "estimatedLines": 2,
+          "charCount": 114,
+          "textSnippet": "Personalized mentorship, online and in your community, helping curious learners build skil"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "12px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "2.64px",
+          "textTransform": "uppercase",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 777,
+            "width": 688,
+            "height": 14
+          },
+          "estimatedLines": 1,
+          "charCount": 18,
+          "textSnippet": "About Aha Learning"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow.eyebrow-gold",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "27.2px",
+          "letterSpacing": "3.52px",
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 963,
+            "width": 688,
+            "height": 27
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Our Vision"
+        },
+        {
+          "role": "p",
+          "selector": "p.section-lead",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 64,
+            "y": 1472,
+            "width": 640,
+            "height": 51
+          },
+          "estimatedLines": 2,
+          "charCount": 98,
+          "textSnippet": "Led by their own founders and teachers. Sparking “aha” moments and building skills for the"
+        },
+        {
+          "role": "p",
+          "selector": "p.program-kind",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "11px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "3.08px",
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 1698,
+            "width": 688,
+            "height": 12
+          },
+          "estimatedLines": 1,
+          "charCount": 6,
+          "textSnippet": "Online"
+        },
+        {
+          "role": "p",
+          "selector": "p.form-note",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 5653,
+            "width": 688,
+            "height": 15
+          },
+          "estimatedLines": 1,
+          "charCount": 69,
+          "textSnippet": "Requests go straight to our inbox. We’ll always reply by email first."
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 6146,
+            "width": 40,
+            "height": 17
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button.menu-button",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#000000",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "8px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 684,
+            "y": 14,
+            "width": 44,
+            "height": 44
+          },
+          "estimatedLines": 3,
+          "charCount": 0,
+          "textSnippet": ""
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 72,
+            "width": 728,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Schedule a Consultation"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-light",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "999px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 607,
+            "width": 189,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Explore Programs"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-outline",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 4px 0px",
+          "borderLeft": "none",
+          "borderBottom": "2px solid #C8A12E",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 1199,
+            "width": 170,
+            "height": 24
+          },
+          "estimatedLines": 1,
+          "charCount": 19,
+          "textSnippet": "Learn More About Us"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 5587,
+            "width": 688,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 22,
+          "textSnippet": "Request a Consultation"
+        },
+        {
+          "role": "footer-link",
+          "selector": "a.brand",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 5783,
+            "width": 181,
+            "height": 37
+          },
+          "estimatedLines": 2,
+          "charCount": 36,
+          "textSnippet": "Aha Learning Wonder. Create. Uplift."
+        },
+        {
+          "role": "footer-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 40,
+            "y": 6146,
+            "width": 40,
+            "height": 17
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        }
+      ],
+      "fonts": {
+        "loadedWebfonts": [],
+        "hasOsLockedFonts": false,
+        "portabilityRisk": "low",
+        "stacks": [
+          {
+            "declared": "Arial, Helvetica, sans-serif",
+            "roles": [
+              "body",
+              "brand",
+              "h1",
+              "h2",
+              "h3",
+              "p",
+              "nav-link",
+              "button-cta",
+              "footer-link"
+            ],
+            "resolvedFamily": "Arial",
+            "resolutionSource": "local-os",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          },
+          {
+            "declared": "Arial",
+            "roles": [
+              "button-cta"
+            ],
+            "resolvedFamily": "Arial",
+            "resolutionSource": "local-os",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          }
+        ]
+      },
+      "landmarks": [
+        {
+          "selector": "header.site-header",
+          "display": "block",
+          "position": "relative",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 138
+          }
+        },
+        {
+          "selector": "main",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 138,
+            "width": 768,
+            "height": 5608
+          }
+        },
+        {
+          "selector": "section.hero",
+          "display": "block",
+          "position": "relative",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 138,
+            "width": 768,
+            "height": 575
+          }
+        },
+        {
+          "selector": "section.section.section-about",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "64px 0px 64px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 713,
+            "width": 768,
+            "height": 574
+          }
+        },
+        {
+          "selector": "section.section.section-programs",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "64px 0px 64px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 1287,
+            "width": 768,
+            "height": 1273
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 1563,
+            "width": 688,
+            "height": 233
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 1840,
+            "width": 688,
+            "height": 208
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 2092,
+            "width": 688,
+            "height": 208
+          }
+        },
+        {
+          "selector": "section.section.section-approach",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "64px 0px 64px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 2560,
+            "width": 768,
+            "height": 1040
+          }
+        },
+        {
+          "selector": "section.cta-split",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "768px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3600,
+            "width": 768,
+            "height": 1007
+          }
+        },
+        {
+          "selector": "section.section.section-consult",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "64px 0px 64px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 4607,
+            "width": 768,
+            "height": 1139
+          }
+        },
+        {
+          "selector": "footer.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 5746,
+            "width": 768,
+            "height": 874
+          }
+        },
+        {
+          "selector": "nav.footer-col",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 6113,
+            "width": 332,
+            "height": 243
+          }
+        },
+        {
+          "selector": "nav.footer-col",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 6392,
+            "width": 332,
+            "height": 123
+          }
+        }
+      ],
+      "layoutWrappers": [
+        {
+          "selector": "div.container.header-inner",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "14px 0px 14px 0px",
+          "marginBottom": "0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 0,
+            "width": 688,
+            "height": 72
+          }
+        },
+        {
+          "selector": "div.vision-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "44px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "36px",
+          "gridTemplateColumns": "688px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 918,
+            "width": 688,
+            "height": 245
+          }
+        },
+        {
+          "selector": "div.program-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "44px",
+          "gridTemplateColumns": "688px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 1563,
+            "width": 688,
+            "height": 737
+          }
+        },
+        {
+          "selector": "div.consult-strip",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "28px 24px 28px 24px",
+          "marginBottom": "0px",
+          "gap": "20px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 40,
+            "y": 2348,
+            "width": 688,
+            "height": 148
+          }
+        },
+        {
+          "selector": "div.program-card-links",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "10px 16px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "flow-start",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 1774,
+            "width": 688,
+            "height": 22
+          }
+        },
+        {
+          "selector": "div.approach-head",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "8px",
+          "gap": "20px",
+          "gridTemplateColumns": "none",
+          "alignItems": "flow-start",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 2624,
+            "width": 688,
+            "height": 101
+          }
+        },
+        {
+          "selector": "div.cta-panel",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 24px 56px 24px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 4229,
+            "width": 768,
+            "height": 378
+          }
+        },
+        {
+          "selector": "div.cta-panel-inner",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "460px",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 24,
+            "y": 4285,
+            "width": 460,
+            "height": 266
+          }
+        },
+        {
+          "selector": "div.container.consult-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "40px",
+          "gridTemplateColumns": "688px",
+          "alignItems": "start",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 4671,
+            "width": 688,
+            "height": 1011
+          }
+        },
+        {
+          "selector": "div.footer-brand-row",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "36px 0px 36px 0px",
+          "marginBottom": "0px",
+          "gap": "16px",
+          "gridTemplateColumns": "none",
+          "alignItems": "flow-start",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 40,
+            "y": 5747,
+            "width": 688,
+            "height": 144
+          }
+        },
+        {
+          "selector": "div.footer-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "40px 0px 40px 0px",
+          "marginBottom": "0px",
+          "gap": "36px 24px",
+          "gridTemplateColumns": "332px 332px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 40,
+            "y": 5891,
+            "width": 688,
+            "height": 664
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": false,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [
+          {
+            "selector": "button.menu-button",
+            "borderRadius": "8px"
+          },
+          {
+            "selector": "span.bar",
+            "borderRadius": "2px"
+          },
+          {
+            "selector": "span.bar",
+            "borderRadius": "2px"
+          },
+          {
+            "selector": "span.bar",
+            "borderRadius": "2px"
+          },
+          {
+            "selector": "a.btn.btn-primary",
+            "borderRadius": "12px"
+          },
+          {
+            "selector": "img.hero-photo",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "a.btn.btn-light",
+            "borderRadius": "999px"
+          },
+          {
+            "selector": "div.consult-strip",
+            "borderRadius": "16px"
+          }
+        ],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    },
+    "375x812": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-375x812-full.png",
+        "fold": "viewport-375x812-fold.png",
+        "clip": null
+      },
+      "title": "Aha Learning — Learning that sparks an “aha.”",
+      "bodyCanvasHex": "#FFFFFF",
+      "bodyInkHex": "#183F34",
+      "bodyFontFamily": "Arial, Helvetica, sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 8,
+            "sampleSelectors": [
+              "span.bar",
+              "a.btn.btn-primary",
+              "a.btn.btn-light",
+              "div.cta-panel"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 4,
+            "sampleSelectors": [
+              "body",
+              "header.site-header",
+              "section.hero",
+              "div.consult-strip"
+            ]
+          },
+          {
+            "hex": "#F6F8F5",
+            "raw": "rgb(246, 248, 245)",
+            "count": 1,
+            "sampleSelectors": [
+              "section.section.section-programs"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn.btn-light"
+            ]
+          },
+          {
+            "hex": "#F4F6F3",
+            "raw": "rgb(244, 246, 243)",
+            "count": 1,
+            "sampleSelectors": [
+              "footer.site-footer"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#183F34",
+            "raw": "rgb(24, 63, 52)",
+            "count": 39,
+            "sampleSelectors": [
+              "body",
+              "p.eyebrow.eyebrow-gold",
+              "p",
+              "a.text-link"
+            ]
+          },
+          {
+            "hex": "#647069",
+            "raw": "rgb(100, 112, 105)",
+            "count": 25,
+            "sampleSelectors": [
+              "span.brand-tagline",
+              "p",
+              "p.eyebrow",
+              "p.section-lead"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 15,
+            "sampleSelectors": [
+              "span.brand-name",
+              "h1",
+              "span.accent",
+              "h2.section-title"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 6,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "a.btn.btn-light",
+              "h2",
+              "em"
+            ]
+          },
+          {
+            "hex": "#C8A12E",
+            "raw": "rgb(200, 161, 46)",
+            "count": 6,
+            "sampleSelectors": [
+              "span.step-num",
+              "p.footer-cycle",
+              "button.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.88)",
+            "raw": "rgba(255, 255, 255, 0.88)",
+            "count": 2,
+            "sampleSelectors": [
+              "p.eyebrow.eyebrow-gold",
+              "p"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#DFE5DF",
+            "raw": "rgb(223, 229, 223)",
+            "count": 12,
+            "sampleSelectors": [
+              "div.vision-grid",
+              "div.consult-strip",
+              "li.step",
+              "li"
+            ]
+          },
+          {
+            "hex": "#C9D1C9",
+            "raw": "rgb(201, 209, 201)",
+            "count": 6,
+            "sampleSelectors": [
+              "input#consult-name",
+              "input#consult-email",
+              "input#consult-learner",
+              "input#consult-program"
+            ]
+          },
+          {
+            "hex": "#C8A12E",
+            "raw": "rgb(200, 161, 46)",
+            "count": 5,
+            "sampleSelectors": [
+              "a.btn.btn-outline",
+              "a.text-link"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 4,
+            "sampleSelectors": [
+              "a.btn.btn-primary",
+              "a.btn.btn-light",
+              "button.btn.btn-primary"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn.btn-light"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "brand",
+          "selector": "a.brand",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 17,
+            "width": 181,
+            "height": 37
+          },
+          "estimatedLines": 2,
+          "charCount": 36,
+          "textSnippet": "Aha Learning Wonder. Create. Uplift."
+        },
+        {
+          "role": "brand",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 72,
+            "width": 335,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Schedule a Consultation"
+        },
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "34px",
+          "fontWeight": "800",
+          "lineHeight": "36.72px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 458,
+            "width": 335,
+            "height": 73
+          },
+          "estimatedLines": 2,
+          "charCount": 30,
+          "textSnippet": "Learning that sparks an “aha.”"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "30px",
+          "fontWeight": "800",
+          "lineHeight": "34.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 874,
+            "width": 335,
+            "height": 69
+          },
+          "estimatedLines": 2,
+          "charCount": 33,
+          "textSnippet": "Reshaping learningfor the AI era."
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "28px",
+          "fontWeight": "800",
+          "lineHeight": "32.2px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 24,
+            "y": 4463,
+            "width": 327,
+            "height": 64
+          },
+          "estimatedLines": 2,
+          "charCount": 34,
+          "textSnippet": "Let’s find the right path for you."
+        },
+        {
+          "role": "h2",
+          "selector": "h2.footer-heading",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "800",
+          "lineHeight": "normal",
+          "letterSpacing": "2.34px",
+          "textTransform": "uppercase",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 6125,
+            "width": 335,
+            "height": 15
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Stay Connected"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "800",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 1832,
+            "width": 335,
+            "height": 59
+          },
+          "estimatedLines": 2,
+          "charCount": 20,
+          "textSnippet": "Brighter Bee Academy"
+        },
+        {
+          "role": "p",
+          "selector": "p",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "28.05px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 555,
+            "width": 335,
+            "height": 84
+          },
+          "estimatedLines": 3,
+          "charCount": 114,
+          "textSnippet": "Personalized mentorship, online and in your community, helping curious learners build skil"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "12px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "2.64px",
+          "textTransform": "uppercase",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 842,
+            "width": 335,
+            "height": 14
+          },
+          "estimatedLines": 1,
+          "charCount": 18,
+          "textSnippet": "About Aha Learning"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow.eyebrow-gold",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "27.2px",
+          "letterSpacing": "3.52px",
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 1028,
+            "width": 335,
+            "height": 27
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Our Vision"
+        },
+        {
+          "role": "p",
+          "selector": "p.section-lead",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 1645,
+            "width": 335,
+            "height": 77
+          },
+          "estimatedLines": 3,
+          "charCount": 98,
+          "textSnippet": "Led by their own founders and teachers. Sparking “aha” moments and building skills for the"
+        },
+        {
+          "role": "p",
+          "selector": "p.program-kind",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "11px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "3.08px",
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 1897,
+            "width": 335,
+            "height": 12
+          },
+          "estimatedLines": 1,
+          "charCount": 6,
+          "textSnippet": "Online"
+        },
+        {
+          "role": "p",
+          "selector": "p.form-note",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "left",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#647069",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 5832,
+            "width": 335,
+            "height": 30
+          },
+          "estimatedLines": 2,
+          "charCount": 69,
+          "textSnippet": "Requests go straight to our inbox. We’ll always reply by email first."
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 6363,
+            "width": 40,
+            "height": 17
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button.menu-button",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#000000",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "8px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 311,
+            "y": 14,
+            "width": 44,
+            "height": 44
+          },
+          "estimatedLines": 3,
+          "charCount": 0,
+          "textSnippet": ""
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 72,
+            "width": 335,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Schedule a Consultation"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-light",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "999px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 672,
+            "width": 189,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Explore Programs"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn.btn-outline",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 4px 0px",
+          "borderLeft": "none",
+          "borderBottom": "2px solid #C8A12E",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 1372,
+            "width": 170,
+            "height": 24
+          },
+          "estimatedLines": 1,
+          "charCount": 19,
+          "textSnippet": "Learn More About Us"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button.btn.btn-primary",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": "#123F32",
+          "padding": "14px 28px 14px 28px",
+          "borderLeft": "2px solid #123F32",
+          "borderBottom": "2px solid #123F32",
+          "borderRadius": "12px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 5766,
+            "width": 335,
+            "height": 50
+          },
+          "estimatedLines": 1,
+          "charCount": 22,
+          "textSnippet": "Request a Consultation"
+        },
+        {
+          "role": "footer-link",
+          "selector": "a.brand",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#123F32",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 5977,
+            "width": 181,
+            "height": 37
+          },
+          "estimatedLines": 2,
+          "charCount": 36,
+          "textSnippet": "Aha Learning Wonder. Create. Uplift."
+        },
+        {
+          "role": "footer-link",
+          "selector": "a",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#183F34",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 20,
+            "y": 6363,
+            "width": 40,
+            "height": 17
+          },
+          "estimatedLines": 1,
+          "charCount": 4,
+          "textSnippet": "Home"
+        }
+      ],
+      "fonts": {
+        "loadedWebfonts": [],
+        "hasOsLockedFonts": false,
+        "portabilityRisk": "low",
+        "stacks": [
+          {
+            "declared": "Arial, Helvetica, sans-serif",
+            "roles": [
+              "body",
+              "brand",
+              "h1",
+              "h2",
+              "h3",
+              "p",
+              "nav-link",
+              "button-cta",
+              "footer-link"
+            ],
+            "resolvedFamily": "Arial",
+            "resolutionSource": "local-os",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          },
+          {
+            "declared": "Arial",
+            "roles": [
+              "button-cta"
+            ],
+            "resolvedFamily": "Arial",
+            "resolutionSource": "local-os",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          }
+        ]
+      },
+      "landmarks": [
+        {
+          "selector": "header.site-header",
+          "display": "block",
+          "position": "relative",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 375,
+            "height": 138
+          }
+        },
+        {
+          "selector": "main",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 138,
+            "width": 375,
+            "height": 5802
+          }
+        },
+        {
+          "selector": "section.hero",
+          "display": "block",
+          "position": "relative",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 138,
+            "width": 375,
+            "height": 640
+          }
+        },
+        {
+          "selector": "section.section.section-about",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "64px 0px 64px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 778,
+            "width": 375,
+            "height": 683
+          }
+        },
+        {
+          "selector": "section.section.section-programs",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "64px 0px 64px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 1460,
+            "width": 375,
+            "height": 1391
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 1762,
+            "width": 335,
+            "height": 257
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 2063,
+            "width": 335,
+            "height": 232
+          }
+        },
+        {
+          "selector": "article.program-card",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 2339,
+            "width": 335,
+            "height": 232
+          }
+        },
+        {
+          "selector": "section.section.section-approach",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "64px 0px 64px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 2851,
+            "width": 375,
+            "height": 1139
+          }
+        },
+        {
+          "selector": "section.cta-split",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "375px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3990,
+            "width": 375,
+            "height": 770
+          }
+        },
+        {
+          "selector": "section.section.section-consult",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "64px 0px 64px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 4760,
+            "width": 375,
+            "height": 1180
+          }
+        },
+        {
+          "selector": "footer.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 5940,
+            "width": 375,
+            "height": 929
+          }
+        },
+        {
+          "selector": "nav.footer-col",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 6330,
+            "width": 156,
+            "height": 261
+          }
+        },
+        {
+          "selector": "nav.footer-col",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 6627,
+            "width": 156,
+            "height": 123
+          }
+        }
+      ],
+      "layoutWrappers": [
+        {
+          "selector": "div.container.header-inner",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "14px 0px 14px 0px",
+          "marginBottom": "0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 0,
+            "width": 335,
+            "height": 72
+          }
+        },
+        {
+          "selector": "div.vision-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "44px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "36px",
+          "gridTemplateColumns": "335px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 983,
+            "width": 335,
+            "height": 354
+          }
+        },
+        {
+          "selector": "div.program-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "44px",
+          "gridTemplateColumns": "335px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 1762,
+            "width": 335,
+            "height": 809
+          }
+        },
+        {
+          "selector": "div.consult-strip",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "28px 24px 28px 24px",
+          "marginBottom": "0px",
+          "gap": "20px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "borderTop": "1px solid #DFE5DF",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 2619,
+            "width": 335,
+            "height": 168
+          }
+        },
+        {
+          "selector": "div.program-card-links",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "10px 16px",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "flow-start",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 1997,
+            "width": 335,
+            "height": 22
+          }
+        },
+        {
+          "selector": "div.approach-head",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "8px",
+          "gap": "20px",
+          "gridTemplateColumns": "none",
+          "alignItems": "flow-start",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 2915,
+            "width": 335,
+            "height": 101
+          }
+        },
+        {
+          "selector": "div.cta-panel",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 24px 56px 24px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "center",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 4297,
+            "width": 375,
+            "height": 463
+          }
+        },
+        {
+          "selector": "div.cta-panel-inner",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "460px",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 24,
+            "y": 4353,
+            "width": 327,
+            "height": 351
+          }
+        },
+        {
+          "selector": "div.container.consult-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "marginBottom": "0px",
+          "gap": "40px",
+          "gridTemplateColumns": "335px",
+          "alignItems": "start",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 4824,
+            "width": 335,
+            "height": 1052
+          }
+        },
+        {
+          "selector": "div.footer-brand-row",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "36px 0px 36px 0px",
+          "marginBottom": "0px",
+          "gap": "16px",
+          "gridTemplateColumns": "none",
+          "alignItems": "flow-start",
+          "justifyContent": "space-between",
+          "borderTop": "none",
+          "borderBottom": "1px solid #DFE5DF",
+          "rect": {
+            "x": 20,
+            "y": 5941,
+            "width": 335,
+            "height": 144
+          }
+        },
+        {
+          "selector": "div.footer-grid",
+          "display": "grid",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "40px 0px 40px 0px",
+          "marginBottom": "0px",
+          "gap": "36px 24px",
+          "gridTemplateColumns": "155.5px 155.5px",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 20,
+            "y": 6085,
+            "width": 335,
+            "height": 705
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": false,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [
+          {
+            "selector": "button.menu-button",
+            "borderRadius": "8px"
+          },
+          {
+            "selector": "span.bar",
+            "borderRadius": "2px"
+          },
+          {
+            "selector": "span.bar",
+            "borderRadius": "2px"
+          },
+          {
+            "selector": "span.bar",
+            "borderRadius": "2px"
+          },
+          {
+            "selector": "a.btn.btn-primary",
+            "borderRadius": "12px"
+          },
+          {
+            "selector": "img.hero-photo",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "a.btn.btn-light",
+            "borderRadius": "999px"
+          },
+          {
+            "selector": "div.consult-strip",
+            "borderRadius": "16px"
+          }
+        ],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    }
+  },
+  "interactions": {
+    "hover": [
+      {
+        "selector": "header nav a",
+        "before": {
+          "color": "rgb(18, 63, 50)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(18, 63, 50)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0s"
+        },
+        "after": {
+          "color": "rgb(18, 63, 50)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(18, 63, 50)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": []
+      },
+      {
+        "selector": "a[class*='cta'], a[class*='btn']",
+        "before": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(18, 63, 50)",
+          "borderColor": "rgb(18, 63, 50)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0s"
+        },
+        "after": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(39, 94, 77)",
+          "borderColor": "rgb(39, 94, 77)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": [
+          "backgroundColor",
+          "borderColor"
+        ]
+      },
+      {
+        "selector": "button:not([aria-selected='true'])",
+        "before": {
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(0, 0, 0)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0s"
+        },
+        "after": {
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(0, 0, 0)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": []
+      }
+    ],
+    "focusVisible": [
+      {
+        "tag": "a",
+        "text": "Built on WIX Headless",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(233, 199, 86)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(233, 199, 86)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "Aha Learning Wonder. Create. Uplift.",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(233, 199, 86)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(233, 199, 86)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      }
+    ],
+    "scroll": {
+      "before": {
+        "position": "static",
+        "top": 0,
+        "backgroundColor": "rgb(255, 255, 255)"
+      },
+      "after": {
+        "scrollY": 600,
+        "position": "static",
+        "top": -600,
+        "backgroundColor": "rgb(255, 255, 255)"
+      }
+    },
+    "click": null,
+    "clicks": []
+  },
+  "reducedMotion": {
+    "viewport": "1440x900",
+    "screenshot": "reduced-motion-1440x900.png",
+    "prefersReducedMotionMatched": true,
+    "samples": [
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "button",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "section",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "section",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      }
+    ]
+  },
+  "screenshots": [
+    "viewport-1440x900-full.png",
+    "viewport-1440x900-fold.png",
+    "viewport-768x1024-full.png",
+    "viewport-768x1024-fold.png",
+    "viewport-375x812-full.png",
+    "viewport-375x812-fold.png",
+    "reduced-motion-1440x900.png"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "schema": "website-taste-transfer.evidence.v1",
+  "sourceUrl": "https://headless-loiklidkqha-pamelazhao3-140b.wix-site-host.com/about",
+  "transportUsed": "http",
+  "capturedAt": "2026-12-20T03:13:54.172Z",
+  "viewports": {
+    "1440x900": {
+      "httpStatus": 404,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-1440x900-full.png",
+        "fold": "viewport-1440x900-fold.png",
+        "clip": null
+      },
+      "title": "301 Moved Permanently",
+      "bodyCanvasHex": "rgba(0, 0, 0, 0)",
+      "bodyInkHex": "#000000",
+      "bodyFontFamily": "Times",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [],
+        "ink": [
+          {
+            "hex": "#000000",
+            "raw": "rgb(0, 0, 0)",
+            "count": 3,
+            "sampleSelectors": [
+              "body",
+              "h1",
+              "center"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#808080",
+            "raw": "rgb(128, 128, 128)",
+            "count": 1,
+            "sampleSelectors": [
+              "hr"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "Times",
+          "fontSize": "32px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "-webkit-center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#000000",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 8,
+            "y": 8,
+            "width": 1424,
+            "height": 37
+          },
+          "estimatedLines": 1,
+          "charCount": 21,
+          "textSnippet": "301 Moved Permanently"
+        }
+      ],
+      "fonts": {
+        "loadedWebfonts": [],
+        "hasOsLockedFonts": true,
+        "portabilityRisk": "medium",
+        "stacks": [
+          {
+            "declared": "Times",
+            "roles": [
+              "body",
+              "h1"
+            ],
+            "resolvedFamily": "Times",
+            "resolutionSource": "local-os",
+            "osLocked": true,
+            "portabilityRisk": "medium",
+            "fallbackGuidance": "Resolved to local font 'Times' without @font-face; verify cross-OS availability or add explicit fallback tolerances."
+          }
+        ]
+      },
+      "landmarks": [],
+      "layoutWrappers": [],
+      "omissions": {
+        "zeroBorderRadius": true,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    },
+    "375x812": {
+      "httpStatus": 404,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-375x812-full.png",
+        "fold": "viewport-375x812-fold.png",
+        "clip": null
+      },
+      "title": "301 Moved Permanently",
+      "bodyCanvasHex": "rgba(0, 0, 0, 0)",
+      "bodyInkHex": "#000000",
+      "bodyFontFamily": "Times",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [],
+        "ink": [
+          {
+            "hex": "#000000",
+            "raw": "rgb(0, 0, 0)",
+            "count": 3,
+            "sampleSelectors": [
+              "body",
+              "h1",
+              "center"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#808080",
+            "raw": "rgb(128, 128, 128)",
+            "count": 1,
+            "sampleSelectors": [
+              "hr"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "Times",
+          "fontSize": "32px",
+          "fontWeight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "-webkit-center",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#000000",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 8,
+            "y": 8,
+            "width": 359,
+            "height": 37
+          },
+          "estimatedLines": 1,
+          "charCount": 21,
+          "textSnippet": "301 Moved Permanently"
+        }
+      ],
+      "fonts": {
+        "loadedWebfonts": [],
+        "hasOsLockedFonts": true,
+        "portabilityRisk": "medium",
+        "stacks": [
+          {
+            "declared": "Times",
+            "roles": [
+              "body",
+              "h1"
+            ],
+            "resolvedFamily": "Times",
+            "resolutionSource": "local-os",
+            "osLocked": true,
+            "portabilityRisk": "medium",
+            "fallbackGuidance": "Resolved to local font 'Times' without @font-face; verify cross-OS availability or add explicit fallback tolerances."
+          }
+        ]
+      },
+      "landmarks": [],
+      "layoutWrappers": [],
+      "omissions": {
+        "zeroBorderRadius": true,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    }
+  },
+  "interactions": null,
+  "reducedMotion": null,
+  "screenshots": [
+    "viewport-1440x900-full.png",
+    "viewport-1440x900-fold.png",
+    "viewport-375x812-full.png",
+    "viewport-375x812-fold.png"
+  ]
+}

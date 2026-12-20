@@ -1,0 +1,24 @@
+{
+  "name": "aha-learning-compliance-sentinel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aha Learning Inc. Milestone 1 — 6-Suite Playwright NJDPA A5328 Zero-Ad-Tech Compliance, SEO, Conversion & Release-Gate Sentinel",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test:local": "node ./scripts/run-local-sentinel.mjs",
+    "serve:local": "node ./scripts/run-local-sentinel.mjs --serve-only --port 8788",
+    "test:staging": "playwright test",
+    "test:prod": "SENTINEL_MODE=production BASE_URL=https://ahalearninginc.org playwright test",
+    "check:gates": "node ./scripts/check-release-gates.mjs",
+    "check:gates:expect-blocked": "node ./scripts/check-release-gates.mjs --expect-blocked",
+    "verify:all": "npm run test:local && npm run check:gates:expect-blocked"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

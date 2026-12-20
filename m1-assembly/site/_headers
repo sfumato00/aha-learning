@@ -1,0 +1,21 @@
+# Ahalearning Inc. — Cloudflare Pages Security & Zero-Ad-Tech Edge Headers
+# Enforces NJDPA + A5328 zero third-party script & zero embedded tracker isolation
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=(), browsing-topics=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+
+# Scoped exception for 501(c)(3) zero-fee Zeffy charitable donation frame on /donate only
+/donate
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.zeffy.com https://zeffy.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://www.zeffy.com; upgrade-insecure-requests
+
+/assets/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/legal/*
+  Cache-Control: no-store

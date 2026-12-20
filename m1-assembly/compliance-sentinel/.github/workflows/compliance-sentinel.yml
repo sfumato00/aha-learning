@@ -1,0 +1,144 @@
+name: Aha Learning Compliance & Conversion Sentinel (Suites A–F)
+
+on:
+  pull_request:
+    paths:
+      - 'aha-learning-5yr/m1-assembly/**'
+  push:
+    branches:
+      - main
+    paths:
+      - 'aha-learning-5yr/m1-assembly/**'
+  schedule:
+    # Weekly Sunday 02:00 ET (07:00 UTC) live production compliance audit
+    - cron: '0 7 * * 0'
+  workflow_dispatch:
+    inputs:
+      target_mode:
+        description: 'Execution mode (staging or production)'
+        required: true
+        default: 'staging'
+        type: choice
+        options:
+          - staging
+          - production
+      base_url:
+        description: 'Optional override URL (defaults to local emulator for staging or https://ahalearninginc.org for production)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: compliance-sentinel-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  staging-verifier-and-gates:
+    name: Zero-Dependency Staging Verifier, QuickBooks Tests & H1–H4 Gate Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run QuickBooks 6-Class CSV & /api/receipt Unit Tests
+        run: node aha-learning-5yr/m1-assembly/payments-qb/test_qb_export.mjs
+
+      - name: Run Zero-Dependency 6-Suite Local Staging Compliance Sentinel
+        run: node aha-learning-5yr/m1-assembly/compliance-sentinel/scripts/run-local-sentinel.mjs
+
+      - name: Verify HARD STOP GATES H1–H4 Release Blocker
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.target_mode }}" = "production" ]; then
+            echo "Production audit mode: enforcing strict H1–H4 unlock check"
+            node aha-learning-5yr/m1-assembly/compliance-sentinel/scripts/check-release-gates.mjs
+          else
+            echo "PR / Staging mode: verifying H3 staging pass & H1/H2/H4 safety locks"
+            node aha-learning-5yr/m1-assembly/compliance-sentinel/scripts/check-release-gates.mjs --expect-blocked
+          fi
+
+      - name: Upload H3 Staging Sentinel Evidence JSON
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: h3-staging-sentinel-evidence
+          path: aha-learning-5yr/m1-assembly/gates/h3-sentinel-evidence.json
+          retention-days: 90
+
+  playwright-browser-sentinel:
+    name: Playwright Chromium 6-Suite NJDPA A5328 & Conversion Audit
+    runs-on: ubuntu-latest
+    needs: staging-verifier-and-gates
+    defaults:
+      run:
+        working-directory: aha-learning-5yr/m1-assembly/compliance-sentinel
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Playwright Dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Install Chromium Browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Execute Playwright 6-Suite Compliance Sentinel
+        env:
+          SENTINEL_MODE: ${{ (github.event_name == 'schedule' || inputs.target_mode == 'production') && 'production' || 'staging' }}
+          BASE_URL: ${{ inputs.base_url != '' && inputs.base_url || ((github.event_name == 'schedule' || inputs.target_mode == 'production') && 'https://ahalearninginc.org' || 'http://127.0.0.1:8788') }}
+          START_LOCAL_SERVER: ${{ (github.event_name == 'schedule' || inputs.target_mode == 'production' || inputs.base_url != '') && '0' || '1' }}
+          RECORD_HAR: '1'
+        run: npx playwright test
+
+      - name: Archive Playwright Report, Failure Traces & Zero-Ad-Tech HAR Evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-compliance-sentinel-${{ github.run_id }}
+          path: |
+            aha-learning-5yr/m1-assembly/compliance-sentinel/artifacts/playwright-report
+            aha-learning-5yr/m1-assembly/compliance-sentinel/artifacts/sentinel-results.json
+            aha-learning-5yr/m1-assembly/compliance-sentinel/artifacts/njdpa-zero-adtech-audit.har
+            aha-learning-5yr/m1-assembly/compliance-sentinel/artifacts/test-results
+          retention-days: 90
+
+  sentinel-failure-alert:
+    name: P0 Compliance Sentinel Failure Alert Hook
+    runs-on: ubuntu-latest
+    needs:
+      - staging-verifier-and-gates
+      - playwright-browser-sentinel
+    if: failure()
+    steps:
+      - name: Write P0 Triage Summary & Trigger Optional Alert Webhook
+        env:
+          ALERT_WEBHOOK_URL: ${{ secrets.SENTINEL_ALERT_WEBHOOK_URL }}
+          GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          {
+            echo "## P0 Compliance Sentinel Alert — Aha Learning Inc."
+            echo "- **Trigger:** \`${{ github.event_name }}\`"
+            echo "- **Run URL:** ${GITHUB_RUN_URL}"
+            echo "- **Immediate Action:** Follow \`aha-learning-5yr/m1-assembly/ops-handoff/04-sentinel-alert-response-guide.md\` (3-Step Coordinator Response Card)."
+            echo "- **Escalation Contact:** \`Info@ahalearninginc.org\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          if [ -n "$ALERT_WEBHOOK_URL" ]; then
+            curl -fsS -X POST "$ALERT_WEBHOOK_URL" \
+              -H "Content-Type: application/json" \
+              -d "{\"service\":\"aha-learning-compliance-sentinel\",\"severity\":\"P0\",\"event\":\"${{ github.event_name }}\",\"run_url\":\"${GITHUB_RUN_URL}\",\"runbook\":\"aha-learning-5yr/m1-assembly/ops-handoff/04-sentinel-alert-response-guide.md\"}"
+          else
+            echo "No SENTINEL_ALERT_WEBHOOK_URL secret configured; GitHub Actions email notification remains active."
+          fi

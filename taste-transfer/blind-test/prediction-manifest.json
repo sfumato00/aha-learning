@@ -1,0 +1,12 @@
+{
+  "schema": "website-taste-transfer.blind-test-prediction.v1",
+  "holdout_url": "https://headless-loiklidkqha-pamelazhao3-140b.wix-site-host.com/about",
+  "sealed_at_utc": "2026-12-20T03:13:23.492841+00:00",
+  "holdout_inspected_prior_to_seal": false,
+  "artifacts": {
+    "predicted-about/index.html": "61466db304163bd1708fee841efb2385845b095cf97e43ea367cba9de435d43a",
+    "out-predicted/viewport-1440x900-fold.png": "5d9407cf47ebeee3da9c7094b0f9587cbbfb8badfe60d78c9fb0dba06b180738",
+    "out-predicted/viewport-1440x900-full.png": "e7c223c7dfbd1301ca9947428f04657db01044714e9dee98d2f89ab1b91f1583",
+    "out-predicted/viewport-375x812-fold.png": "c54360da2496cd08d8e9ed788e80075ce45abd87527f4679b16f49d8cf3bff56"
+  }
+}

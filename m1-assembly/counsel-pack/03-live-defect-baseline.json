@@ -1,0 +1,496 @@
+{
+  "schema_version": "1.0.0",
+  "audit_date": "2026-12-19",
+  "task_slug": "12-19-aha-learning-m1-assembly",
+  "workstream_owner": "W1 (wt-counsel-pack)",
+  "organization": {
+    "legal_name": "Ahalearning Inc.",
+    "entity_type": "IRS 501(c)(3) Public Charity",
+    "ein": "92-2493977",
+    "irs_approval_month": "2023-04",
+    "official_contact_email": "Info@ahalearninginc.org",
+    "primary_domain": "https://ahalearninginc.org",
+    "physical_center": {
+      "brand_name": "Brighter Bee Academy",
+      "address": "251 Washington Street, Jersey City, NJ 07302",
+      "entity_nexus_status": "PENDING_COUNSEL_VERIFICATION (D-LEGAL-001)"
+    }
+  },
+  "summary_counts": {
+    "assets_audited": 6,
+    "total_defects": 18,
+    "p0_defects": 9,
+    "p1_defects": 9,
+    "remediation_workstreams": ["W1", "W2", "W3", "W4"],
+    "sentinel_suites": ["Suite A", "Suite B", "Suite C", "Suite D", "Suite E", "Suite F"]
+  },
+  "assets": [
+    {
+      "asset_id": "ASSET-01",
+      "name": "Production Umbrella Main Site",
+      "primary_url": "https://ahalearninginc.org",
+      "http_status_observed": 200,
+      "current_stack": "GoDaddy Website Builder 8.0 (Starfield Technologies, img1.wsimg.com, GoDaddy data-tccl telemetry, /ola/ appointments, orphaned GoDaddy Online Store)",
+      "target_m1_stack": "Cloudflare Pages static edge site (Deep Forest Green #143D30 + Warm Gold #C8A252 + Ivory #F8F6F0) with zero ad-tech scripts and 301 _redirects",
+      "defect_ids": ["DEF-001", "DEF-002", "DEF-003", "DEF-004", "DEF-005", "DEF-006", "DEF-018"]
+    },
+    {
+      "asset_id": "ASSET-02",
+      "name": "Vertical Registration SaaS — Sawyer for Business",
+      "primary_url": "https://www.hisawyer.com/aha-learning-inc",
+      "account_identifiers": {
+        "location_id": "47110",
+        "observed_live_classes": 8,
+        "observed_term": "Jan-Jun 2027 (Online Math: AMC 8 $3,036/sem, AMC 10, Math Olympiad G2-G5)"
+      },
+      "current_stack": "Sawyer for Business (already purchased; raw iframe embedded on ahalearninginc.org)",
+      "target_m1_stack": "Sawyer Grow retained & expanded (Math/English/Chinese + Brighter Bee location, bundles, 10% sibling rule) behind D-ARCH-001 Mode B zero-tracker native schedule cards + Parent/Guardian-Only external handoff",
+      "defect_ids": ["DEF-001", "DEF-007", "DEF-018"]
+    },
+    {
+      "asset_id": "ASSET-03",
+      "name": "Cross-Border Payment & Donation Rails",
+      "primary_url": "https://ahalearninginc.org/payment",
+      "secondary_urls": [
+        "https://ahalearninginc.org/donate",
+        "https://ahalearninginc.org/payment-new",
+        "https://ahalearninginc.org/payment-4",
+        "https://key.us/s/YBeyzzNmba"
+      ],
+      "current_stack": "0%-fee Zelle (ahalearninginc@gmail.com) + Alipay/WeChat Pay RMB (key.us/s/YBeyzzNmba) + PayPal NCP (TR34X2WMNA4TL) + legacy GoDaddy PayPal Webscr (/donate) + 5-step manual screenshot reconciliation",
+      "target_m1_stack": "Preserved 0%-fee Zelle & key.us RMB rails + bilingual EN/ZH 30-second structured receipt portal (/api/receipt Worker) exporting TechSoup QuickBooks Online Plus 6-Class CSV + 0%-fee Zeffy /donate",
+      "defect_ids": ["DEF-006", "DEF-008", "DEF-009"]
+    },
+    {
+      "asset_id": "ASSET-04",
+      "name": "Brighter Bee Academy (Hybrid Physical Center)",
+      "primary_url": "https://www.brighterbeeacad.com",
+      "secondary_urls": [
+        "https://www.brighterbeeacad.com/register",
+        "https://brighterbeeacad.as.me"
+      ],
+      "current_stack": "Classic Wix + Acuity Scheduling (251 Washington St, Jersey City, NJ 07302; 16 educators incl. shared faculty Mr. Jake, Dr. Qin, Ms. King)",
+      "target_m1_stack": "Interactive zero-tracker schedule & registration page backed by Sawyer Brighter Bee catalog + 1-cohort Acuity parallel run before cancelling Acuity ($324/yr savings)",
+      "defect_ids": ["DEF-010", "DEF-011", "DEF-018"]
+    },
+    {
+      "asset_id": "ASSET-05",
+      "name": "Learning Peers (1-on-1 Near-Peer Mentoring)",
+      "primary_url": "https://learningpeers.net",
+      "secondary_urls": [
+        "https://ahalearninginc.org/learning-peers"
+      ],
+      "current_stack": "WordPress + Jetpack + Course Pod live classrooms (Homework Hero & THE Elite Edge; Local Support North America & Global Connection China)",
+      "target_m1_stack": "WordPress MU-plugin compliance rescue (strip noindex/Site Title, fix dead CTAs, enforce Pre-Classroom VPC Recording Consent + TTL, apply D-LEGAL-002 tutor mode switch) + unified learning-peers.html entry",
+      "defect_ids": ["DEF-012", "DEF-013", "DEF-014", "DEF-015", "DEF-018"]
+    },
+    {
+      "asset_id": "ASSET-06",
+      "name": "JJonline (Chinese) & Wix Headless Redesign Draft",
+      "primary_url": "https://www.jjonlineedu.com/",
+      "secondary_urls": [
+        "https://*.wix-site-host.com"
+      ],
+      "current_stack": "JJonline running on Course Pod (Ms. Zoe); unlaunched Wix Headless editorial redesign draft",
+      "target_m1_stack": "Editorial palette & Work With AHA copy unified onto Cloudflare Pages (retiring Wix draft), clean funnel integration with jjonlineedu.com & Course Pod",
+      "defect_ids": ["DEF-016", "DEF-017"]
+    }
+  ],
+  "defects": [
+    {
+      "defect_id": "DEF-001",
+      "asset_id": "ASSET-01",
+      "severity": "P0",
+      "category": "NJDPA_A5328",
+      "title": "Embedded Sawyer iframes fire Google Tag Manager and Google Ads Remarketing pixels on child-facing K-12 pages",
+      "affected_urls": [
+        "https://ahalearninginc.org/register",
+        "https://ahalearninginc.org/english",
+        "https://ahalearninginc.org/math",
+        "https://ahalearninginc.org/chinese-storytime",
+        "https://ahalearninginc.org/chinese-special-events"
+      ],
+      "observed_evidence": "Embedded hisawyer.com/aha-learning-inc (location_id[]=47110) iframes emit requests to googletagmanager.com, googleadservices.com, google.com/rmkt/collect with Google Ads IDs AW-664739890 and AW-832588953 plus an ad-personalization cookie banner.",
+      "regulatory_exposure": "NJ NJDPA + A5328 (nonprofits NOT exempt; zero-threshold ban on selling/licensing sensitive data of known children under 13; $50,000/record civil penalty; cure period expired Jul 1, 2026) and FTC Amended COPPA 90 FR 16918 ($53,088/violation).",
+      "remediation_workstream": "W3",
+      "co_owner_workstreams": ["W1", "W2"],
+      "decision_dependencies": ["D-LEGAL-001", "D-ARCH-001", "D-LEGAL-003"],
+      "verification_suites": ["Suite A", "Suite F"],
+      "target_remediation_state": "Zero embedded hisawyer.com iframes on Aha Learning domains; native zero-tracker schedule cards from schedules.json + counsel-approved Parent/Guardian-Only Sawyer handoff modal + written Sawyer pixel-disablement demand dispatched."
+    },
+    {
+      "defect_id": "DEF-002",
+      "asset_id": "ASSET-01",
+      "severity": "P0",
+      "category": "NJDPA_A5328",
+      "title": "Privacy Policy Section 5.2.6 discloses sharing with Advertising partners and lists IDFA/Android IDs with zero NJDPA minor opt-outs",
+      "affected_urls": [
+        "https://ahalearninginc.org/privacy-policy"
+      ],
+      "observed_evidence": "Section 5.2.6 explicitly discloses sharing personal data with 'Advertising partners'; Sections 3.2.2 and 3.2.5 enumerate IDFA and Android IDs; document lacks NJDPA disclosures and minor targeted-advertising opt-outs.",
+      "regulatory_exposure": "NJ NJDPA + A5328 affirmative privacy admission; FTC Act / Amended COPPA disclosure mismatch.",
+      "remediation_workstream": "W2",
+      "co_owner_workstreams": ["W1"],
+      "decision_dependencies": ["D-LEGAL-001", "D-LEGAL-003"],
+      "verification_suites": ["Suite C", "Suite F"],
+      "target_remediation_state": "Counsel-authored Privacy Policy loaded via H1-gated legal slot removing 'Advertising partners' sharing and mobile ad ID language and adding full NJDPA + COPPA disclosures."
+    },
+    {
+      "defect_id": "DEF-003",
+      "asset_id": "ASSET-01",
+      "severity": "P0",
+      "category": "BROKEN_LEGAL_UI",
+      "title": "Photo Release Agreement page (/agreements) permanently stuck on 'Loading files'",
+      "affected_urls": [
+        "https://ahalearninginc.org/agreements"
+      ],
+      "observed_evidence": "Page renders only an infinite 'Loading files' state; parents cannot read, download, or sign the Photo Release Agreement.",
+      "regulatory_exposure": "Lack of verifiable parental media/publicity consent for K-12 students in NJ/NY.",
+      "remediation_workstream": "W2",
+      "co_owner_workstreams": ["W1"],
+      "decision_dependencies": ["D-LEGAL-003"],
+      "verification_suites": ["Suite C", "Suite D", "Suite F"],
+      "target_remediation_state": "Natively rendered bilingual /agreements page powered by H1-gated counsel-approved Photo Release Agreement text + clean printable/downloadable acknowledgment workflow with zero 'Loading files' blocker."
+    },
+    {
+      "defect_id": "DEF-004",
+      "asset_id": "ASSET-01",
+      "severity": "P1",
+      "category": "PRIVACY_INFO_LEAK",
+      "title": "Footer LinkedIn link leaks private admin analytics URL and copyright year is stale (2023)",
+      "affected_urls": [
+        "https://ahalearninginc.org/"
+      ],
+      "observed_evidence": "Global footer LinkedIn icon points to '/company/104882397/admin/analytics/followers/' instead of public company profile; copyright reads '2023'.",
+      "regulatory_exposure": "Operational security hygiene leak of internal admin path and eroded institutional trust.",
+      "remediation_workstream": "W2",
+      "co_owner_workstreams": [],
+      "decision_dependencies": [],
+      "verification_suites": ["Suite B", "Suite D", "Suite F"],
+      "target_remediation_state": "Public LinkedIn URL ('https://www.linkedin.com/company/aha-learning-inc/' or verified public handle, zero '/admin/analytics/') and dynamic current copyright year."
+    },
+    {
+      "defect_id": "DEF-005",
+      "asset_id": "ASSET-01",
+      "severity": "P1",
+      "category": "DEAD_LINK_404",
+      "title": "Orphaned GoDaddy Online Store sitemap (17 product 404s) and global /markup/ad 404 noise",
+      "affected_urls": [
+        "https://ahalearninginc.org/sitemap.ols.xml",
+        "https://ahalearninginc.org/markup/ad"
+      ],
+      "observed_evidence": "17 abandoned GoDaddy Online Store product slugs return HTTP 404; every page load triggers failing GET /markup/ad HTTP 404.",
+      "regulatory_exposure": "Search crawl waste and degraded parent user experience.",
+      "remediation_workstream": "W2",
+      "co_owner_workstreams": [],
+      "decision_dependencies": [],
+      "verification_suites": ["Suite D", "Suite F"],
+      "target_remediation_state": "GoDaddy Website Builder 8.0 retired; Cloudflare Pages _redirects issues HTTP 301 from legacy store/sitemap paths to /programs and eliminates all /markup/ad requests."
+    },
+    {
+      "defect_id": "DEF-006",
+      "asset_id": "ASSET-01",
+      "severity": "P1",
+      "category": "DEAD_LINK_404",
+      "title": "Legacy indexed payment pages (/payment-new, /payment-4) expose conflicting email and fragmented PayPal links",
+      "affected_urls": [
+        "https://ahalearninginc.org/payment-new",
+        "https://ahalearninginc.org/payment-4"
+      ],
+      "observed_evidence": "Indexed legacy payment pages reference 'info@ahalearning.org' (conflicting with official 'Info@ahalearninginc.org') and expose 3 separate uncoordinated PayPal NCP links.",
+      "regulatory_exposure": "Parent misdirected-payment and phishing-confusion risk.",
+      "remediation_workstream": "W2",
+      "co_owner_workstreams": ["W3"],
+      "decision_dependencies": ["D-FIN-001"],
+      "verification_suites": ["Suite D", "Suite E", "Suite F"],
+      "target_remediation_state": "HTTP 301 redirects from /payment-new and /payment-4 to unified bilingual /payment portal; canonical email Info@ahalearninginc.org enforced site-wide."
+    },
+    {
+      "defect_id": "DEF-007",
+      "asset_id": "ASSET-02",
+      "severity": "P1",
+      "category": "SAAS_UNDERUTILIZATION",
+      "title": "Purchased Sawyer catalog leaves English & Chinese tags empty and lacks Brighter Bee classes, trials, bundles, and sibling discounts",
+      "affected_urls": [
+        "https://www.hisawyer.com/aha-learning-inc"
+      ],
+      "observed_evidence": "widget_tags=english and widget_tags=chinese both return 'No matches found'; only 8 Online Math classes live; no trials, multi-class bundles, or 10% sibling discounts configured.",
+      "regulatory_exposure": "Lost enrollment conversion and wasted overlapping SaaS spend.",
+      "remediation_workstream": "W3",
+      "co_owner_workstreams": [],
+      "decision_dependencies": ["D-ARCH-001", "D-FIN-001"],
+      "verification_suites": ["Suite E", "Suite F"],
+      "target_remediation_state": "Complete schedules.json & Sawyer catalog kit covering Math, English, Chinese, and Brighter Bee (single classes, 2- and 3-class bundles, $30 trials, camps, extended care, native 10% sibling discount rule)."
+    },
+    {
+      "defect_id": "DEF-008",
+      "asset_id": "ASSET-03",
+      "severity": "P1",
+      "category": "FINANCIAL_LEAKAGE",
+      "title": "Manual 5-step WeChat/WhatsApp/email screenshot tuition reconciliation consumes 12-15 hrs/wk without per-program accounting",
+      "affected_urls": [
+        "https://ahalearninginc.org/payment"
+      ],
+      "observed_evidence": "Coordinator quotes custom tuition -> parent pays via Zelle (ahalearninginc@gmail.com), Alipay/WeChat RMB (key.us/s/YBeyzzNmba), or PayPal -> parent sends screenshot via WeChat/WhatsApp/email -> manual verification & receipting with zero QuickBooks Class tagging.",
+      "regulatory_exposure": "Audit trail weakness for IRS Form 990 restricted/program fund reporting and severe coordinator burnout.",
+      "remediation_workstream": "W3",
+      "co_owner_workstreams": [],
+      "decision_dependencies": ["D-FIN-001"],
+      "verification_suites": ["Suite E", "Suite F"],
+      "target_remediation_state": "Preserved 0%-fee Zelle and key.us RMB rails paired with bilingual EN/ZH 30-second structured receipt upload portal (/api/receipt Worker) generating unit-tested TechSoup QuickBooks Online Plus 6-Class CSV exports."
+    },
+    {
+      "defect_id": "DEF-009",
+      "asset_id": "ASSET-03",
+      "severity": "P1",
+      "category": "FINANCIAL_LEAKAGE",
+      "title": "Donation page (/donate) uses fee-bearing legacy GoDaddy PayPal Webscr button (~2.2%-2.9% loss)",
+      "affected_urls": [
+        "https://ahalearninginc.org/donate"
+      ],
+      "observed_evidence": "Legacy GoDaddy PayPal Webscr button deducts ~2.2%-2.9% per charitable donation and lacks automated IRS 501(c)(3) receipting (though it properly prohibits WeChat/Alipay donations).",
+      "regulatory_exposure": "Unnecessary charitable processing fee erosion.",
+      "remediation_workstream": "W3",
+      "co_owner_workstreams": [],
+      "decision_dependencies": ["D-FIN-001"],
+      "verification_suites": ["Suite A", "Suite E", "Suite F"],
+      "target_remediation_state": "501(c)(3)-verified 0%-fee Zeffy donation integration on /donate with instant IRS tax receipts, retaining the explicit prohibition on WeChat/Alipay charitable transfers."
+    },
+    {
+      "defect_id": "DEF-010",
+      "asset_id": "ASSET-04",
+      "severity": "P0",
+      "category": "CONVERSION_BLOCKER",
+      "title": "Brighter Bee /register page is a non-clickable static JPEG schedule with zero online booking link",
+      "affected_urls": [
+        "https://www.brighterbeeacad.com/register"
+      ],
+      "observed_evidence": "Parents attempting to enroll in high-ticket Jersey City classes ($692-$2,225/sem) encounter only a static JPEG image without any interactive registration button or schedule link.",
+      "regulatory_exposure": "Direct revenue loss on highest-ticket enrichment product line.",
+      "remediation_workstream": "W4",
+      "co_owner_workstreams": ["W3"],
+      "decision_dependencies": ["D-ARCH-001", "D-FIN-001"],
+      "verification_suites": ["Suite A", "Suite D", "Suite E", "Suite F"],
+      "target_remediation_state": "Interactive zero-tracker brighter-bee-register.html schedule cards rendered from schedules.json with Parent/Guardian-Only Sawyer checkout CTAs for classes, bundles, trials, and camps."
+    },
+    {
+      "defect_id": "DEF-011",
+      "asset_id": "ASSET-04",
+      "severity": "P1",
+      "category": "BRAND_HYGIENE",
+      "title": "Brighter Bee redundant Acuity subscription, manual 10% sibling code, mislabeled 2027 Spring Camp, and typo career email",
+      "affected_urls": [
+        "https://www.brighterbeeacad.com",
+        "https://brighterbeeacad.as.me"
+      ],
+      "observed_evidence": "Paying for Acuity ($324/yr) despite owning Sawyer; 10% sibling discount requires emailing manually for a promo code; Dec 2026 camp dates misfiled under '2027 Spring Camp'; career email misspelled as 'brighterbeeacademy.com'.",
+      "regulatory_exposure": "Lost educator recruiting inquiries, parent confusion, and redundant SaaS cost.",
+      "remediation_workstream": "W4",
+      "co_owner_workstreams": ["W3"],
+      "decision_dependencies": ["D-FIN-001", "D-OPS-001"],
+      "verification_suites": ["Suite D", "Suite E", "Suite F"],
+      "target_remediation_state": "All 'brighterbeeacademy.com' typos eradicated; camp dates categorized accurately; Brighter Bee migrated to Sawyer with native 10% sibling discount; Acuity cancelled after 1 full parallel-run cohort reconciles 100%."
+    },
+    {
+      "defect_id": "DEF-012",
+      "asset_id": "ASSET-05",
+      "severity": "P0",
+      "category": "SEO_BLOCKER",
+      "title": "learningpeers.net homepage blocks search engines with noindex, nofollow and displays literal 'Site Title'",
+      "affected_urls": [
+        "https://learningpeers.net/"
+      ],
+      "observed_evidence": "Homepage outputs <meta name=\"robots\" content=\"noindex, nofollow\"> and global <title> is literally 'Site Title'.",
+      "regulatory_exposure": "Complete organic search invisibility and severe brand credibility damage.",
+      "remediation_workstream": "W4",
+      "co_owner_workstreams": [],
+      "decision_dependencies": [],
+      "verification_suites": ["Suite B", "Suite F"],
+      "target_remediation_state": "WordPress MU-plugin strips noindex/nofollow and replaces 'Site Title' with canonical 'Learning Peers | Aha Learning Inc.' SEO title; verified on staging HTML and MU-plugin tests."
+    },
+    {
+      "defect_id": "DEF-013",
+      "asset_id": "ASSET-05",
+      "severity": "P0",
+      "category": "CONVERSION_BLOCKER",
+      "title": "learningpeers.net core 'Get Started' conversion buttons have dead href: null links",
+      "affected_urls": [
+        "https://learningpeers.net/"
+      ],
+      "observed_evidence": "Primary 'Get Started' CTA buttons render with href: null, preventing parents and students from enrolling in Homework Hero or THE Elite Edge.",
+      "regulatory_exposure": "Total conversion drop-off on 1-on-1 mentoring funnel.",
+      "remediation_workstream": "W4",
+      "co_owner_workstreams": [],
+      "decision_dependencies": [],
+      "verification_suites": ["Suite D", "Suite F"],
+      "target_remediation_state": "All primary CTAs wired to valid enrollment/VPC-gated intake routes with zero href: null, empty href, or '#' stubs."
+    },
+    {
+      "defect_id": "DEF-014",
+      "asset_id": "ASSET-05",
+      "severity": "P0",
+      "category": "COPPA_2026",
+      "title": "learningpeers.net promises 100% live K-12 recording while displaying unfilled '[...]' legal templates and no VPC/TTL gate",
+      "affected_urls": [
+        "https://learningpeers.net/",
+        "https://learningpeers.net/privacy-policy",
+        "https://learningpeers.net/refund-policy"
+      ],
+      "observed_evidence": "Site advertises 100% live recording of K-12 Course Pod sessions while legal pages still contain literal template brackets '[e.g., a signed consent form...]' and '[Insert your refund policy...]' without written recording TTL.",
+      "regulatory_exposure": "FTC Amended COPPA 90 FR 16918 ($53,088/violation — bans indefinite retention and mandates VPC + written security/retention policies) and NJDPA / multi-state recording consent laws.",
+      "remediation_workstream": "W4",
+      "co_owner_workstreams": ["W1"],
+      "decision_dependencies": ["D-LEGAL-001", "D-LEGAL-003"],
+      "verification_suites": ["Suite C", "Suite F"],
+      "target_remediation_state": "Zero '[...]' placeholders anywhere; mandatory Pre-Classroom VPC Recording Consent & TTL workflow deployed via MU-plugin and learning-peers.html using H1 counsel-approved legal slots."
+    },
+    {
+      "defect_id": "DEF-015",
+      "asset_id": "ASSET-05",
+      "severity": "P0",
+      "category": "LABOR_COMPLIANCE",
+      "title": "Learning Peers recruits minor students aged 14+ as 'independent contractors'",
+      "affected_urls": [
+        "https://ahalearninginc.org/learning-peers",
+        "https://learningpeers.net/"
+      ],
+      "observed_evidence": "Production recruitment copy explicitly invites students aged 14+ to work as independent contractors tutoring Local Support (North America) and Global Connection (China) tracks.",
+      "regulatory_exposure": "NJ strict ABC test worker misclassification (N.J.S.A. 43:21-19(i)(6)), NJ/NY child labor working-papers violations, FLSA 29 C.F.R. Part 570 hour/time-of-day caps (especially China timezones).",
+      "remediation_workstream": "W4",
+      "co_owner_workstreams": ["W1", "W2"],
+      "decision_dependencies": ["D-LEGAL-002"],
+      "verification_suites": ["Suite C", "Suite F"],
+      "target_remediation_state": "Configurable D-LEGAL-002 mode switch implemented (defaulting to safest OPTION_C_CONTRACTOR_18_PLUS in staging until External Counsel selects Option A, B, or C under H1)."
+    },
+    {
+      "defect_id": "DEF-016",
+      "asset_id": "ASSET-06",
+      "severity": "P1",
+      "category": "BRAND_HYGIENE",
+      "title": "Unlaunched Wix Headless redesign draft contains typo email 'info@learninginc.org' and dead '#' links",
+      "affected_urls": [
+        "https://*.wix-site-host.com"
+      ],
+      "observed_evidence": "Wix Headless draft establishes strong Deep Forest Green + Warm Gold editorial visual system and Work With AHA narrative but exposes typo 'info@learninginc.org' and unlinked '#' anchors while threatening expensive Wix platform lock-in.",
+      "regulatory_exposure": "Lost parent inquiries sent to unregistered typo domain and unnecessary SaaS lock-in.",
+      "remediation_workstream": "W2",
+      "co_owner_workstreams": [],
+      "decision_dependencies": [],
+      "verification_suites": ["Suite D", "Suite F"],
+      "target_remediation_state": "Editorial design system migrated cleanly to Cloudflare Pages with zero 'info@learninginc.org' occurrences and zero dead '#' CTAs."
+    },
+    {
+      "defect_id": "DEF-017",
+      "asset_id": "ASSET-06",
+      "severity": "P1",
+      "category": "CONVERSION_BLOCKER",
+      "title": "JJonline (jjonlineedu.com) brand and enrollment journey disconnected from ahalearninginc.org/chinese",
+      "affected_urls": [
+        "https://www.jjonlineedu.com/",
+        "https://ahalearninginc.org/chinese"
+      ],
+      "observed_evidence": "JJonline is only linked loosely from footer despite sharing Course Pod app and Ms. Zoe faculty; Sawyer Chinese tag returns 'No matches found'.",
+      "regulatory_exposure": "Fragmented parent navigation and lost cross-program conversions.",
+      "remediation_workstream": "W2",
+      "co_owner_workstreams": ["W3"],
+      "decision_dependencies": ["D-ARCH-001"],
+      "verification_suites": ["Suite D", "Suite E", "Suite F"],
+      "target_remediation_state": "Unified /chinese page cleanly connects JJonline tracks (Elementary, Intermediate YCT/HSK, Advanced AP/IB), Course Pod classroom onboarding, and native zero-tracker Chinese schedules."
+    },
+    {
+      "defect_id": "DEF-018",
+      "asset_id": "ASSET-01",
+      "severity": "P0",
+      "category": "COPPA_2026",
+      "title": "Unverified Brighter Bee corporate entity nexus and missing 16 C.F.R. § 312.8(c) written vendor security assurances",
+      "affected_urls": [
+        "https://ahalearninginc.org",
+        "https://www.brighterbeeacad.com",
+        "https://learningpeers.net"
+      ],
+      "observed_evidence": "No legal opinion on Brighter Bee vs. Ahalearning Inc. (EIN 92-2493977) corporate nexus; zero documented 16 C.F.R. § 312.8(c) written vendor assurances on file for Sawyer, Course Pod, key.us, Zeffy, or Cloudflare.",
+      "regulatory_exposure": "Potential loss of FTC Act § 5 nonprofit exemption and $53,088/violation Amended COPPA 90 FR 16918 exposure plus NJDPA processor contract gaps.",
+      "remediation_workstream": "W1",
+      "co_owner_workstreams": ["W5"],
+      "decision_dependencies": ["D-LEGAL-001"],
+      "verification_suites": ["Suite F"],
+      "target_remediation_state": "External Licensed Counsel brief & 5-vendor § 312.8(c) outreach pack delivered by W1; production deploy programmatically blocked by HARD STOP GATE H1 until counsel sign-off and vendor dispatch receipts are recorded."
+    }
+  ],
+  "sentinel_suite_matrix": [
+    {
+      "suite_id": "Suite A",
+      "name": "NJDPA A5328 Zero-Ad-Tech Network Wall",
+      "objective": "Guarantee zero third-party advertising, remarketing, or cross-site profiling network requests across all Aha Learning, Brighter Bee, and Learning Peers pages.",
+      "blocked_url_patterns": [
+        "googleadservices\\.com",
+        "doubleclick\\.net",
+        "google\\.com/rmkt",
+        "googlesyndication\\.com",
+        "AW-664739890",
+        "AW-832588953",
+        "connect\\.facebook\\.net",
+        "analytics\\.tiktok\\.com",
+        "bat\\.bing\\.com",
+        "snap\\.licdn\\.com",
+        "googletagmanager\\.com"
+      ],
+      "verified_defect_ids": ["DEF-001", "DEF-009", "DEF-010"]
+    },
+    {
+      "suite_id": "Suite B",
+      "name": "SEO & Brand Metadata Hygiene",
+      "objective": "Prevent search engine de-indexing (noindex), default template titles ('Site Title'), and stale '2023' copyright footers.",
+      "assertions": [
+        "No public route contains meta[name='robots'] with 'noindex'",
+        "document.title is non-empty (>3 chars) and does not contain 'Site Title'",
+        "Footer does not contain stale static '2023' copyright"
+      ],
+      "verified_defect_ids": ["DEF-004", "DEF-012"]
+    },
+    {
+      "suite_id": "Suite C",
+      "name": "Zero Legal Placeholders & Functional Agreements",
+      "objective": "Eliminate unfilled '[...]' template brackets, 'Advertising partners' disclosures, and infinite 'Loading files' agreement screens.",
+      "forbidden_patterns": [
+        "\\[(e\\.g\\.|Insert|TBD|Your\\s|TODO|Placeholder)",
+        "Advertising partners",
+        "Loading files"
+      ],
+      "verified_defect_ids": ["DEF-002", "DEF-003", "DEF-014", "DEF-015"]
+    },
+    {
+      "suite_id": "Suite D",
+      "name": "Dead Links, HTTP 404s & Privacy/Typo Leak Blocker",
+      "objective": "Block dead CTAs (href: null / '' / '#'), internal 4xx/5xx responses (including /markup/ad), typo emails, and private admin URL leaks.",
+      "forbidden_leak_patterns": [
+        "info@learninginc\\.org",
+        "brighterbeeacademy\\.com",
+        "/admin/analytics/"
+      ],
+      "verified_defect_ids": ["DEF-003", "DEF-004", "DEF-005", "DEF-006", "DEF-010", "DEF-011", "DEF-013", "DEF-016", "DEF-017"]
+    },
+    {
+      "suite_id": "Suite E",
+      "name": "Core Conversion & Multi-Rail Payment Smoke Tests",
+      "objective": "Verify interactive Brighter Bee & umbrella schedules, Zeffy /donate integration, and bilingual /payment Zelle + key.us RMB + 30-second receipt portal.",
+      "assertions": [
+        "Brighter Bee /register renders interactive schedule cards & checkout handoff CTAs (never a bare static JPEG)",
+        "/donate renders Zeffy 501(c)(3) integration and retains explicit no-WeChat/Alipay donation rule",
+        "/payment displays verified Zelle (ahalearninginc@gmail.com), key.us RMB rail, and working 30-second receipt form validation"
+      ],
+      "verified_defect_ids": ["DEF-006", "DEF-007", "DEF-008", "DEF-009", "DEF-010", "DEF-011", "DEF-017"]
+    },
+    {
+      "suite_id": "Suite F",
+      "name": "Continuous CI Governance, Release Gate Lock & Evidence Archival",
+      "objective": "Run on every PR and weekly Sunday 02:00 ET cron, enforce HARD STOP GATES H1-H4 before production cutover, and archive sanitized HAR/audit proof.",
+      "schedule_cron": "0 7 * * 0",
+      "verified_defect_ids": [
+        "DEF-001", "DEF-002", "DEF-003", "DEF-004", "DEF-005", "DEF-006",
+        "DEF-007", "DEF-008", "DEF-009", "DEF-010", "DEF-011", "DEF-012",
+        "DEF-013", "DEF-014", "DEF-015", "DEF-016", "DEF-017", "DEF-018"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Phase 1 Blind Prediction — Reference Inner /about Page</title>
+<style>
+  /* Strictly reference-measured tokens from DESIGN.md (zero Target Decision overrides) */
+  :root {
+    --canvas: #FFFFFF;
+    --surface-sage: #F6F8F5;
+    --surface-footer: #F4F6F3;
+    --primary: #123F32;
+    --primary-hover: #275E4D;
+    --ink: #183F34;
+    --muted: #647069;
+    --gold: #E9C756;
+    --gold-deep: #C8A12E;
+    --rule: #DFE5DF;
+    --sans: Arial, Helvetica, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--sans); background: var(--canvas); color: var(--ink); font-size: 16px; line-height: 1.6; }
+  .container { width: 100%; max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+  @media (min-width: 768px) { .container { padding: 0 40px; max-width: 1260px; } }
+  .site-header { background: var(--canvas); }
+  .header-inner { min-height: 82px; padding: 18px 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .brand { font-size: 19px; font-weight: 800; color: var(--primary); text-decoration: none; }
+  .brand small { display: block; font-size: 11px; font-style: italic; font-weight: 400; color: var(--muted); }
+  .site-nav { display: flex; align-items: center; gap: 36px; }
+  .site-nav a:not(.btn) { font-size: 15px; font-weight: 600; color: var(--primary); text-decoration: none; padding: 6px 0; }
+  .site-nav a:not(.btn).is-active { border-bottom: 2px solid var(--primary); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; line-height: 18px; border-radius: 12px; text-decoration: none; border: 2px solid transparent; padding: 14px 28px; }
+  .btn-primary { background: var(--primary); border-color: var(--primary); color: #FFFFFF; padding: 12px 24px; }
+  .btn-outline { background: transparent; border-color: var(--primary); color: var(--primary); }
+  /* Predicted Inner Page Intro Band (Law 1 + Law 4: airy white editorial intro + 1px #DFE5DF rule) */
+  .page-intro { padding: 72px 0 64px; background: var(--canvas); border-top: 1px solid var(--rule); }
+  .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 2.64px; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+  .page-intro h1 { font-size: 48px; font-weight: 800; line-height: 1.1; color: var(--primary); max-width: 18ch; margin-bottom: 20px; }
+  .page-intro p.lead { font-size: 17px; line-height: 1.65; color: var(--muted); max-width: 60ch; }
+  .section { padding: 80px 0; background: var(--canvas); }
+  .section-sage { background: var(--surface-sage); }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; padding-top: 44px; border-top: 1px solid var(--rule); }
+  .sub-eyebrow { font-size: 16px; font-weight: 700; letter-spacing: 3.52px; text-transform: uppercase; color: var(--ink); margin-bottom: 12px; }
+  .ledger-row { display: grid; grid-template-columns: 280px 1fr; gap: 40px; padding: 28px 0; border-top: 1px solid var(--rule); }
+  .ledger-row:last-child { border-bottom: 1px solid var(--rule); }
+  .num { color: var(--gold-deep); font-weight: 800; font-size: 13px; display: block; margin-bottom: 4px; }
+  .lbl { color: var(--primary); font-weight: 800; font-size: 18px; }
+  .site-footer { background: var(--surface-footer); border-top: 1px solid var(--rule); padding: 56px 0 40px; }
+  .footer-grid { display: grid; grid-template-columns: 1.3fr repeat(3, 1fr); gap: 32px; padding-top: 28px; border-top: 1px solid var(--rule); margin-top: 24px; }
+  .footer-grid h2 { font-size: 13px; font-weight: 800; letter-spacing: 2.34px; text-transform: uppercase; color: var(--ink); margin-bottom: 14px; }
+  .footer-grid p, .footer-grid a { font-size: 14px; color: var(--muted); text-decoration: none; display: block; margin-bottom: 8px; }
+  @media (max-width: 768px) {
+    .site-nav { display: none; }
+    .page-intro h1 { font-size: 34px; }
+    .two-col, .ledger-row, .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Aha Learning <small>Wonder. Create. Uplift.</small></a>
+      <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about" class="is-active">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#work">Work With AHA</a>
+        <a href="#consult" class="btn btn-primary">Schedule a Consultation</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <p class="eyebrow">About Aha Learning</p>
+        <h1>A nonprofit built around curiosity and mentorship.</h1>
+        <p class="lead">Predicted inner-page composition synthesized strictly from DESIGN.md Laws 1–6 prior to inspecting the sealed reference /about route.</p>
+      </div>
+    </section>
+    <section class="section section-sage">
+      <div class="container">
+        <p class="eyebrow">Our Story &amp; Stewardship</p>
+        <div class="two-col">
+          <div>
+            <p class="sub-eyebrow">Our Vision</p>
+            <p>Personalized, meaningful education open to curious learners everywhere, pairing veteran educators with community accountability.</p>
+          </div>
+          <div>
+            <p class="sub-eyebrow">Our Mission</p>
+            <p>Empowering students and educators to grow together through live small-group instruction, mentorship, and local community hubs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Guiding Principles</p>
+        <div class="ledger-row"><div><span class="num">01</span><span class="lbl">Student-First Mentorship</span></div><div><p>Every cohort balances conceptual rigor with personal encouragement from experienced instructors.</p></div></div>
+        <div class="ledger-row"><div><span class="num">02</span><span class="lbl">Nonprofit Transparency</span></div><div><p>501(c)(3) stewardship ensuring tuition and donations flow directly into educator-led programs.</p></div></div>
+        <div class="ledger-row"><div><span class="num">03</span><span class="lbl">Community Continuity</span></div><div><p>Connecting families online and in local neighborhoods so learners eventually mentor the next generation.</p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="brand">Aha Learning</div>
+      <div class="footer-grid">
+        <div><h2>Stay Connected</h2><p>Nonprofit education community.</p></div>
+        <div><h2>Explore</h2><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programs</a></div>
+        <div><h2>Contact</h2><p>Official Contact</p></div>
+        <div><h2>Legal</h2><a href="#privacy">Privacy Policy</a><a href="#terms">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

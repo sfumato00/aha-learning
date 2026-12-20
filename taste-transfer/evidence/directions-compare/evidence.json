@@ -1,0 +1,321 @@
+{
+  "schema": "website-taste-transfer.evidence.v1",
+  "sourceUrl": "local://directions/comparison.html",
+  "transportUsed": "route",
+  "capturedAt": "2026-12-20T03:08:18.197Z",
+  "viewports": {
+    "1440x900": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-1440x900-full.png",
+        "fold": "viewport-1440x900-fold.png",
+        "clip": null
+      },
+      "title": "Direction Comparison — Faithful vs Adapted vs Evolved (Aha Learning M1 PoC)",
+      "bodyCanvasHex": "#FFFFFF",
+      "bodyInkHex": "#183F34",
+      "bodyFontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 18,
+            "sampleSelectors": [
+              "body",
+              "div.col.faithful",
+              "span.mini-btn-w",
+              "div.c"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 8,
+            "sampleSelectors": [
+              "div.bar",
+              "span.mini-cta",
+              "div.mini-hero",
+              "span.pill"
+            ]
+          },
+          {
+            "hex": "#F4F6F3",
+            "raw": "rgb(244, 246, 243)",
+            "count": 3,
+            "sampleSelectors": [
+              "div.grid",
+              "div.mini-ftr"
+            ]
+          },
+          {
+            "hex": "#F6F8F5",
+            "raw": "rgb(246, 248, 245)",
+            "count": 3,
+            "sampleSelectors": [
+              "div.mini-sec.sage"
+            ]
+          },
+          {
+            "hex": "#FAFBF9",
+            "raw": "rgb(250, 251, 249)",
+            "count": 3,
+            "sampleSelectors": [
+              "div.notes"
+            ]
+          },
+          {
+            "hex": "#0E3227",
+            "raw": "rgb(14, 50, 39)",
+            "count": 1,
+            "sampleSelectors": [
+              "div.mini-hero"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "span.mini-btn-w"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 36,
+            "sampleSelectors": [
+              "span.mini-brand",
+              "span.act",
+              "span",
+              "span.mini-btn-w"
+            ]
+          },
+          {
+            "hex": "#183F34",
+            "raw": "rgb(24, 63, 52)",
+            "count": 19,
+            "sampleSelectors": [
+              "body",
+              "div",
+              "strong",
+              "li"
+            ]
+          },
+          {
+            "hex": "#526058",
+            "raw": "rgb(82, 96, 88)",
+            "count": 16,
+            "sampleSelectors": [
+              "span.tag",
+              "p",
+              "span",
+              "div.eyebrow"
+            ]
+          },
+          {
+            "hex": "#FFFFFF",
+            "raw": "rgb(255, 255, 255)",
+            "count": 9,
+            "sampleSelectors": [
+              "div",
+              "span.mini-cta",
+              "h2",
+              "span.pill"
+            ]
+          },
+          {
+            "hex": "#B58E1D",
+            "raw": "rgb(181, 142, 29)",
+            "count": 6,
+            "sampleSelectors": [
+              "span.num"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 4,
+            "sampleSelectors": [
+              "strong",
+              "span"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.9)",
+            "raw": "rgba(255, 255, 255, 0.9)",
+            "count": 3,
+            "sampleSelectors": [
+              "p"
+            ]
+          },
+          {
+            "hex": "#647069",
+            "raw": "rgb(100, 112, 105)",
+            "count": 2,
+            "sampleSelectors": [
+              "div.eyebrow"
+            ]
+          },
+          {
+            "hex": "#FFFFFF (a=0.8)",
+            "raw": "rgba(255, 255, 255, 0.8)",
+            "count": 2,
+            "sampleSelectors": [
+              "span"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#DFE5DF",
+            "raw": "rgb(223, 229, 223)",
+            "count": 26,
+            "sampleSelectors": [
+              "div.col.faithful",
+              "div.col-head",
+              "div.c",
+              "div.ledger-row"
+            ]
+          },
+          {
+            "hex": "#123F32",
+            "raw": "rgb(18, 63, 50)",
+            "count": 4,
+            "sampleSelectors": [
+              "span.act",
+              "div.col.adapted"
+            ]
+          },
+          {
+            "hex": "#F0F3F0",
+            "raw": "rgb(240, 243, 240)",
+            "count": 3,
+            "sampleSelectors": [
+              "div.mini-hdr"
+            ]
+          },
+          {
+            "hex": "#E9C756",
+            "raw": "rgb(233, 199, 86)",
+            "count": 1,
+            "sampleSelectors": [
+              "div.mini-hero"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "800",
+          "lineHeight": "24.64px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "textAlign": "start",
+          "textDecorationLine": "none",
+          "textUnderlineOffset": "auto",
+          "color": "#FFFFFF",
+          "backgroundColor": null,
+          "padding": "0px 0px 0px 0px",
+          "borderLeft": "none",
+          "borderBottom": "none",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 43,
+            "y": 197,
+            "width": 413,
+            "height": 25
+          },
+          "estimatedLines": 1,
+          "charCount": 30,
+          "textSnippet": "Learning that sparks an “aha.”"
+        }
+      ],
+      "fonts": {
+        "loadedWebfonts": [],
+        "hasOsLockedFonts": false,
+        "portabilityRisk": "low",
+        "stacks": [
+          {
+            "declared": "Arial, Helvetica, -apple-system, \"system-ui\", \"PingFang SC\", sans-serif",
+            "roles": [
+              "body",
+              "h2"
+            ],
+            "resolvedFamily": "Arial",
+            "resolutionSource": "local-os",
+            "osLocked": false,
+            "portabilityRisk": "low",
+            "fallbackGuidance": "Resolved to cross-OS safe or generic font family."
+          }
+        ]
+      },
+      "landmarks": [],
+      "layoutWrappers": [],
+      "omissions": {
+        "zeroBorderRadius": false,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [
+          {
+            "selector": "div.col.faithful",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "span.mini-cta",
+            "borderRadius": "8px"
+          },
+          {
+            "selector": "span.mini-btn-w",
+            "borderRadius": "8px"
+          },
+          {
+            "selector": "div.c",
+            "borderRadius": "10px"
+          },
+          {
+            "selector": "div.c",
+            "borderRadius": "10px"
+          },
+          {
+            "selector": "div.c",
+            "borderRadius": "10px"
+          },
+          {
+            "selector": "div.col.adapted",
+            "borderRadius": "16px"
+          },
+          {
+            "selector": "span.pill",
+            "borderRadius": "999px"
+          }
+        ],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    }
+  },
+  "interactions": null,
+  "reducedMotion": null,
+  "screenshots": [
+    "viewport-1440x900-full.png",
+    "viewport-1440x900-fold.png"
+  ]
+}

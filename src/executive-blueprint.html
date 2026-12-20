@@ -1,0 +1,1802 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aha Learning 五年企业架构与商业 ROI 战略蓝图（2027–2031）</title>
+<style>
+  :root {
+    --forest: #12382C;
+    --forest-deep: #0B241C;
+    --emerald: #1C5442;
+    --gold: #C69E4B;
+    --gold-light: #E8D4A2;
+    --gold-tint: #FBF6EA;
+    --cream: #F8F6F0;
+    --paper: #FFFFFF;
+    --ink: #17211E;
+    --slate: #43554E;
+    --muted: #687A73;
+    --line: #DFDBD0;
+    --danger: #AD2E2E;
+    --danger-bg: #FDF2F2;
+    --warn: #A86412;
+    --warn-bg: #FEF7EB;
+    --ok: #166847;
+    --ok-bg: #ECF7F2;
+    --serif: 'Songti SC', 'STSong', 'Georgia', 'Iowan Old Style', serif;
+    --sans: 'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    --mono: 'SF Mono', Menlo, Monaco, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  @page {
+    size: letter portrait;
+    margin: 0;
+  }
+
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: #DDDAD0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    line-height: 1.48;
+    font-size: 9.4px;
+  }
+
+  .page {
+    width: 8.5in;
+    height: 11in;
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    display: flex;
+    flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+
+  /* ==================== COVER PAGE ==================== */
+  .page-cover {
+    background: linear-gradient(158deg, var(--forest-deep) 0%, var(--forest) 54%, #1A4E3D 100%);
+    color: #FFFFFF;
+    padding: 0.62in 0.68in 0.56in;
+    justify-content: space-between;
+  }
+
+  .cover-watermark {
+    position: absolute;
+    top: -0.9in;
+    right: -1.0in;
+    width: 5.4in;
+    height: 5.4in;
+    opacity: 0.085;
+    pointer-events: none;
+  }
+
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(198, 158, 75, 0.38);
+    padding-bottom: 14px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .lockup {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+  }
+  .lockup-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 7px;
+    background: linear-gradient(135deg, var(--gold) 0%, #9E782D 100%);
+    color: var(--forest-deep);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: 16px;
+  }
+  .lockup-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    color: #FFFFFF;
+  }
+  .lockup-sub {
+    font-size: 9px;
+    color: var(--gold-light);
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+  }
+  .cover-badge {
+    font-size: 8.6px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    color: var(--gold-light);
+    border: 1px solid rgba(232, 212, 162, 0.42);
+    background: rgba(198, 158, 75, 0.12);
+    padding: 5px 11px;
+    border-radius: 999px;
+  }
+
+  .cover-hero {
+    position: relative;
+    z-index: 2;
+    margin-top: 12px;
+  }
+  .cover-kicker {
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--gold-light);
+    margin-bottom: 14px;
+    text-transform: uppercase;
+  }
+  .cover-title {
+    font-family: var(--serif);
+    font-size: 31px;
+    font-weight: 700;
+    line-height: 1.24;
+    color: #FFFFFF;
+    letter-spacing: 0.4px;
+    margin-bottom: 14px;
+  }
+  .cover-title span {
+    color: var(--gold-light);
+  }
+  .cover-subtitle {
+    font-size: 12px;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.84);
+    max-width: 6.5in;
+    margin-bottom: 24px;
+  }
+
+  .cover-thesis-box {
+    background: rgba(255, 255, 255, 0.065);
+    border: 1px solid rgba(232, 212, 162, 0.28);
+    border-left: 3.5px solid var(--gold);
+    border-radius: 8px;
+    padding: 15px 18px;
+    margin-bottom: 24px;
+  }
+  .cover-thesis-label {
+    font-size: 8.6px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: var(--gold-light);
+    margin-bottom: 6px;
+  }
+  .cover-thesis-text {
+    font-size: 10.3px;
+    line-height: 1.62;
+    color: rgba(255, 255, 255, 0.93);
+  }
+
+  .cover-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 11px;
+    position: relative;
+    z-index: 2;
+  }
+  .cover-kpi {
+    background: rgba(11, 36, 28, 0.58);
+    border: 1px solid rgba(232, 212, 162, 0.25);
+    border-radius: 8px;
+    padding: 13px 12px;
+  }
+  .cover-kpi-num {
+    font-family: var(--serif);
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--gold-light);
+    line-height: 1.15;
+    margin-bottom: 4px;
+  }
+  .cover-kpi-label {
+    font-size: 8.8px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 3px;
+  }
+  .cover-kpi-sub {
+    font-size: 7.8px;
+    color: rgba(255, 255, 255, 0.68);
+    line-height: 1.38;
+  }
+
+  .cover-meta {
+    position: relative;
+    z-index: 2;
+    border-top: 1px solid rgba(198, 158, 75, 0.32);
+    padding-top: 14px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  .cover-meta-item .mk {
+    font-size: 7.6px;
+    color: var(--gold-light);
+    letter-spacing: 0.6px;
+    margin-bottom: 2px;
+  }
+  .cover-meta-item .mv {
+    font-size: 8.8px;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+  }
+
+  /* ==================== INTERIOR PAGES ==================== */
+  .page-inner {
+    padding: 0.48in 0.56in 0.46in;
+    justify-content: space-between;
+  }
+
+  .hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1.5px solid var(--forest);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+  .hdr-left .sec-num {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+  .hdr-left h1 {
+    font-family: var(--serif);
+    font-size: 17.5px;
+    font-weight: 700;
+    color: var(--forest);
+    line-height: 1.24;
+    margin-top: 2px;
+  }
+  .hdr-right {
+    font-size: 8px;
+    color: var(--muted);
+    text-align: right;
+    line-height: 1.4;
+  }
+
+  .content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .ftr {
+    border-top: 1px solid var(--line);
+    padding-top: 7px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 7.7px;
+    color: var(--muted);
+  }
+  .ftr-page {
+    font-weight: 700;
+    color: var(--forest);
+    font-family: var(--mono);
+  }
+
+  /* Cards, Callouts, Grids */
+  .lead {
+    font-size: 9.5px;
+    line-height: 1.55;
+    color: var(--slate);
+  }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 10px 12px;
+  }
+  .card-dark {
+    background: var(--forest);
+    color: #FFFFFF;
+    border: 1px solid var(--forest);
+    border-radius: 7px;
+    padding: 10px 12px;
+  }
+  .card-gold {
+    background: var(--gold-tint);
+    border: 1px solid #E5D09D;
+    border-left: 3.5px solid var(--gold);
+    border-radius: 7px;
+    padding: 9px 12px;
+  }
+  .card-danger {
+    background: var(--danger-bg);
+    border: 1px solid #EFC7C7;
+    border-left: 3.5px solid var(--danger);
+    border-radius: 7px;
+    padding: 9px 12px;
+  }
+  .card-ok {
+    background: var(--ok-bg);
+    border: 1px solid #C2E5D5;
+    border-left: 3.5px solid var(--ok);
+    border-radius: 7px;
+    padding: 9px 12px;
+  }
+
+  .card-title {
+    font-size: 9.6px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .card-dark .card-title { color: var(--gold-light); }
+  .card-danger .card-title { color: var(--danger); }
+  .card-ok .card-title { color: var(--ok); }
+
+  .pill {
+    display: inline-block;
+    font-size: 7.4px;
+    font-weight: 700;
+    padding: 1.5px 6px;
+    border-radius: 999px;
+    letter-spacing: 0.3px;
+  }
+  .pill-ok { background: var(--ok-bg); color: var(--ok); border: 1px solid #B7DEC9; }
+  .pill-danger { background: var(--danger-bg); color: var(--danger); border: 1px solid #ECC0C0; }
+  .pill-warn { background: var(--warn-bg); color: var(--warn); border: 1px solid #ECD2A8; }
+  .pill-forest { background: #E6EFEA; color: var(--forest); border: 1px solid #C4D9CE; }
+
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+  .kpi-box {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-top: 2.5px solid var(--forest);
+    border-radius: 6px;
+    padding: 8px 10px;
+  }
+  .kpi-box.gold { border-top-color: var(--gold); }
+  .kpi-box.ok { border-top-color: var(--ok); }
+  .kpi-box .k-val {
+    font-family: var(--serif);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--forest);
+    line-height: 1.15;
+  }
+  .kpi-box.ok .k-val { color: var(--ok); }
+  .kpi-box .k-lbl {
+    font-size: 7.9px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-top: 2px;
+  }
+  .kpi-box .k-sub {
+    font-size: 7.3px;
+    color: var(--muted);
+    margin-top: 1px;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--paper);
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    font-size: 8.2px;
+  }
+  th {
+    background: var(--forest);
+    color: #FFFFFF;
+    font-weight: 600;
+    text-align: left;
+    padding: 5.5px 7px;
+    font-size: 7.9px;
+    letter-spacing: 0.2px;
+  }
+  th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td {
+    padding: 5px 7px;
+    border-bottom: 1px solid #ECE9E0;
+    vertical-align: top;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #FAF9F5; }
+  tr.row-total td {
+    background: #EBF2EE !important;
+    font-weight: 700;
+    color: var(--forest-deep);
+    border-top: 1.5px solid var(--forest);
+  }
+  tr.row-sub td {
+    background: #F4F2EB !important;
+    font-weight: 600;
+    color: var(--forest);
+  }
+  tr.row-highlight td {
+    background: var(--gold-tint) !important;
+    font-weight: 700;
+    color: var(--forest-deep);
+  }
+
+  .mono { font-family: var(--mono); font-size: 7.6px; }
+  .txt-ok { color: var(--ok); font-weight: 700; }
+  .txt-danger { color: var(--danger); font-weight: 700; }
+  .txt-muted { color: var(--muted); }
+
+  ul.clean {
+    list-style: none;
+    padding-left: 0;
+  }
+  ul.clean li {
+    position: relative;
+    padding-left: 11px;
+    margin-bottom: 3.5px;
+    line-height: 1.44;
+    font-size: 8.5px;
+    color: var(--slate);
+  }
+  ul.clean li:last-child { margin-bottom: 0; }
+  ul.clean li::before {
+    content: '▪';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: 700;
+  }
+  ul.clean li strong { color: var(--ink); }
+
+  .sec-sub {
+    font-size: 9.2px;
+    font-weight: 700;
+    color: var(--forest);
+    border-left: 3px solid var(--gold);
+    padding-left: 7px;
+    margin-bottom: 2px;
+  }
+
+  /* Timeline Year Rows (Page 6) */
+  .yr-row {
+    display: grid;
+    grid-template-columns: 0.92in 1fr 1.65in;
+    gap: 9px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-left: 3.5px solid var(--forest);
+    border-radius: 6px;
+    padding: 7.5px 10px;
+    align-items: start;
+  }
+  .yr-row.y1 { border-left-color: var(--gold); background: #FFFEFA; }
+  .yr-tag {
+    font-family: var(--serif);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--forest);
+    line-height: 1.1;
+  }
+  .yr-budget {
+    font-family: var(--mono);
+    font-size: 8.5px;
+    font-weight: 700;
+    color: var(--ok);
+    margin-top: 3px;
+  }
+  .yr-ops {
+    font-size: 7.3px;
+    color: var(--muted);
+    margin-top: 3px;
+    line-height: 1.32;
+  }
+  .yr-title {
+    font-size: 8.9px;
+    font-weight: 700;
+    color: var(--forest-deep);
+    margin-bottom: 3px;
+  }
+  .yr-desc {
+    font-size: 8px;
+    color: var(--slate);
+    line-height: 1.42;
+  }
+  .yr-gate {
+    background: #F4F6F5;
+    border: 1px solid #D9E2DD;
+    border-radius: 5px;
+    padding: 5.5px 7px;
+    font-size: 7.6px;
+    line-height: 1.38;
+    color: var(--ink);
+  }
+  .yr-gate .g-hdr {
+    font-size: 7.1px;
+    font-weight: 700;
+    color: var(--forest);
+    letter-spacing: 0.4px;
+    margin-bottom: 2px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: HARDCOVER COVER ==================== -->
+<section class="page page-cover">
+  <svg class="cover-watermark" viewBox="0 0 400 400" fill="none">
+    <circle cx="200" cy="200" r="180" stroke="#E8D4A2" stroke-width="1.2" />
+    <circle cx="200" cy="200" r="135" stroke="#E8D4A2" stroke-width="0.9" stroke-dasharray="6 6" />
+    <circle cx="200" cy="200" r="90" stroke="#E8D4A2" stroke-width="0.8" />
+    <path d="M200 20 L200 380 M20 200 L380 200 M72 72 L328 328 M328 72 L72 328" stroke="#E8D4A2" stroke-width="0.6" />
+  </svg>
+
+  <div class="cover-top">
+    <div class="lockup">
+      <div class="lockup-mark">A</div>
+      <div>
+        <div class="lockup-title">AHALEARNING INC.</div>
+        <div class="lockup-sub">501(c)(3) Nonprofit · EIN 92-2493977 · Internal Architecture Office</div>
+      </div>
+    </div>
+    <div class="cover-badge">董事会内部战略蓝图 · 机密</div>
+  </div>
+
+  <div class="cover-hero">
+    <div class="cover-kicker">Board-Grade Enterprise Architecture &amp; Fiduciary ROI Plan (2027–2031)</div>
+    <h1 class="cover-title">
+      Aha Learning 五年企业架构与<br />
+      <span>商业 ROI 战略蓝图</span>（2027–2031）
+    </h1>
+    <p class="cover-subtitle">
+      基于六大现网资产实证审计的「采购优先可组合底座（Buy-First Composable Core）」与
+      「Milestone 1 全智能体合规装配（Fully Agentic Compliant Assembly）」执行总纲
+    </p>
+
+    <div class="cover-thesis-box">
+      <div class="cover-thesis-label">核心受托结论 · FIDUCIARY ARCHITECTURE THESIS</div>
+      <div class="cover-thesis-text">
+        面对 FY2024 净盈余 <strong>$39,858（6.71%）</strong>、总资产 <strong>$90,241</strong> 且无专职美国 CTO 的组织现实，首年斥资 <strong>$96,980</strong> 自研单体系统将直接击穿资产负债表。本蓝图通过复用已购 <strong>Sawyer / Course Pod</strong>、引入 <strong>Zeffy $0 捐赠</strong>与 <strong>TechSoup QuickBooks（$80/年）</strong>、守护 <strong>0% 费率 Zelle 与 Alipay/WeChat 人民币通道</strong>，并以 <strong>Playwright 自动化合规哨兵</strong>清除 <strong>NJDPA A5328 / FTC COPPA 2026</strong> 现网高危隐患，五年累计节省 TCO <strong>$122,618（-52.9%）</strong>，首年留存现金 <strong>+$77,932</strong>，在零流动性风险前提下实现最高净商业回报。
+      </div>
+    </div>
+
+    <div class="cover-kpis">
+      <div class="cover-kpi">
+        <div class="cover-kpi-num">$109,282</div>
+        <div class="cover-kpi-label">五年全口径 TCO</div>
+        <div class="cover-kpi-sub">较自研单体 ($231,900) 净省 $122,618（-52.9%）</div>
+      </div>
+      <div class="cover-kpi">
+        <div class="cover-kpi-num">$14,500</div>
+        <div class="cover-kpi-label">Milestone 1 预算封顶</div>
+        <div class="cover-kpi-sub">工程 $11K + 持牌律师 $3.5K；实时现金底线 $75,741</div>
+      </div>
+      <div class="cover-kpi">
+        <div class="cover-kpi-num">380.1%</div>
+        <div class="cover-kpi-label">五年硬现金净 ROI</div>
+        <div class="cover-kpi-sub">基准情景 9.1 个月回本；保守情景 113.2%（25.3 月）</div>
+      </div>
+      <div class="cover-kpi">
+        <div class="cover-kpi-num">0 CTO</div>
+        <div class="cover-kpi-label">前三年零专职 CTO 依赖</div>
+        <div class="cover-kpi-sub">协调员日常可运维 + 兼职顾问 + 周度自动化哨兵</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <div class="mk">文档视角</div>
+      <div class="mv">中立首席架构师 / 董事会蓝图</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="mk">编制日期</div>
+      <div class="mv">2026 年 12 月 19 日</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="mk">覆盖资产</div>
+      <div class="mv">6 大现网域名与支付/教务栈</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="mk">财务校验标准</div>
+      <div class="mv">Python 逐美元自动校验通过</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PAGE 2: EXECUTIVE SUMMARY & BOARD APPROVALS ==================== -->
+<section class="page page-inner">
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="sec-num">Section 01 · Executive Summary &amp; Board Fiduciary Thesis</div>
+      <h1>执行摘要：资产负债表安全优先与董事会核心决议</h1>
+    </div>
+    <div class="hdr-right">Aha Learning 五年架构战略蓝图<br />2027–2031 · 董事会内部版</div>
+  </div>
+
+  <div class="content" style="gap: 13px;">
+    <p class="lead">
+      Aha Learning 正处于高速成长期（FY2023 营收 <strong>$228,977</strong> → FY2024 <strong>$593,695</strong>，同比 <strong>+159.3%</strong>；2026E 约 <strong>$700,000</strong>）。但在零债务与 <strong>6.71%</strong> 非营利薄净利约束下，技术投资的首要目标不是追求宏大自研，而是<strong>“守住现金底线、立刻排清法规地雷、最大化释放既有 SaaS 与 0% 费率支付护城河的复利价值”</strong>。
+    </p>
+
+    <div class="grid-2">
+      <div class="card-danger">
+        <div class="card-title">路径 A：传统首年自研单体（“Aha OS”） <span class="pill pill-danger">高危 · 不建议</span></div>
+        <ul class="clean">
+          <li><strong>首年击穿资产负债表：</strong> 首年现金支出 <strong>$96,980</strong>（$88K 研发 + $3.5K 法务 + $5.4K 云主机 + $80 QB），直接超过 FY2024 总资产（$90,241）达 <strong>-$6,739</strong>。</li>
+          <li><strong>长期运维黑洞：</strong> 第 2–5 年年均维护费高达 <strong>$27,500/年</strong>，无专职美国 CTO 极易演变为无人维护的技术孤岛；五年总成本 <strong>$231,900</strong>。</li>
+          <li><strong>隐性毛利毁灭风险：</strong> 若自研平台强制统一接入 Stripe 国际卡（非营利 2.2% 优惠明确排除学费，跨境+汇兑达 <strong>5.7%+</strong>），将吞噬机构 85% 净盈余。</li>
+        </ul>
+      </div>
+      <div class="card-ok">
+        <div class="card-title">路径 B：采购优先 + 智能体合规装配 <span class="pill pill-ok">推荐 · 最稳健</span></div>
+        <ul class="clean">
+          <li><strong>严格锁死流动性红线：</strong> 首年全口径支出仅 <strong>$19,048</strong>（较路径 A 留存 <strong>+$77,932</strong> 现金）；M1 上限 <strong>$14,500</strong> 仅占总资产 16.1%，实时现金底线 <strong>$75,741</strong>。</li>
+          <li><strong>五年净省 52.9% 总成本：</strong> 5 年全口径 TCO 仅 <strong>$109,282</strong>，净省 <strong>$122,618</strong>；所有年度研发支出受 <strong>Go/No-Go 财务门槛</strong>硬约束，绝不透支未来。</li>
+          <li><strong>完整守护利润护城河：</strong> 保留 0% 费率 Zelle 与 Alipay/WeChat 人民币通道，通过结构化收据门户 + $80/年 TechSoup QuickBooks 消除每周 12–15 小时人工对账。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Inline Vector SVG Comparison Bar Chart -->
+    <div class="card" style="padding: 10px 14px;">
+      <div class="card-title" style="margin-bottom: 6px;">路径 A（自研单体）vs. 路径 B（推荐组合蓝图）现金冲击与五年 TCO 对比 <span class="mono txt-muted">单位：USD</span></div>
+      <svg viewBox="0 0 700 132" width="100%" height="126">
+        <!-- Grid lines -->
+        <line x1="175" y1="12" x2="175" y2="112" stroke="#D5D0C3" stroke-width="1" />
+        <line x1="378" y1="12" x2="378" y2="112" stroke="#E8E4D9" stroke-width="1" stroke-dasharray="3 3" />
+        <line x1="580" y1="12" x2="580" y2="112" stroke="#E8E4D9" stroke-width="1" stroke-dasharray="3 3" />
+        <!-- Asset Red Line for Year 1 (stops cleanly under Row 1) -->
+        <line x1="358" y1="10" x2="358" y2="41" stroke="#AD2E2E" stroke-width="1.3" stroke-dasharray="4 2" />
+        <text x="362" y="19" fill="#AD2E2E" font-size="8.2" font-weight="700">FY24 总资产红线 $90,241</text>
+
+        <!-- Row 1: Path A Y1 -->
+        <text x="168" y="34" text-anchor="end" fill="#17211E" font-size="8.8" font-weight="600">首年支出 · 路径 A（自研）</text>
+        <rect x="175" y="23" width="196" height="15" rx="3" fill="#C95959" />
+        <text x="377" y="34" fill="#AD2E2E" font-size="8.8" font-weight="700">$96,980（击穿总资产 -$6,739）</text>
+
+        <!-- Row 2: Path B Y1 -->
+        <text x="168" y="55" text-anchor="end" fill="#17211E" font-size="8.8" font-weight="600">首年支出 · 路径 B（推荐）</text>
+        <rect x="175" y="44" width="39" height="15" rx="3" fill="#166847" />
+        <text x="220" y="55" fill="#166847" font-size="8.8" font-weight="700">$19,048（首年留存现金 +$77,932）</text>
+
+        <!-- Row 3: Path A 5Y -->
+        <text x="168" y="84" text-anchor="end" fill="#17211E" font-size="8.8" font-weight="600">五年 TCO · 路径 A（自研）</text>
+        <rect x="175" y="73" width="468" height="15" rx="3" fill="#8D3B3B" />
+        <text x="649" y="84" fill="#8D3B3B" font-size="8.8" font-weight="700">$231,900</text>
+
+        <!-- Row 4: Path B 5Y -->
+        <text x="168" y="105" text-anchor="end" fill="#17211E" font-size="8.8" font-weight="600">五年 TCO · 路径 B（推荐）</text>
+        <rect x="175" y="94" width="221" height="15" rx="3" fill="#12382C" />
+        <rect x="396" y="94" width="247" height="15" rx="3" fill="#EBF5F0" stroke="#166847" stroke-width="1" stroke-dasharray="3 2" />
+        <text x="285" y="104.5" text-anchor="middle" fill="#E8D4A2" font-size="8.5" font-weight="700">$109,282</text>
+        <text x="519" y="104.5" text-anchor="middle" fill="#166847" font-size="8.3" font-weight="700">净节省 $122,618（-52.9% TCO）</text>
+      </svg>
+    </div>
+
+    <div class="sec-sub">提请董事会批准的三项启动前置决议（Board Action Resolutions）</div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-title">决议 1：批准 M1 封顶预算 <span class="pill pill-forest">$14,500</span></div>
+        <p style="font-size: 8.2px; color: var(--slate); line-height: 1.48;">
+          批准 Milestone 1（6 周）总预算上限 <strong>$14,500</strong>（严格拆分为外部工程装配 <strong>$11,000</strong> + 外部美国持牌律所专款 <strong>$3,500</strong>），确立 <strong>$60,000</strong> 不可突破现金红线（M1 支付当日余额保持 >= $75,741）。
+        </p>
+      </div>
+      <div class="card">
+        <div class="card-title">决议 2：法务与工程绝对分权 <span class="pill pill-warn">合规隔离</span></div>
+        <p style="font-size: 8.2px; color: var(--slate); line-height: 1.48;">
+          授权即刻委聘持牌隐私/非营利执业律师裁决 <strong>NJDPA A5328</strong>、<strong>Brighter Bee 法体归属与 COPPA</strong> 及 <strong>14+ 未成年导师承包商合规</strong>；严禁工程团队代拟任何法律条款，未获 <strong>H1 签核</strong>不得发布。
+        </p>
+      </div>
+      <div class="card">
+        <div class="card-title">决议 3：年度触发式资本纪律 <span class="pill pill-ok">Go/No-Go</span></div>
+        <p style="font-size: 8.2px; color: var(--slate); line-height: 1.48;">
+          确立 Y2–Y5 <strong>硬性营收与储备门槛</strong>（Y2 >= $820K / $95K 现金，Y3 >= $1.10M / $140K，Y4 >= $1.55M / $200K，Y5 >= $2.20M / $300K）；若增速放缓，自动延后可选研发，核心 SaaS 零中断运行。
+        </p>
+      </div>
+    </div>
+
+    <div class="card-gold" style="padding: 9px 13px;">
+      <div style="font-size: 8.3px; color: var(--ink); line-height: 1.5;">
+        <strong>证据溯源与首日核验说明：</strong> 本蓝图所有六大域名技术缺陷（含 Sawyer Google Ads 像素、<code>learningpeers.net</code> <code>noindex</code> 与死链、Brighter Bee 静态 JPEG 课表）均为 2026-12-19 线上实测结果；FY2023–FY2024 IRS Form 990 财务基线源自审计底稿（ProPublica 自动化访问受 Cloudflare 403 拦截），已列为 <strong>Milestone 1 Day 1 必办核验项</strong>（对照机构官方 Form 990 PDF 原件与最新银行对账单锁定实盘期初现金）。
+      </div>
+    </div>
+
+    <div class="kpi-strip">
+      <div class="kpi-box">
+        <div class="k-val">$90,241</div>
+        <div class="k-lbl">FY2024 年末总资产</div>
+        <div class="k-sub">$0 负债 · 净盈余 $39,858 (6.71%)</div>
+      </div>
+      <div class="kpi-box ok">
+        <div class="k-val">$75,741</div>
+        <div class="k-lbl">M1 支付当日实时现金</div>
+        <div class="k-sub">远高于 $60,000 不可逾越红线</div>
+      </div>
+      <div class="kpi-box gold">
+        <div class="k-val">9.1 个月</div>
+        <div class="k-lbl">基准情景硬现金回本期</div>
+        <div class="k-sub">保守情景 25.3 个月回本</div>
+      </div>
+      <div class="kpi-box ok">
+        <div class="k-val">3,573 小时</div>
+        <div class="k-lbl">五年释放协调员工时</div>
+        <div class="k-sub">基准 $100K / 保守 $75.5K 产能</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>Ahalearning Inc. (501(c)(3)) · 董事会内部战略蓝图（中立首席架构师视角）</span>
+    <span class="ftr-page">PAGE 02 / 08</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 3: AS-IS DIAGNOSTIC & 2026 REGULATORY MATRIX ==================== -->
+<section class="page page-inner">
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="sec-num">Section 02 · Verified As-Is Diagnostic &amp; 2026 Regulatory Matrix</div>
+      <h1>实证现状诊断：六大现网资产审计与 2026 高危法规红线</h1>
+    </div>
+    <div class="hdr-right">Zero Assumptions · 100% 实测基线<br />法律与工程严格分权</div>
+  </div>
+
+  <div class="content">
+    <div class="sec-sub">六大实测数字资产缺陷清单（2026-12-19 线上实测）</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 19%;">数字资产与域名</th>
+          <th style="width: 21%;">现行技术栈与核心业务</th>
+          <th style="width: 44%;">实测核心缺陷、合规暴露与业务转化断点</th>
+          <th style="width: 16%;">M1 处置动作</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. 主站</strong><br /><span class="mono">ahalearninginc.org</span></td>
+          <td>GoDaddy Builder 8.0；总入口、数/英/中课程页、公益活动、免费咨询</td>
+          <td><span class="txt-danger">[P0]</span> 嵌入 Sawyer iframe 触发 <strong>Google Ads 再营销像素（AW-664739890 / AW-832588953）</strong>；隐私 § 5.2.6 披露广告共享；废弃网店 17 页与 <code>/markup/ad</code> 全局 <strong>404</strong>；<code>/agreements</code> 卡死 <code>"Loading files"</code>；LinkedIn 泄露 <code>/admin/analytics/</code>。</td>
+          <td>迁至 Cloudflare Pages；像素隔离；301 清理 404</td>
+        </tr>
+        <tr>
+          <td><strong>2. 教务注册 SaaS</strong><br /><span class="mono">hisawyer.com/aha-learning-inc</span></td>
+          <td><strong>Sawyer for Business</strong>（已购）；8 门在线数学课（AMC 8 达 $3,036/学期）</td>
+          <td>严重闲置：<code>widget_tags=english</code> 与 <code>chinese</code> 均显示 <strong>"No matches found"</strong>；未配置试听课、联报包与兄弟姐妹折扣；未整合 Brighter Bee 实体校区。</td>
+          <td>补齐英/中标签；承接 Brighter Bee 全目录</td>
+        </tr>
+        <tr>
+          <td><strong>3. 支付与捐赠通道</strong><br /><span class="mono">/payment</span> &amp; <span class="mono">/donate</span></td>
+          <td><strong>Zelle（0%）</strong> + <strong>Alipay/WeChat RMB（key.us）</strong> + PayPal NCP；捐赠 PayPal Webscr</td>
+          <td>5 步纯手工截图对账（微信/WhatsApp/邮件），每周吞噬协调员 <strong>12–15 小时</strong>且缺分项目账务；旧支付页 <code>/payment-new</code> 邮箱冲突；<code>/donate</code> 损耗 ~2.5% PayPal 费率。</td>
+          <td>保留 0% 通道 + 30 秒收据表单；捐赠换 <strong>Zeffy $0</strong></td>
+        </tr>
+        <tr>
+          <td><strong>4. 实体线下中心</strong><br /><span class="mono">brighterbeeacad.com</span></td>
+          <td>Classic Wix + <strong>Acuity</strong>；Jersey City 实体课与营地（单科 $692–三科 $2,225）</td>
+          <td><span class="txt-danger">[转化断流]</span> <code>/register</code> 仅是一张<strong>不可点击的静态 JPEG 课表图</strong>；与 Sawyer 重复订阅 Acuity；10% 兄弟姐妹折扣需发邮件索码；Dec 2026 营期错挂 2027 Spring；错拼邮箱 <code>brighterbeeacademy.com</code>。</td>
+          <td>全量迁入 Sawyer；并行 1 周期后退订 Acuity</td>
+        </tr>
+        <tr>
+          <td><strong>5. 青少年同伴辅导</strong><br /><span class="mono">learningpeers.net</span></td>
+          <td>WordPress + Jetpack + <strong>Course Pod</strong> 直播教室（北美/中国 1v1）</td>
+          <td><span class="txt-danger">[SEO 瘫痪+法务雷区]</span> 首页含 <code>noindex, nofollow</code>；标题为 <code>"Site Title"</code>；主按钮 <code>Get Started</code> 为 <code>href: null</code> 死链；宣称 <strong>100% 课堂录像</strong>却留有 <code>[e.g., signed consent...]</code> 括号；招募 <strong>14+ 未成年人任独立承包商</strong>。</td>
+          <td>清除 <code>noindex</code> 与死链；上线律师定稿同意书</td>
+        </tr>
+        <tr>
+          <td><strong>6. 中文站与改版草稿</strong><br /><span class="mono">jjonlineedu.com</span> / Wix</td>
+          <td><strong>JJonline + Course Pod</strong>；Wix Headless 视觉改版草稿（深林绿+暖金）</td>
+          <td>JJonline 与主站漏斗割裂；Wix 草稿未上线且存在致命错拼 <code>info@learninginc.org</code> 与大量 <code>#</code> 空锚点，且封闭生态锁定成本高。</td>
+          <td>保留 Course Pod；主站吸纳视觉并打通漏斗</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sec-sub">2026 关键法规合规风险矩阵（外部持牌律师 vs. 工程实施绝对分权）</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 19%;">法规与 2026 状态</th>
+          <th style="width: 31%;">核实法定条款与罚则</th>
+          <th style="width: 24%;">Aha Learning 实测风险</th>
+          <th style="width: 26%;">律师 vs. 工程职责边界</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>NJ NJDPA + A5328</strong><br /><span class="pill pill-danger">宽限期已于 2026-07-01 届满</span></td>
+          <td><strong>非营利组织不豁免。</strong>A5328 针对出售/授权 13 岁以下儿童敏感数据设立<strong>零门槛绝对禁令、无同意例外</strong>，即时罚款 <strong>$50,000 / 每条记录</strong>。</td>
+          <td>Brighter Bee 位于 NJ；主站 Sawyer iframe 现网发射 Google Ads 再营销像素，隐私 § 5.2.6 披露广告共享。</td>
+          <td><strong>律师：</strong>定性范围并起草 NJDPA 披露。<br /><strong>工程：</strong>彻底像素隔离 + Playwright 零广告像素 CI 强制断言。</td>
+        </tr>
+        <tr>
+          <td><strong>FTC COPPA 修订案</strong><br /><span class="mono">90 FR 16918</span><br /><span class="pill pill-warn">2026-04-22 强制执行</span></td>
+          <td>受管辖主体面临 <strong>$53,088 / 违规</strong>；须备书面安全计划（<code>§ 312.8(b)</code>）、有限留存周期及<strong>第三方厂商书面安全保证</strong>（<code>§ 312.8(c)</code>）。商业关联主体丧失非营利豁免。</td>
+          <td><code>learningpeers.net</code> 100% 课堂录像但同意书为未填括号；Brighter Bee 实体性质与厂商 <code>§ 312.8(c)</code> 尚未核验。</td>
+          <td><strong>律师：</strong>核查 Brighter Bee 法体、起草 VPC 录像同意与留存周期。<br /><strong>工程：</strong>落地先同意后录像、TTL 与厂商书面保证归档。</td>
+        </tr>
+        <tr>
+          <td><strong>FERPA（联邦教育隐私）</strong><br /><span class="pill pill-forest">未来 Y3–Y4 触发</span></td>
+          <td>仅约束接受美国教育部联邦资助机构；社区非营利组织<strong>不直接受管辖</strong>，除非以 <code>"School Official"</code> 协议接收公立学校学生记录。</td>
+          <td>当前未触发；Y3–Y4 若与 PS#16 或 NJ/NY 公立学区合作移交 IEP/成绩记录时将触发。</td>
+          <td><strong>律师：</strong>合作前起草数据共享附录。<br /><strong>工程：</strong>Y3–Y4 按需启用独立加密逻辑分区。</td>
+        </tr>
+        <tr>
+          <td><strong>未成年独立承包商法</strong><br /><span class="pill pill-warn">NJ / NY / 联邦劳工法</span></td>
+          <td>按 Independent Contractor 雇佣 14–17 岁未成年人极易触发童工工作证、工时上限与劳务错误分类审查。</td>
+          <td>主站 <code>/learning-peers</code> 明确招募 <strong>14 岁以上学生担任独立承包商导师</strong>。</td>
+          <td><strong>律师：</strong>M1 出具合规路径（志愿+奖学金 / 持证 W-2 / 18+ 底线）。<br /><strong>工程：</strong>按裁决重构招募页与年龄校验。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card-dark" style="padding: 9px 13px; display: flex; justify-content: space-between; align-items: center; gap: 14px;">
+      <div style="flex: 1;">
+        <div style="font-size: 8.8px; font-weight: 700; color: var(--gold-light); margin-bottom: 2px;">不可逾越的合规治理红线（Zero Legal Overreach Policy）</div>
+        <div style="font-size: 8.1px; color: rgba(255,255,255,0.9); line-height: 1.45;">
+          Milestone 1 明确单列 <strong>$3,500 外部美国持牌律师专款</strong>（市场平价区间 $2,500–$4,000，直接支付给外部律所）。全部隐私政策、退款条款、录像家长同意书、实体审查及 14+ 导师定性均由律师书面签署后，工程团队方可通过 <strong>HARD STOP GATE H1</strong> 执行技术部署。
+        </div>
+      </div>
+      <div style="text-align: right; min-width: 112px; border-left: 1px solid rgba(232,212,162,0.3); padding-left: 12px;">
+        <div style="font-family: var(--serif); font-size: 18px; font-weight: 700; color: var(--gold-light);">$3,500</div>
+        <div style="font-size: 7.5px; color: rgba(255,255,255,0.78);">M1 独立外部法务专款</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>Ahalearning Inc. (501(c)(3)) · 实证六大资产审计与 2026 法规合规矩阵</span>
+    <span class="ftr-page">PAGE 03 / 08</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 4: COMPOSABLE ARCHITECTURE & BUY/ASSEMBLE/BUILD ==================== -->
+<section class="page page-inner">
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="sec-num">Section 03 · Target Enterprise Architecture Philosophy</div>
+      <h1>五年目标架构：采购优先可组合底座与利润护城河设计</h1>
+    </div>
+    <div class="hdr-right">Buy Commodity · Assemble Glue<br />Build Only Differentiators</div>
+  </div>
+
+  <div class="content">
+    <p class="lead">
+      架构演进严格遵循三层分离原则：<strong>商品化记录系统全面采购复用（BUY）</strong>、<strong>合规防护与高毛利多通道支付轻量装配（ASSEMBLE）</strong>、<strong>仅在营收与现金跨越硬门槛后按需构建差异化教学与孵化能力（SELECTIVE BUILD）</strong>。
+    </p>
+
+    <!-- Bespoke Vector SVG 3-Horizon Architecture Diagram -->
+    <div class="card" style="padding: 10px 12px;">
+      <div class="card-title" style="margin-bottom: 6px;">Aha Learning 五年三阶段可组合企业架构全景（2027–2031） <span class="pill pill-forest">零单体债务</span></div>
+      <svg viewBox="0 0 710 250" width="100%" height="242">
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#12382C" />
+          </marker>
+          <marker id="arrGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#C69E4B" />
+          </marker>
+        </defs>
+
+        <!-- Horizon 1 Container: Y1-Y2 -->
+        <rect x="4" y="6" width="320" height="238" rx="8" fill="#F4F8F6" stroke="#12382C" stroke-width="1.4" />
+        <rect x="4" y="6" width="320" height="24" rx="8" fill="#12382C" />
+        <rect x="4" y="22" width="320" height="8" fill="#12382C" />
+        <text x="14" y="22" fill="#E8D4A2" font-size="8.8" font-weight="700">Horizon 1（Y1–Y2）：稳健可组合底座 · 零专职 CTO 依赖</text>
+
+        <!-- Box 1: Edge Web -->
+        <rect x="14" y="38" width="300" height="44" rx="5" fill="#FFFFFF" stroke="#B7CEBF" stroke-width="1" />
+        <text x="22" y="51" fill="#12382C" font-size="8.4" font-weight="700">统一边缘 Web 层（Cloudflare Pages · $0–$25/月）</text>
+        <text x="22" y="63" fill="#43554E" font-size="7.5">ahalearninginc.org · brighterbeeacad.com · learningpeers.net · jjonline 入口</text>
+        <text x="22" y="74" fill="#166847" font-size="7.4" font-weight="600">✓ 原生零追踪课表卡片（儿童页 0 广告像素） · EN / ZH / KO 多语架构</text>
+
+        <!-- Box 2: Best-in-class SaaS -->
+        <rect x="14" y="90" width="146" height="90" rx="5" fill="#FFFFFF" stroke="#B7CEBF" stroke-width="1" />
+        <text x="22" y="103" fill="#12382C" font-size="8.2" font-weight="700">垂直非营利 SaaS（BUY）</text>
+        <text x="22" y="116" fill="#43554E" font-size="7.4">• Sawyer（线上+Brighter Bee）</text>
+        <text x="22" y="128" fill="#43554E" font-size="7.4">• Course Pod（JJonline + LP）</text>
+        <text x="22" y="140" fill="#43554E" font-size="7.4">• Zeffy（$0 费率 501(c)(3) 捐赠）</text>
+        <text x="22" y="152" fill="#43554E" font-size="7.4">• TechSoup QB Plus（$80/年）</text>
+        <text x="22" y="164" fill="#43554E" font-size="7.4">• Givebutter Plus（Y2+ 捐赠CRM）</text>
+
+        <!-- Box 3: Payment Router -->
+        <rect x="168" y="90" width="146" height="90" rx="5" fill="#FBF6EA" stroke="#DFC88E" stroke-width="1" />
+        <text x="176" y="103" fill="#8C6318" font-size="8.2" font-weight="700">多通道利润路由（ASSEMBLE）</text>
+        <text x="176" y="116" fill="#43554E" font-size="7.4">• Sawyer 信用卡 / ACH</text>
+        <text x="176" y="128" fill="#166847" font-size="7.4" font-weight="700">• 0% 费率 Zelle（保留护城河）</text>
+        <text x="176" y="140" fill="#166847" font-size="7.4" font-weight="700">• Alipay/WeChat RMB（key.us）</text>
+        <text x="176" y="152" fill="#43554E" font-size="7.4">• 30 秒双语收据表单 + Y2 OCR</text>
+        <text x="176" y="164" fill="#43554E" font-size="7.4">→ 一键导出 QuickBooks CSV</text>
+
+        <!-- Box 4: Compliance Sentinel -->
+        <rect x="14" y="188" width="300" height="46" rx="5" fill="#0B241C" />
+        <text x="22" y="202" fill="#E8D4A2" font-size="8.2" font-weight="700">Playwright 自动化合规与转化哨兵（GitHub Actions CI · $0）</text>
+        <text x="22" y="214" fill="#FFFFFF" font-size="7.4">PR 阻断 + 每周定时巡检：NJDPA A5328 零广告像素 · 零 noindex / Site Title</text>
+        <text x="22" y="225" fill="#C9DDD4" font-size="7.4">零 [...] 法律占位符 · 零死链 404 · Sawyer / Zeffy / 收款表单端到端验证</text>
+
+        <!-- Arrow H1 -> H2 -->
+        <line x1="324" y1="125" x2="348" y2="125" stroke="#12382C" stroke-width="1.8" marker-end="url(#arr)" />
+
+        <!-- Horizon 2 Container: Y3-Y4 -->
+        <rect x="350" y="6" width="212" height="238" rx="8" fill="#FAF8F2" stroke="#C69E4B" stroke-width="1.4" />
+        <rect x="350" y="6" width="212" height="24" rx="8" fill="#C69E4B" />
+        <rect x="350" y="22" width="212" height="8" fill="#C69E4B" />
+        <text x="359" y="22" fill="#0B241C" font-size="8.5" font-weight="700">Horizon 2（Y3–Y4）：触发式差异化护城河</text>
+
+        <rect x="360" y="40" width="192" height="58" rx="5" fill="#FFFFFF" stroke="#E5D09D" stroke-width="1" />
+        <text x="368" y="53" fill="#12382C" font-size="8.2" font-weight="700">统一家庭与校友图谱（CRM Sync）</text>
+        <text x="368" y="65" fill="#43554E" font-size="7.4">打通 Sawyer + Course Pod + 账本</text>
+        <text x="368" y="76" fill="#43554E" font-size="7.4">跨项目交叉推荐 · 试听自动跟进</text>
+        <text x="368" y="87" fill="#43554E" font-size="7.4">一键年度影响力与 Form 990 数据包</text>
+
+        <rect x="360" y="106" width="192" height="62" rx="5" fill="#FFFFFF" stroke="#E5D09D" stroke-width="1" />
+        <text x="368" y="119" fill="#12382C" font-size="8.2" font-weight="700">未成年人安全 AI 教学层（律师核准）</text>
+        <text x="368" y="131" fill="#43554E" font-size="7.4">§ 312.8(c) 零留存协议 + PII 脱敏网关</text>
+        <text x="368" y="142" fill="#43554E" font-size="7.4">60 秒导师审定课后报告（EN/ZH/KO）</text>
+        <text x="368" y="153" fill="#43554E" font-size="7.4">学习任务地图 + PS16 平板 QR 接送</text>
+
+        <rect x="360" y="176" width="192" height="58" rx="5" fill="#FFFFFF" stroke="#E5D09D" stroke-width="1" />
+        <text x="368" y="189" fill="#12382C" font-size="8.2" font-weight="700">Work With AHA「开箱即用孵化器」</text>
+        <text x="368" y="201" fill="#43554E" font-size="7.4">微站模板 + Sawyer 标签 + Zeffy + QB</text>
+        <text x="368" y="212" fill="#166847" font-size="7.4" font-weight="700">✓ &lt; 5 天上线 · 边际成本 &lt; $3K/项目</text>
+        <text x="368" y="223" fill="#43554E" font-size="7.4">Checkr 背调追踪 · FERPA 公立校包</text>
+
+        <!-- Arrow H2 -> H3 -->
+        <line x1="562" y1="125" x2="584" y2="125" stroke="#C69E4B" stroke-width="1.8" marker-end="url(#arrGold)" />
+
+        <!-- Horizon 3 Container: Y5 -->
+        <rect x="586" y="6" width="120" height="238" rx="8" fill="#F2F4F3" stroke="#43554E" stroke-width="1.3" />
+        <rect x="586" y="6" width="120" height="24" rx="8" fill="#2A463C" />
+        <rect x="586" y="22" width="120" height="8" fill="#2A463C" />
+        <text x="594" y="22" fill="#FFFFFF" font-size="8.2" font-weight="700">Horizon 3（Y5）</text>
+
+        <rect x="594" y="40" width="104" height="86" rx="5" fill="#FFFFFF" stroke="#CFD8D3" stroke-width="1" />
+        <text x="601" y="53" fill="#12382C" font-size="8" font-weight="700">客观自研复审门禁</text>
+        <text x="601" y="66" fill="#43554E" font-size="7.2">仅当总营收达到</text>
+        <text x="601" y="77" fill="#AD2E2E" font-size="7.5" font-weight="700">$2.5M–$3.5M</text>
+        <text x="601" y="89" fill="#43554E" font-size="7.2">且 SaaS 年费持续</text>
+        <text x="601" y="100" fill="#43554E" font-size="7.2">&gt; 自研5年TCO+人力</text>
+        <text x="601" y="112" fill="#43554E" font-size="7.2">才择机替换单模块</text>
+
+        <rect x="594" y="136" width="104" height="98" rx="5" fill="#FFFFFF" stroke="#CFD8D3" stroke-width="1" />
+        <text x="601" y="149" fill="#12382C" font-size="8" font-weight="700">百万美元赠款底座</text>
+        <text x="601" y="162" fill="#43554E" font-size="7.2">纵向影响力数据仓：</text>
+        <text x="601" y="174" fill="#166847" font-size="7.3" font-weight="600">小学学员 →</text>
+        <text x="601" y="185" fill="#166847" font-size="7.3" font-weight="600">中学同伴导师 →</text>
+        <text x="601" y="196" fill="#166847" font-size="7.3" font-weight="600">校友与机构捐赠人</text>
+        <text x="601" y="210" fill="#43554E" font-size="7.2">交接全职技术总监</text>
+        <text x="601" y="221" fill="#43554E" font-size="7.2">支撑跨区枢纽复制</text>
+      </svg>
+    </div>
+
+    <div class="sec-sub">核心组件“买 / 装 / 延后”经济性决策表（2026 核实定价）</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 19%;">业务能力域</th>
+          <th style="width: 16%;">决策策略</th>
+          <th style="width: 24%;">选定平台与 2026 核实定价</th>
+          <th style="width: 41%;">为何对 Aha Learning 净 ROI 最优</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>班课排课、报名与营地</strong></td>
+          <td><span class="pill pill-ok">BUY · 复用整合</span></td>
+          <td><strong>Sawyer for Business</strong><br />Grow $2,268/年 · Scale $4,548/年</td>
+          <td>已采购并跑通 $3,036/学期 AMC 8。迁入 Brighter Bee 后立即退订 Acuity（省 $324/年），一次配齐 10% 兄弟姐妹折扣、联报包与空置英/中标签。</td>
+        </tr>
+        <tr>
+          <td><strong>在线直播教室</strong></td>
+          <td><span class="pill pill-ok">BUY · 稳态延续</span></td>
+          <td><strong>Course Pod</strong><br />（JJonline 与 Learning Peers 现用）</td>
+          <td>零迁移断流风险；M1 补齐 <code>§ 312.8(c)</code> 书面安全与录像留存协议；Y5 再按规模核算是否评估 LiveKit（$500/月 + $0.005/分钟）。</td>
+        </tr>
+        <tr>
+          <td><strong>501(c)(3) 在线捐赠</strong></td>
+          <td><span class="pill pill-ok">BUY · 零费替换</span></td>
+          <td><strong>Zeffy（$0/年 · 0% 平台/卡费）</strong><br />Y2+ 可选 Givebutter Plus $348/年</td>
+          <td>立省旧版 PayPal Webscr ~2.5% 手续费，自动出具 IRS 合规抵税收据；零固定成本即可直接提升每笔善款净留存。</td>
+        </tr>
+        <tr>
+          <td><strong>学费支付与对账</strong></td>
+          <td><span class="pill pill-forest">ASSEMBLE · 护利</span></td>
+          <td><strong>Zelle（0%）+ Alipay/WeChat（key.us）</strong><br />+ 30 秒结构化收据表单</td>
+          <td><strong>严防 Stripe 5.7%+ 费率陷阱！</strong>Stripe 非营利 2.2% 优惠明确排除学费（80% 捐赠占比规则），保住现有通道即保住五年 $85.5K–$114K 净现金。</td>
+        </tr>
+        <tr>
+          <td><strong>非营利分项目会计</strong></td>
+          <td><span class="pill pill-ok">BUY · 公益特惠</span></td>
+          <td><strong>TechSoup QuickBooks Online Plus</strong><br />仅 <strong>$80/年</strong>（零售价 ~$1,680/年）</td>
+          <td>立省 95% 软件费，自带 <strong>40 个 Class/Location 维度</strong>，一键输出 Brighter Bee / 线上课 / JJonline / Learning Peers 分账毛利与 990 审计表。</td>
+        </tr>
+        <tr>
+          <td><strong>导师排班与薪酬 SaaS</strong></td>
+          <td><span class="pill pill-warn">DEFER · 触发引入</span></td>
+          <td><strong>TutorCruncher</strong>（Startup $960/年 + 3.5% 卡费 / 0.65% 线下抽成）</td>
+          <td><strong>首年严禁过早购买！</strong>仅在 Y3 当 Learning Peers 活跃导师 &gt; 35 人或月课消 &gt; 150 节、手工核算边际成本高于抽成时再触发启用。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card-ok" style="padding: 9px 13px;">
+      <div class="card-title" style="margin-bottom: 3px;">架构核心原则复核：为何不买重型定制单体、也不强切 Stripe？</div>
+      <div style="font-size: 8.2px; color: var(--ink); line-height: 1.48;">
+        Aha Learning 当前 93.3% 营收用于师资、场租与一线教学交付，核心护城河是<strong>稀缺师资口碑（Dr. Qin、Mr. Jake、Ms. King、Ms. Zoe）与双语社区信任</strong>，而非自研排课或视频软件。通过“复用 Sawyer + Course Pod、引入 Zeffy $0 捐赠与 $80/年 QuickBooks、坚守 0% Zelle 与人民币通道”，机构得以把每一美元都用在<strong>消除合规风险、打通招生断点与放大师资杠杆</strong>的刀刃上。
+      </div>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>Ahalearning Inc. (501(c)(3)) · 目标可组合企业架构与 Buy/Assemble/Build 矩阵</span>
+    <span class="ftr-page">PAGE 04 / 08</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 5: 5-YEAR BUILD-VS-BUY TCO & ITEMIZED BUDGET ==================== -->
+<section class="page page-inner">
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="sec-num">Section 04 · Transparent 5-Year Build-vs-Buy TCO Comparison</div>
+      <h1>五年透明 TCO 对比与逐美元年度预算明细（2027–2031）</h1>
+    </div>
+    <div class="hdr-right">verify_financial_model.py 自动校验<br />Exit Code 0 · 逐美元精确咬合</div>
+  </div>
+
+  <div class="content">
+    <div class="kpi-strip">
+      <div class="kpi-box">
+        <div class="k-val">$231,900</div>
+        <div class="k-lbl">路径 A 五年 TCO</div>
+        <div class="k-sub">自研单体 + $27.5K/年高运维</div>
+      </div>
+      <div class="kpi-box ok">
+        <div class="k-val">$109,282</div>
+        <div class="k-lbl">路径 B 五年 TCO</div>
+        <div class="k-sub">采购优先 + 分期装配与合规</div>
+      </div>
+      <div class="kpi-box gold">
+        <div class="k-val">-$122,618</div>
+        <div class="k-lbl">五年净省总成本</div>
+        <div class="k-sub">总拥有成本直降 52.9%</div>
+      </div>
+      <div class="kpi-box ok">
+        <div class="k-val">+$77,932</div>
+        <div class="k-lbl">首年留存现金</div>
+        <div class="k-sub">$96,980 vs. $19,048 现金安全</div>
+      </div>
+    </div>
+
+    <div class="sec-sub">路径 A vs. 路径 B 五年分项成本结构对照</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 34%;">五年累计成本构成（2027–2031）</th>
+          <th class="num" style="width: 22%;">路径 A：首年自研单体</th>
+          <th class="num" style="width: 24%;">路径 B：推荐可组合方案</th>
+          <th class="num" style="width: 20%;">路径 B 净节省（A-B）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>工程研发与分阶段装配实施费</strong></td>
+          <td class="num">$88,000 <span class="txt-muted">(Y1 一次性)</span></td>
+          <td class="num">$54,000 <span class="txt-muted">(Y1–Y4 分期)</span></td>
+          <td class="num txt-ok">+$34,000</td>
+        </tr>
+        <tr>
+          <td><strong>外部持牌法律顾问专款</strong>（隐私/实体/劳工法）</td>
+          <td class="num">$6,500 <span class="txt-muted">(Y1 $3.5K + 复检)</span></td>
+          <td class="num">$6,500 <span class="txt-muted">(Y1 $3.5K + 复检)</span></td>
+          <td class="num">$0</td>
+        </tr>
+        <tr>
+          <td><strong>垂直 SaaS 订阅总额</strong>（Sawyer / QB / Givebutter / CRM）</td>
+          <td class="num">$400 <span class="txt-muted">(仅 QB $80×5)</span></td>
+          <td class="num">$22,082 <span class="txt-muted">(见下表逐项细目)</span></td>
+          <td class="num txt-danger">-$21,682</td>
+        </tr>
+        <tr>
+          <td><strong>云托管、边缘计算、零留存 AI API 与监控</strong></td>
+          <td class="num">$27,000 <span class="txt-muted">($450/月×60)</span></td>
+          <td class="num">$5,700 <span class="txt-muted">(边缘托管+Y3+ AI)</span></td>
+          <td class="num txt-ok">+$21,300</td>
+        </tr>
+        <tr>
+          <td><strong>持续运维、安全补丁与兼职技术支持</strong></td>
+          <td class="num">$110,000 <span class="txt-muted">(Y2–Y5 $27.5K/年)</span></td>
+          <td class="num">$21,000 <span class="txt-muted">(按需兼职顾问)</span></td>
+          <td class="num txt-ok">+$89,000</td>
+        </tr>
+        <tr class="row-total">
+          <td>五年总拥有成本（5-Year TCO 精确合计）</td>
+          <td class="num">$231,900</td>
+          <td class="num">$109,282</td>
+          <td class="num txt-ok">+$122,618（-52.9%）</td>
+        </tr>
+        <tr class="row-highlight">
+          <td>首年现金支出（Year-1 Cash Outlay）</td>
+          <td class="num txt-danger">$96,980（超总资产）</td>
+          <td class="num txt-ok">$19,048（完全安全）</td>
+          <td class="num txt-ok">+$77,932 留存现金</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Inline SVG Annual Cash Outlay Chart -->
+    <div class="card" style="padding: 9px 12px;">
+      <div class="card-title" style="margin-bottom: 4px;">年度现金支出平滑度对比（2027–2031）：彻底消除首年悬崖式资金失血 <span class="mono txt-muted">单位：USD</span></div>
+      <svg viewBox="0 0 700 124" width="100%" height="118">
+        <!-- Y axis baseline -->
+        <line x1="48" y1="98" x2="682" y2="98" stroke="#C8C3B4" stroke-width="1" />
+        <line x1="48" y1="54" x2="682" y2="54" stroke="#EBE7DC" stroke-width="1" stroke-dasharray="3 3" />
+        <line x1="48" y1="14" x2="682" y2="14" stroke="#EBE7DC" stroke-width="1" stroke-dasharray="3 3" />
+        <text x="42" y="101" text-anchor="end" fill="#687A73" font-size="7.3">$0</text>
+        <text x="42" y="57" text-anchor="end" fill="#687A73" font-size="7.3">$50K</text>
+        <text x="42" y="17" text-anchor="end" fill="#687A73" font-size="7.3">$100K</text>
+
+        <!-- Scale: $100,000 = 84px => 0.00084 px/$ -->
+        <!-- Y1: A=96980 (81.5px), B=19048 (16.0px) -->
+        <rect x="82" y="16.5" width="38" height="81.5" rx="3" fill="#C95959" />
+        <text x="101" y="13" text-anchor="middle" fill="#AD2E2E" font-size="7.4" font-weight="700">$96,980</text>
+        <rect x="124" y="82.0" width="38" height="16.0" rx="3" fill="#12382C" />
+        <text x="143" y="78" text-anchor="middle" fill="#12382C" font-size="7.4" font-weight="700">$19,048</text>
+        <text x="122" y="112" text-anchor="middle" fill="#17211E" font-size="8" font-weight="600">Y1 (2027)</text>
+
+        <!-- Y2: A=33730 (28.3px), B=23006 (19.3px) -->
+        <rect x="206" y="69.7" width="38" height="28.3" rx="3" fill="#C95959" />
+        <text x="225" y="66" text-anchor="middle" fill="#AD2E2E" font-size="7.4">$33,730</text>
+        <rect x="248" y="78.7" width="38" height="19.3" rx="3" fill="#12382C" />
+        <text x="267" y="75" text-anchor="middle" fill="#12382C" font-size="7.4" font-weight="700">$23,006</text>
+        <text x="246" y="112" text-anchor="middle" fill="#17211E" font-size="8" font-weight="600">Y2 (2028)</text>
+
+        <!-- Y3: A=33730 (28.3px), B=29076 (24.4px) -->
+        <rect x="330" y="69.7" width="38" height="28.3" rx="3" fill="#C95959" />
+        <text x="349" y="66" text-anchor="middle" fill="#AD2E2E" font-size="7.4">$33,730</text>
+        <rect x="372" y="73.6" width="38" height="24.4" rx="3" fill="#12382C" />
+        <text x="391" y="70" text-anchor="middle" fill="#12382C" font-size="7.4" font-weight="700">$29,076</text>
+        <text x="370" y="112" text-anchor="middle" fill="#17211E" font-size="8" font-weight="600">Y3 (2029)</text>
+
+        <!-- Y4: A=33730 (28.3px), B=25076 (21.1px) -->
+        <rect x="454" y="69.7" width="38" height="28.3" rx="3" fill="#C95959" />
+        <text x="473" y="66" text-anchor="middle" fill="#AD2E2E" font-size="7.4">$33,730</text>
+        <rect x="496" y="76.9" width="38" height="21.1" rx="3" fill="#12382C" />
+        <text x="515" y="73" text-anchor="middle" fill="#12382C" font-size="7.4" font-weight="700">$25,076</text>
+        <text x="494" y="112" text-anchor="middle" fill="#17211E" font-size="8" font-weight="600">Y4 (2030)</text>
+
+        <!-- Y5: A=33730 (28.3px), B=13076 (11.0px) -->
+        <rect x="578" y="69.7" width="38" height="28.3" rx="3" fill="#C95959" />
+        <text x="597" y="66" text-anchor="middle" fill="#AD2E2E" font-size="7.4">$33,730</text>
+        <rect x="620" y="87.0" width="38" height="11.0" rx="3" fill="#166847" />
+        <text x="639" y="83" text-anchor="middle" fill="#166847" font-size="7.4" font-weight="700">$13,076</text>
+        <text x="618" y="112" text-anchor="middle" fill="#17211E" font-size="8" font-weight="600">Y5 (2031)</text>
+
+        <!-- Legend -->
+        <rect x="488" y="12" width="10" height="8" rx="2" fill="#C95959" />
+        <text x="502" y="19" fill="#43554E" font-size="7.5">路径 A（自研单体）</text>
+        <rect x="588" y="12" width="10" height="8" rx="2" fill="#12382C" />
+        <text x="602" y="19" fill="#43554E" font-size="7.5">路径 B（推荐蓝图）</text>
+      </svg>
+    </div>
+
+    <div class="sec-sub">路径 B 五年逐科目与 SaaS 精确预算明细表（逐美元校验）</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 34%;">预算科目</th>
+          <th class="num" style="width: 11%;">Y1 (2027)</th>
+          <th class="num" style="width: 11%;">Y2 (2028)</th>
+          <th class="num" style="width: 11%;">Y3 (2029)</th>
+          <th class="num" style="width: 11%;">Y4 (2030)</th>
+          <th class="num" style="width: 10%;">Y5 (2031)</th>
+          <th class="num" style="width: 12%;">五年合计</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>工程装配与分阶段增量研发</strong></td>
+          <td class="num">$11,000</td><td class="num">$15,000</td><td class="num">$16,000</td><td class="num">$12,000</td><td class="num">$0*</td><td class="num"><strong>$54,000</strong></td>
+        </tr>
+        <tr>
+          <td><strong>外部持牌律师法务专款</strong></td>
+          <td class="num">$3,500</td><td class="num">$750</td><td class="num">$750</td><td class="num">$750</td><td class="num">$750</td><td class="num"><strong>$6,500</strong></td>
+        </tr>
+        <tr>
+          <td style="padding-left: 16px; color: var(--slate);">└ Sawyer for Business（Y1–2 Grow / Y3–5 Scale）</td>
+          <td class="num">$2,268</td><td class="num">$2,268</td><td class="num">$4,548</td><td class="num">$4,548</td><td class="num">$4,548</td><td class="num">$18,180</td>
+        </tr>
+        <tr>
+          <td style="padding-left: 16px; color: var(--slate);">└ TechSoup QuickBooks Online Plus（$80/年）</td>
+          <td class="num">$80</td><td class="num">$80</td><td class="num">$80</td><td class="num">$80</td><td class="num">$80</td><td class="num">$400</td>
+        </tr>
+        <tr>
+          <td style="padding-left: 16px; color: var(--slate);">└ Zeffy 捐赠（$0）+ Givebutter Plus（Y2+ $348/年）</td>
+          <td class="num">$0</td><td class="num">$348</td><td class="num">$348</td><td class="num">$348</td><td class="num">$348</td><td class="num">$1,392</td>
+        </tr>
+        <tr>
+          <td style="padding-left: 16px; color: var(--slate);">└ Checkr 背景调查 / 轻量 CRM 席位缓冲</td>
+          <td class="num">$100</td><td class="num">$360</td><td class="num">$550</td><td class="num">$550</td><td class="num">$550</td><td class="num">$2,110</td>
+        </tr>
+        <tr class="row-sub">
+          <td>垂直 SaaS 订阅小计</td>
+          <td class="num">$2,448</td><td class="num">$3,056</td><td class="num">$5,526</td><td class="num">$5,526</td><td class="num">$5,526</td><td class="num">$22,082</td>
+        </tr>
+        <tr>
+          <td><strong>Cloudflare 边缘托管 + 零留存 AI API（Y3+）</strong></td>
+          <td class="num">$300</td><td class="num">$600</td><td class="num">$1,600</td><td class="num">$1,600</td><td class="num">$1,600</td><td class="num"><strong>$5,700</strong></td>
+        </tr>
+        <tr>
+          <td><strong>按需兼职技术支持与运维护航</strong></td>
+          <td class="num">$1,800</td><td class="num">$3,600</td><td class="num">$5,200</td><td class="num">$5,200</td><td class="num">$5,200</td><td class="num"><strong>$21,000</strong></td>
+        </tr>
+        <tr class="row-total">
+          <td>路径 B 年度总现金支出（精确合计）</td>
+          <td class="num">$19,048</td><td class="num">$23,006</td><td class="num">$29,076</td><td class="num">$25,076</td><td class="num">$13,076</td><td class="num">$109,282</td>
+        </tr>
+      </tbody>
+    </table>
+    <div style="font-size: 7.5px; color: var(--muted);">*注：Y5 基线研发为 $0；若触发规模自研复审，任何局部替换支出必须 100% 源自超额盈余或专项技术赠款，绝不动用常规运营准备金。</div>
+  </div>
+
+  <div class="ftr">
+    <span>Ahalearning Inc. (501(c)(3)) · 五年 Build-vs-Buy TCO 对比与逐美元预算表</span>
+    <span class="ftr-page">PAGE 05 / 08</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 6: 5-YEAR TRIGGER-GATED ROLLOUT ==================== -->
+<section class="page page-inner">
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="sec-num">Section 05 · Resilient Trigger-Gated 5-Year Rollout Plan</div>
+      <h1>五年触发式稳健演进路线图与组织能力成长路径（2027–2031）</h1>
+    </div>
+    <div class="hdr-right">Hard Go/No-Go Entry Triggers<br />Zero-Downtime Rollback Ready</div>
+  </div>
+
+  <div class="content" style="gap: 8.5px;">
+    <p class="lead">
+      每一年均设有<strong>不可绕过的财务与运营准入门槛（Hard Go/No-Go Trigger Gates）</strong>：达标即按节奏释放复利，未达标则自动延后可选研发、以极低固定 SaaS 成本稳健创收，实现真正意义上的“最稳健”五年演进。
+    </p>
+
+    <div class="yr-row y1">
+      <div>
+        <div class="yr-tag">Year 1</div>
+        <div style="font-size: 8px; color: var(--muted);">2027 · 筑底排雷</div>
+        <div class="yr-budget">$19,048 / yr</div>
+        <div class="yr-ops">现有协调员 + $150/月兼职支持<br /><strong>零专职 CTO</strong></div>
+      </div>
+      <div>
+        <div class="yr-title">M1 全智能体合规装配（W1–W6）+ M2 实体课整合与基金会计（Q2–Q4）</div>
+        <div class="yr-desc">
+          • 外部持牌律师签署隐私/Brighter Bee 实体/NJDPA/COPPA/14+ 导师书面定性（H1）。<br />
+          • Cloudflare Pages 上线统一品牌 <code>ahalearninginc.org</code>，彻底清零 GoDaddy 404、<code>/admin/</code> 泄露与 <code>info@learninginc.org</code> 错拼；实施 Sawyer NJDPA 零广告像素隔离 + Playwright CI 哨兵。<br />
+          • Brighter Bee 静态 JPEG <code>/register</code> 全量迁入 Sawyer（并补齐 English/Chinese 标签），并行 1 批次后退订 Acuity；上线 <strong>Zeffy $0 捐赠</strong>、双语 <code>/payment</code> 收据表单与 <strong>$80/年 TechSoup QuickBooks</strong>；拯救 <code>learningpeers.net</code> SEO 与死链。
+        </div>
+      </div>
+      <div class="yr-gate">
+        <div class="g-hdr">准入门槛 &amp; 回滚护栏</div>
+        <strong>启动：</strong>董事会批准 $14.5K M1 封顶（实时现金 &gt;= $75K）。<br />
+        <strong>回滚：</strong>DNS TTL 300s 5 分钟切回 GoDaddy；Acuity 并行对账；Course Pod / Zelle 0 中断。
+      </div>
+    </div>
+
+    <div class="yr-row">
+      <div>
+        <div class="yr-tag">Year 2</div>
+        <div style="font-size: 8px; color: var(--muted);">2028 · 运营杠杆</div>
+        <div class="yr-budget">$23,006 / yr</div>
+        <div class="yr-ops">现有协调员 + $300/月兼职工程伙伴<br /><strong>零专职 CTO</strong></div>
+      </div>
+      <div>
+        <div class="yr-title">跨项目统一家庭 CRM、多通道收据对账助手与三语家长门户</div>
+        <div class="yr-desc">
+          • 搭建轻量 <strong>Unified Household CRM</strong>（Airtable/Supabase 受控同步），串联 Sawyer + Course Pod + Zeffy/Givebutter Plus + 收据账本，激活跨项目家庭交叉转化（实体→线上数学/中文）。<br />
+          • 上线<strong>人工复核型 Zelle / Alipay / WeChat Pay OCR 收据对账助手</strong>，自动打标 QuickBooks Class，每周释放 12 小时协调员工时，100% 守护 0% 费率通道。<br />
+          • 发布 EN/ZH/KO 三语家长门户与试听→学期跟进流；彻底打通 <code>jjonlineedu.com</code> 线索闭环与 1 键 Form 990 数据包。
+        </div>
+      </div>
+      <div class="yr-gate">
+        <div class="g-hdr">Go/No-Go 硬门槛</div>
+        • Y1 营收 <strong>&gt;= $820,000</strong><br />
+        • 期末现金 <strong>&gt;= $95,000</strong><br />
+        • M1/M2 零 P0 事故<br />
+        <em>未达标则延后 $15K 研发，仅付 $8K 稳态运营。</em>
+      </div>
+    </div>
+
+    <div class="yr-row">
+      <div>
+        <div class="yr-tag">Year 3</div>
+        <div style="font-size: 8px; color: var(--muted);">2029 · 教学护城河</div>
+        <div class="yr-budget">$29,076 / yr</div>
+        <div class="yr-ops">运营经理 + ~$433/月兼职架构顾问<br /><strong>零专职 CTO</strong></div>
+      </div>
+      <div>
+        <div class="yr-title">律师护航的未成年人安全 AI 教学报告与高留存线下运营</div>
+        <div class="yr-desc">
+          • 签署 AI 厂商 <code>16 C.F.R. § 312.8(c)</code> 零训练/零留存书面协议 + PII 脱敏网关；推出 <strong>60 秒导师审定课后报告（EN/ZH/KO 自动翻译）</strong>与可视化 <strong>Mission Maps</strong>，提升高客单价续费率。<br />
+          • 上线 Brighter Bee <strong>PS16 放学接送平板端 QR 签到签退（PWA）</strong>，实时通知家长双确认安全接送。<br />
+          • 升级 Sawyer Scale（$4,548/年）解锁自定义线下支付与 Zapier；<strong>仅当 Learning Peers 活跃导师 &gt; 35 人时</strong>再评估 TutorCruncher。
+        </div>
+      </div>
+      <div class="yr-gate">
+        <div class="g-hdr">Go/No-Go 硬门槛</div>
+        • Y2 营收 <strong>&gt;= $1,100,000</strong><br />
+        • 期末现金 <strong>&gt;= $140,000</strong><br />
+        • 书面 AI 零留存协议已签<br />
+        <em>AI 模块由 Feature Flag 一键降级人工模板。</em>
+      </div>
+    </div>
+
+    <div class="yr-row">
+      <div>
+        <div class="yr-tag">Year 4</div>
+        <div style="font-size: 8px; color: var(--muted);">2030 · 孵化器复制</div>
+        <div class="yr-budget">$25,076 / yr</div>
+        <div class="yr-ops">运营经理 + 半职技术负责人 / 兼职伙伴</div>
+      </div>
+      <div>
+        <div class="yr-title">Work With AHA「开箱即用孵化器（Program-in-a-Box）」规模复制</div>
+        <div class="yr-desc">
+          • 将边缘站点、合规哨兵与收款模板封装为标准化孵化包：每启动 1 个新项目（Programs #4–#8），仅需复刻微站 + Sawyer 标签 + Zeffy 募款 + QB Class，<strong>&lt; 5 天上线、边际成本 &lt; $3,000/项目</strong>（彻底规避 $200K 重型多租户自研）。<br />
+          • 集成 <strong>Checkr 教职背景调查追踪</strong>、社区活动与核验志愿服务时长证书生成器；备妥律师核准的公立学校合作 <strong>FERPA 合规数据包</strong>。
+        </div>
+      </div>
+      <div class="yr-gate">
+        <div class="g-hdr">Go/No-Go 硬门槛</div>
+        • Y3 营收 <strong>&gt;= $1,550,000</strong><br />
+        • 现金 <strong>&gt;= $200K（&gt;=3 月支出）</strong><br />
+        • &gt;= 2 名审核通过发起人<br />
+        <em>单项目故障隔离，随时无损拆分。</em>
+      </div>
+    </div>
+
+    <div class="yr-row">
+      <div>
+        <div class="yr-tag">Year 5</div>
+        <div style="font-size: 8px; color: var(--muted);">2031 · 机构级跃升</div>
+        <div class="yr-budget">$13,076 / yr*</div>
+        <div class="yr-ops">若营收 &gt;= $2.5M 转为全职技术总监</div>
+      </div>
+      <div>
+        <div class="yr-title">规模触发的客观自研复审与百万美元赠款纵向数据仓库</div>
+        <div class="yr-desc">
+          • <strong>客观 Build-vs-Buy 复审：</strong>仅当某项垂直 SaaS 年费持续高于“自研 5 年持有 TCO + 专职人力”时才局部替换（由当年超额盈余或专项赠款拨付）。<br />
+          • 构建 <strong>Student → Alumni Mentor → Donor 纵向影响力数据仓库</strong>，支撑 $1M+ 多年期大型基金会赠款与跨区域（NJ/NY/CA/中国）复制；向内部全职技术总监平稳交接全部 <code>.trellis/</code> 资产。
+        </div>
+      </div>
+      <div class="yr-gate">
+        <div class="g-hdr">Go/No-Go 硬门槛</div>
+        • Y4 营收 <strong>&gt;= $2,200,000</strong><br />
+        • 局部自研线 <strong>$2.5M–$3.5M</strong><br />
+        • 现金储备 <strong>&gt;= $300,000</strong><br />
+        <em>*基线运维 $13,076，零盲目自研。</em>
+      </div>
+    </div>
+
+    <div class="card-gold" style="padding: 7.5px 11px; display: flex; justify-content: space-between; align-items: center;">
+      <div style="font-size: 8px; color: var(--ink); line-height: 1.42;">
+        <strong>无专职 CTO 常态化治理机制：</strong> 全部域名与 SaaS 超级管理员资产归属机构 <strong>1Password Nonprofit</strong>（杜绝个人绑定）；每周 <strong>Playwright 哨兵 Cron</strong> 自动巡检并邮件告警；董事会每季度仅核查四维仪表盘（现金月数、营收 vs. 门槛、哨兵 100% 绿灯、协调员释放工时），每年 $750 律师复检。
+      </div>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>Ahalearning Inc. (501(c)(3)) · 五年触发式演进路线图与无专职 CTO 治理机制</span>
+    <span class="ftr-page">PAGE 06 / 08</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 7: VERIFIED 5-YEAR ROI & CASH RESERVE TRAJECTORY ==================== -->
+<section class="page page-inner">
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="sec-num">Section 06 · Programmatically Verified Financial Model &amp; Cash Trajectory</div>
+      <h1>五年财务回报与现金储备护栏：基准情景 vs. 保守压力测试</h1>
+    </div>
+    <div class="hdr-right">增量边际贡献法 · 拒绝虚夸 ROI<br />零合规罚金注入 · 严守 $60K 红线</div>
+  </div>
+
+  <div class="content" style="gap: 9px;">
+    <div class="kpi-strip">
+      <div class="kpi-box ok">
+        <div class="k-val">+$415,407</div>
+        <div class="k-lbl">基准 5 年硬现金净回报</div>
+        <div class="k-sub">380.1% ROI · 9.1 个月回本</div>
+      </div>
+      <div class="kpi-box gold">
+        <div class="k-val">+$123,657</div>
+        <div class="k-lbl">保守 5 年硬现金净回报</div>
+        <div class="k-sub">113.2% ROI · 25.3 个月回本</div>
+      </div>
+      <div class="kpi-box ok">
+        <div class="k-val">3.48 / 3.12 月</div>
+        <div class="k-lbl">Y3 现金覆盖运营月数</div>
+        <div class="k-sub">基准 / 保守双双突破 3.0 月线</div>
+      </div>
+      <div class="kpi-box">
+        <div class="k-val">$85.5K–$114K</div>
+        <div class="k-lbl">Zelle/RMB 护利备忘</div>
+        <div class="k-sub">相对 Stripe 5.7%（未计入 ROI）</div>
+      </div>
+    </div>
+
+    <!-- Inline Vector SVG Dual-Scenario Cash Reserve Chart -->
+    <div class="card" style="padding: 9px 12px;">
+      <div class="card-title" style="margin-bottom: 4px;">五年期末运营现金储备演进曲线（保守锚定期初 $90,241 · 严守 $60K 红线） <span class="mono txt-muted">单位：USD</span></div>
+      <svg viewBox="0 0 700 148" width="100%" height="142">
+        <!-- Grid -->
+        <line x1="56" y1="122" x2="670" y2="122" stroke="#C8C3B4" stroke-width="1" />
+        <line x1="56" y1="95" x2="670" y2="95" stroke="#ECE8DC" stroke-width="1" stroke-dasharray="3 3" />
+        <line x1="56" y1="68" x2="670" y2="68" stroke="#ECE8DC" stroke-width="1" stroke-dasharray="3 3" />
+        <line x1="56" y1="41" x2="670" y2="41" stroke="#ECE8DC" stroke-width="1" stroke-dasharray="3 3" />
+        <line x1="56" y1="14" x2="670" y2="14" stroke="#ECE8DC" stroke-width="1" stroke-dasharray="3 3" />
+
+        <!-- Y labels: $0 = 122, $1,000,000 = 14 => 108px per $1M (0.000108 px/$) -->
+        <text x="50" y="125" text-anchor="end" fill="#687A73" font-size="7.2">$0</text>
+        <text x="50" y="98" text-anchor="end" fill="#687A73" font-size="7.2">$250K</text>
+        <text x="50" y="71" text-anchor="end" fill="#687A73" font-size="7.2">$500K</text>
+        <text x="50" y="44" text-anchor="end" fill="#687A73" font-size="7.2">$750K</text>
+        <text x="50" y="17" text-anchor="end" fill="#687A73" font-size="7.2">$1.0M</text>
+
+        <!-- $60K Hard Red Line: 122 - 60000*0.000108 = 115.5 -->
+        <line x1="56" y1="115.5" x2="670" y2="115.5" stroke="#AD2E2E" stroke-width="1.2" stroke-dasharray="4 2" />
+        <text x="668" y="112.5" text-anchor="end" fill="#AD2E2E" font-size="7.1" font-weight="700">不可逾越现金底线 $60,000</text>
+
+        <!-- X positions: Start=72, Y1=188, Y2=304, Y3=420, Y4=536, Y5=652 -->
+        <!-- Base Y coords:
+             Start $90,241 -> 112.3
+             Y1 $149,320 -> 105.9
+             Y2 $254,430 -> 94.5
+             Y3 $417,337 -> 76.9
+             Y4 $664,359 -> 50.2
+             Y5 $1,016,615 -> 12.2
+        -->
+        <!-- Area under Base -->
+        <polygon points="72,112.3 188,105.9 304,94.5 420,76.9 536,50.2 652,12.2 652,122 72,122" fill="rgba(22, 104, 71, 0.09)" />
+        <polyline points="72,112.3 188,105.9 304,94.5 420,76.9 536,50.2 652,12.2" fill="none" stroke="#12382C" stroke-width="2.4" />
+
+        <!-- Conservative Y coords:
+             Start $90,241 -> 112.3
+             Y1 $126,161 -> 108.4
+             Y2 $181,204 -> 102.4
+             Y3 $252,727 -> 94.7
+             Y4 $354,325 -> 83.7
+             Y5 $496,198 -> 68.4
+        -->
+        <polyline points="72,112.3 188,108.4 304,102.4 420,94.7 536,83.7 652,68.4" fill="none" stroke="#C69E4B" stroke-width="2.1" stroke-dasharray="5 3" />
+
+        <!-- Dots & Labels: Base -->
+        <circle cx="72" cy="112.3" r="3.2" fill="#12382C" />
+        <text x="72" y="105" text-anchor="middle" fill="#12382C" font-size="7.1" font-weight="700">$90K</text>
+
+        <circle cx="188" cy="105.9" r="3.2" fill="#12382C" />
+        <text x="188" y="98" text-anchor="middle" fill="#12382C" font-size="7.2" font-weight="700">$149K</text>
+
+        <circle cx="304" cy="94.5" r="3.2" fill="#12382C" />
+        <text x="304" y="86.5" text-anchor="middle" fill="#12382C" font-size="7.2" font-weight="700">$254K</text>
+
+        <circle cx="420" cy="76.9" r="3.6" fill="#166847" />
+        <text x="420" y="68.5" text-anchor="middle" fill="#166847" font-size="7.3" font-weight="700">$417K (3.48月)</text>
+
+        <circle cx="536" cy="50.2" r="3.2" fill="#12382C" />
+        <text x="536" y="42" text-anchor="middle" fill="#12382C" font-size="7.2" font-weight="700">$664K</text>
+
+        <circle cx="652" cy="12.2" r="3.8" fill="#166847" />
+        <text x="646" y="9" text-anchor="end" fill="#166847" font-size="7.6" font-weight="700">$1,016,615 (4.79月)</text>
+
+        <!-- Dots & Labels: Conservative -->
+        <circle cx="188" cy="108.4" r="2.8" fill="#C69E4B" />
+        <circle cx="304" cy="102.4" r="2.8" fill="#C69E4B" />
+        <circle cx="420" cy="94.7" r="3.2" fill="#A86412" />
+        <text x="420" y="106" text-anchor="middle" fill="#A86412" font-size="7" font-weight="700">$253K (3.12月)</text>
+        <circle cx="536" cy="83.7" r="2.8" fill="#C69E4B" />
+        <text x="536" y="94.5" text-anchor="middle" fill="#A86412" font-size="7">$354K</text>
+        <circle cx="652" cy="68.4" r="3.4" fill="#A86412" />
+        <text x="650" y="61.5" text-anchor="end" fill="#A86412" font-size="7.4" font-weight="700">$496,198 (4.68月)</text>
+
+        <!-- X Axis Labels -->
+        <text x="72" y="136" text-anchor="middle" fill="#17211E" font-size="7.6" font-weight="600">期初 (FY24)</text>
+        <text x="188" y="136" text-anchor="middle" fill="#17211E" font-size="7.6" font-weight="600">Y1 (2027)</text>
+        <text x="304" y="136" text-anchor="middle" fill="#17211E" font-size="7.6" font-weight="600">Y2 (2028)</text>
+        <text x="420" y="136" text-anchor="middle" fill="#17211E" font-size="7.6" font-weight="600">Y3 (2029)</text>
+        <text x="536" y="136" text-anchor="middle" fill="#17211E" font-size="7.6" font-weight="600">Y4 (2030)</text>
+        <text x="652" y="136" text-anchor="middle" fill="#17211E" font-size="7.6" font-weight="600">Y5 (2031)</text>
+
+        <!-- Legend -->
+        <line x1="72" y1="17" x2="94" y2="17" stroke="#12382C" stroke-width="2.4" />
+        <text x="99" y="20" fill="#17211E" font-size="7.5" font-weight="600">基准情景现金储备（Base）</text>
+        <line x1="230" y1="17" x2="252" y2="17" stroke="#C69E4B" stroke-width="2.1" stroke-dasharray="5 3" />
+        <text x="257" y="20" fill="#17211E" font-size="7.5" font-weight="600">保守压力测试储备（Conservative）</text>
+      </svg>
+    </div>
+
+    <div class="sec-sub">基准情景（Base Scenario）年度硬现金流与释放工时明细</div>
+    <table>
+      <thead>
+        <tr>
+          <th>年度</th>
+          <th class="num">机构总营收</th>
+          <th class="num">技术赋能增量</th>
+          <th class="num">增量净贡献*</th>
+          <th class="num">硬性费率节省</th>
+          <th class="num">年度硬现金收益</th>
+          <th class="num">路径 B 支出</th>
+          <th class="num">硬现金净回报</th>
+          <th class="num">释放工时($28/h)</th>
+          <th class="num">期末现金(月数)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Y1 (2027)</strong></td><td class="num">$840,500</td><td class="num">$50,500</td><td class="num">$23,675</td><td class="num">$1,443</td><td class="num"><strong>$25,118</strong></td><td class="num">$19,048</td><td class="num txt-ok">+$6,070</td><td class="num">273h ($7,644)</td><td class="num">$149,320 (2.29)</td>
+        </tr>
+        <tr>
+          <td><strong>Y2 (2028)</strong></td><td class="num">$1,150,000</td><td class="num">$130,000</td><td class="num">$57,500</td><td class="num">$2,174</td><td class="num"><strong>$59,674</strong></td><td class="num">$23,006</td><td class="num txt-ok">+$36,668</td><td class="num">600h ($16,800)</td><td class="num">$254,430 (2.92)</td>
+        </tr>
+        <tr>
+          <td><strong>Y3 (2029)</strong></td><td class="num">$1,600,000</td><td class="num">$215,000</td><td class="num">$96,250</td><td class="num">$2,799</td><td class="num"><strong>$99,049</strong></td><td class="num">$29,076</td><td class="num txt-ok">+$69,973</td><td class="num">800h ($22,400)</td><td class="num">$417,337 (3.48)</td>
+        </tr>
+        <tr>
+          <td><strong>Y4 (2030)</strong></td><td class="num">$2,250,000</td><td class="num">$310,000</td><td class="num">$138,500</td><td class="num">$3,424</td><td class="num"><strong>$141,924</strong></td><td class="num">$25,076</td><td class="num txt-ok">+$116,848</td><td class="num">900h ($25,200)</td><td class="num">$664,359 (3.98)</td>
+        </tr>
+        <tr>
+          <td><strong>Y5 (2031)</strong></td><td class="num">$2,900,000</td><td class="num">$420,000</td><td class="num">$195,000</td><td class="num">$3,924</td><td class="num"><strong>$198,924</strong></td><td class="num">$13,076</td><td class="num txt-ok">+$185,848</td><td class="num">1,000h ($28,000)</td><td class="num">$1,016,615 (4.79)</td>
+        </tr>
+        <tr class="row-total">
+          <td>五年合计</td><td class="num">$8,740,500</td><td class="num">$1,125,500</td><td class="num">$510,925</td><td class="num">$13,764</td><td class="num">$524,689</td><td class="num">$109,282</td><td class="num txt-ok">+$415,407</td><td class="num">3,573h ($100K)</td><td class="num">$1,016,615</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="grid-2">
+      <div class="card" style="padding: 8.5px 11px;">
+        <div class="card-title" style="margin-bottom: 4px;">保守压力测试（Conservative）五年核心汇总 <span class="pill pill-warn">最严苛检验</span></div>
+        <ul class="clean">
+          <li><strong>压力假设：</strong>内生净利率压至 <strong>6.0%</strong>、增量学费贡献率压至 <strong>25%</strong>、转化增量仅取基准 ~50%，且假设全额支出 $109,282 不触发延迟。</li>
+          <li><strong>五年结果：</strong>总营收 $5,329,200 → 硬现金总收益 <strong>$232,939</strong> → 净硬现金回报 <strong>+$123,657（113.2% ROI，25.3 个月回本）</strong>；含 2,695 小时释放工时总经济回报 <strong>+$199,117（182.2% ROI，13.7 个月回本）</strong>。</li>
+          <li><strong>流动性铁证：</strong>Y1 末现金仍增至 <strong>$126,161</strong>（2.09 月），Y3 达 <strong>$252,727（3.12 月）</strong>，Y5 达 <strong>$496,198（4.68 月）</strong>。</li>
+        </ul>
+      </div>
+      <div class="card-gold" style="padding: 8.5px 11px;">
+        <div class="card-title" style="margin-bottom: 4px; color: var(--forest-deep);">CFO 级核算诚实度铁律（Audit-Ready Rigor）</div>
+        <ul class="clean">
+          <li><strong>*增量边际贡献法：</strong>绝不把总学费当利润！仅按 <strong>35%（基准）/ 25%（保守）</strong>净贡献率计入（已扣除 65%–75% 边际师资与耗材）；捐赠按 95% 计入。</li>
+          <li><strong>工时不入现金余额：</strong>$28/小时协调员释放工时仅计入经济总值，绝不虚增银行现金。</li>
+          <li><strong>零虚构加项：</strong>NJDPA/COPPA 罚金规避与 Zelle/RMB 护利（$85.5K–$114K）全部移出 ROI 分子；零引用未经证实的“AI 3x–4x 提速”口号。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card-dark" style="padding: 8.5px 12px; display: flex; justify-content: space-between; align-items: center; gap: 14px;">
+      <div style="font-size: 8.1px; color: rgba(255,255,255,0.92); line-height: 1.46;">
+        <strong style="color: var(--gold-light);">双情景总结：</strong> 无论增长遵循基准轨道（Y5 总营收 $2.90M、现金 $1.02M）还是遭遇近半速保守压力（Y5 总营收 $1.42M、现金 $496K），本组合方案均在 <strong>第 3 年前实现 3+ 个月运营现金安全垫</strong>，且五年纯硬现金回报均显著为正（<strong>113.2% – 380.1% ROI</strong>）。
+      </div>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>Ahalearning Inc. (501(c)(3)) · 程序化校验五年财务回报与现金储备模型</span>
+    <span class="ftr-page">PAGE 07 / 08</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 8: MILESTONE 1 AGENTIC ASSEMBLY & PLAYWRIGHT SENTINEL ==================== -->
+<section class="page page-inner">
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="sec-num">Section 07 · Milestone 1 Execution Blueprint (Weeks 1–6)</div>
+      <h1>Milestone 1：六周全智能体合规装配与 Playwright 哨兵门禁</h1>
+    </div>
+    <div class="hdr-right">总预算封顶 $14,500（工程 $11K + 律所 $3.5K）<br />5 隔离工作树 · 4 道强制人工 STOP 门禁</div>
+  </div>
+
+  <div class="content" style="gap: 9px;">
+    <!-- Bespoke Vector SVG 5-Worktree & 4 HARD STOP GATE DAG -->
+    <div class="card" style="padding: 9px 11px;">
+      <div class="card-title" style="margin-bottom: 5px;">
+        <span><code>personal-harness</code> 五工作树并行装配与四道不可绕过人工 <code>HARD STOP GATE</code> 拓扑</span>
+        <span class="pill pill-danger">D-* 契约级联校验</span>
+      </div>
+      <svg viewBox="0 0 710 170" width="100%" height="164">
+        <defs>
+          <marker id="mArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#12382C" />
+          </marker>
+          <marker id="mStop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#AD2E2E" />
+          </marker>
+        </defs>
+
+        <!-- W1 -->
+        <rect x="4" y="42" width="98" height="82" rx="6" fill="#FFFFFF" stroke="#12382C" stroke-width="1.2" />
+        <rect x="4" y="42" width="98" height="18" rx="6" fill="#12382C" />
+        <text x="53" y="54" text-anchor="middle" fill="#E8D4A2" font-size="7.3" font-weight="700">W1 · wt-counsel-pack</text>
+        <text x="11" y="72" fill="#43554E" font-size="7">• 核验官方 990 PDF</text>
+        <text x="11" y="84" fill="#43554E" font-size="7">• 抓 Sawyer 像素 HAR</text>
+        <text x="11" y="96" fill="#43554E" font-size="7">• 汇编 5 大法务议题</text>
+        <text x="11" y="108" fill="#43554E" font-size="7">• 发出 §312.8(c) 函</text>
+
+        <line x1="102" y1="83" x2="117" y2="83" stroke="#AD2E2E" stroke-width="1.5" marker-end="url(#mStop)" />
+
+        <!-- H1 STOP GATE -->
+        <rect x="119" y="34" width="76" height="98" rx="6" fill="#FDF2F2" stroke="#AD2E2E" stroke-width="1.6" />
+        <text x="157" y="48" text-anchor="middle" fill="#AD2E2E" font-size="7.4" font-weight="800">HARD STOP H1</text>
+        <text x="157" y="61" text-anchor="middle" fill="#17211E" font-size="7.2" font-weight="700">外部持牌律师</text>
+        <text x="157" y="72" text-anchor="middle" fill="#17211E" font-size="7.2" font-weight="700">书面签核</text>
+        <text x="157" y="87" text-anchor="middle" fill="#43554E" font-size="6.7">D-LEGAL-001~003</text>
+        <text x="157" y="99" text-anchor="middle" fill="#43554E" font-size="6.7">实体 / NJDPA / VPC</text>
+        <text x="157" y="111" text-anchor="middle" fill="#43554E" font-size="6.7">14+ 导师合规裁决</text>
+        <text x="157" y="124" text-anchor="middle" fill="#AD2E2E" font-size="6.6" font-weight="700">Week 2 入口</text>
+
+        <!-- Fan-out to W2, W3, W4 -->
+        <path d="M195 83 L210 83 L210 27 L223 27" fill="none" stroke="#12382C" stroke-width="1.3" marker-end="url(#mArr)" />
+        <line x1="195" y1="83" x2="223" y2="83" stroke="#12382C" stroke-width="1.3" marker-end="url(#mArr)" />
+        <path d="M195 83 L210 83 L210 139 L223 139" fill="none" stroke="#12382C" stroke-width="1.3" marker-end="url(#mArr)" />
+
+        <!-- W2 -->
+        <rect x="225" y="4" width="144" height="47" rx="5" fill="#FFFFFF" stroke="#12382C" stroke-width="1.1" />
+        <text x="232" y="17" fill="#12382C" font-size="7.4" font-weight="700">W2 · wt-umbrella-web (W2–W4)</text>
+        <text x="232" y="29" fill="#43554E" font-size="6.9">Cloudflare 统一主站 · 深林绿+暖金视觉</text>
+        <text x="232" y="41" fill="#43554E" font-size="6.9">清 404 &amp; /admin/ 泄露 · 律师定稿法务页</text>
+
+        <!-- W3 -->
+        <rect x="225" y="59" width="144" height="48" rx="5" fill="#FBF6EA" stroke="#C69E4B" stroke-width="1.2" />
+        <text x="232" y="72" fill="#8C6318" font-size="7.4" font-weight="700">W3 · wt-sawyer-pay (W2–W4)</text>
+        <text x="232" y="84" fill="#43554E" font-size="6.9">Sawyer 零像素隔离 + Brighter Bee/英中</text>
+        <text x="232" y="96" fill="#43554E" font-size="6.9">Zeffy $0 捐赠 + /payment 30秒收据→QB</text>
+
+        <!-- W4 -->
+        <rect x="225" y="115" width="144" height="48" rx="5" fill="#FFFFFF" stroke="#12382C" stroke-width="1.1" />
+        <text x="232" y="128" fill="#12382C" font-size="7.4" font-weight="700">W4 · wt-lp-rescue (W2–W4)</text>
+        <text x="232" y="140" fill="#43554E" font-size="6.8">除 LP noindex / Site Title / 死链</text>
+        <text x="232" y="152" fill="#43554E" font-size="6.8">清 [...] 括号 · VPC 录像 · 修协议页</text>
+
+        <!-- Fan-in to H2 -->
+        <path d="M369 27 L381 27 L381 83 L393 83" fill="none" stroke="#AD2E2E" stroke-width="1.3" />
+        <line x1="369" y1="83" x2="393" y2="83" stroke="#AD2E2E" stroke-width="1.4" marker-end="url(#mStop)" />
+        <path d="M369 139 L381 139 L381 83 L393 83" fill="none" stroke="#AD2E2E" stroke-width="1.3" />
+
+        <!-- H2 STOP GATE -->
+        <rect x="395" y="38" width="74" height="90" rx="6" fill="#FDF2F2" stroke="#AD2E2E" stroke-width="1.6" />
+        <text x="432" y="52" text-anchor="middle" fill="#AD2E2E" font-size="7.3" font-weight="800">HARD STOP H2</text>
+        <text x="432" y="65" text-anchor="middle" fill="#17211E" font-size="7.1" font-weight="700">资金账户绑定</text>
+        <text x="432" y="79" text-anchor="middle" fill="#43554E" font-size="6.7">Zeffy 501(c)(3)</text>
+        <text x="432" y="90" text-anchor="middle" fill="#43554E" font-size="6.7">Zelle / RMB 码</text>
+        <text x="432" y="101" text-anchor="middle" fill="#43554E" font-size="6.7">$1 闭环 + QB</text>
+        <text x="432" y="117" text-anchor="middle" fill="#AD2E2E" font-size="6.6" font-weight="700">Week 4 核验</text>
+
+        <line x1="469" y1="83" x2="483" y2="83" stroke="#12382C" stroke-width="1.4" marker-end="url(#mArr)" />
+
+        <!-- W5 Sentinel -->
+        <rect x="485" y="38" width="102" height="90" rx="6" fill="#0B241C" />
+        <text x="536" y="52" text-anchor="middle" fill="#E8D4A2" font-size="7.3" font-weight="700">W5 · compliance-sentinel</text>
+        <text x="492" y="67" fill="#FFFFFF" font-size="6.8">Playwright 6 大套件：</text>
+        <text x="492" y="79" fill="#C9DDD4" font-size="6.7">✓ 零广告/再营销网络请求</text>
+        <text x="492" y="90" fill="#C9DDD4" font-size="6.7">✓ 零 noindex / Site Title</text>
+        <text x="492" y="101" fill="#C9DDD4" font-size="6.7">✓ 零 [...] 占位符 / 死链</text>
+        <text x="492" y="112" fill="#C9DDD4" font-size="6.7">✓ 报名/Zeffy/收据冒烟</text>
+
+        <line x1="587" y1="83" x2="601" y2="83" stroke="#AD2E2E" stroke-width="1.4" marker-end="url(#mStop)" />
+
+        <!-- H3 + H4 + LIVE stacked cleanly -->
+        <rect x="603" y="14" width="103" height="44" rx="5" fill="#FDF2F2" stroke="#AD2E2E" stroke-width="1.4" />
+        <text x="654" y="27" text-anchor="middle" fill="#AD2E2E" font-size="7.2" font-weight="800">HARD STOP H3</text>
+        <text x="654" y="39" text-anchor="middle" fill="#17211E" font-size="6.8">哨兵 100% 绿灯 +</text>
+        <text x="654" y="50" text-anchor="middle" fill="#17211E" font-size="6.8">零像素 HAR 归档</text>
+
+        <line x1="654" y1="58" x2="654" y2="68" stroke="#AD2E2E" stroke-width="1.3" marker-end="url(#mStop)" />
+
+        <rect x="603" y="70" width="103" height="42" rx="5" fill="#FDF2F2" stroke="#AD2E2E" stroke-width="1.4" />
+        <text x="654" y="83" text-anchor="middle" fill="#AD2E2E" font-size="7.2" font-weight="800">HARD STOP H4</text>
+        <text x="654" y="95" text-anchor="middle" fill="#17211E" font-size="6.8">批准低峰 DNS 切换</text>
+        <text x="654" y="106" text-anchor="middle" fill="#17211E" font-size="6.8">(TTL 300s 5分回滚)</text>
+
+        <line x1="654" y1="112" x2="654" y2="122" stroke="#166847" stroke-width="1.3" marker-end="url(#mArr)" />
+
+        <rect x="603" y="124" width="103" height="36" rx="5" fill="#ECF7F2" stroke="#166847" stroke-width="1.5" />
+        <text x="654" y="138" text-anchor="middle" fill="#166847" font-size="7.5" font-weight="800">WEEK 6 LIVE</text>
+        <text x="654" y="151" text-anchor="middle" fill="#12382C" font-size="6.7">周度 Cron + .trellis 手册</text>
+      </svg>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">NJDPA A5328 像素隔离双层纵深防线 <span class="pill pill-ok">绝对零泄露</span></div>
+        <ul class="clean">
+          <li><strong>第一层（源头关闭 · W1）：</strong>审计 Sawyer <code>location_id[]=47110</code> 跟踪开关，并发函要求永久禁用 <code>AW-664739890</code> / <code>AW-832588953</code> 与 GTM。</li>
+          <li><strong>第二层（零泄露架构兜底 · 默认落地）：</strong>在所有面向儿童浏览的课程页全面撤除直接嵌入的第三方广告 iframe，改为托管于 <code>ahalearninginc.org</code> 本身的<strong>原生零追踪静态课表卡片</strong>（由单一 JSON 驱动，协调员 2 分钟可改），点击报名弹出律师审定的<strong>家长/监护人专属结账交接提示</strong>后跳转 Sawyer——即便厂商擅自更新脚本，主域仍 100% 绝对零广告网络请求！</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Playwright 哨兵六大自动化阻断规则 <span class="pill pill-forest">PR + 周巡检</span></div>
+        <ul class="clean">
+          <li><strong>Suite A（零广告像素）：</strong>拦截全部 <code>page.on('request')</code>，命中 <code>googleadservices</code> / <code>doubleclick</code> / <code>rmkt</code> / <code>AW-664739890</code> / <code>facebook</code> / <code>tiktok</code> 即刻阻断。</li>
+          <li><strong>Suite B/C（SEO 与法务卫生）：</strong>阻断任何 <code>noindex</code>、<code>"Site Title"</code>、<code>2023</code> 过时版权、<code>[e.g.,</code> / <code>[Insert</code> 模板括号及卡死 <code>"Loading files"</code> 的 <code>/agreements</code>。</li>
+          <li><strong>Suite D/E（死链与转化冒烟）：</strong>阻断 <code>href: null/#</code> 主按钮、4xx/5xx 资源、<code>info@learninginc.org</code> 错拼、<code>/admin/analytics/</code> 泄露，并验 Brighter Bee 实时报名、Zeffy 捐赠与收据表单。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card-gold" style="padding: 8.5px 11px;">
+        <div class="card-title" style="margin-bottom: 4px; color: var(--forest-deep);">外部持牌律师 $3,500 委托五问清单</div>
+        <ul class="clean">
+          <li><strong>1. Brighter Bee 实体归属：</strong>纯 501(c)(3) 项目 vs. 独立商业 LLC（锁定 COPPA 管辖）。</li>
+          <li><strong>2. NJDPA A5328 处置：</strong>删去隐私 § 5.2.6 广告共享条款，审定家长外链结账过场提示。</li>
+          <li><strong>3. 录像授权与留存：</strong>定稿 K–12 100% 录像 VPC 同意书、有限留存 TTL、退费与 Photo Release。</li>
+          <li><strong>4. 14+ 未成年导师：</strong>裁决合规模式（志愿+奖学金 / 持证 W-2 / 18+ 独立承包商底线）。</li>
+          <li><strong>5. FERPA 未来边界：</strong>确认当前非适用，并给出 Y3–Y4 公立校合作法律触发清单。</li>
+        </ul>
+      </div>
+      <div class="card-dark" style="padding: 8.5px 11px;">
+        <div class="card-title" style="margin-bottom: 4px;">董事会首日（Day-1）即可启动的四项清单</div>
+        <ul class="clean" style="color: rgba(255,255,255,0.9);">
+          <li style="color: rgba(255,255,255,0.9);"><strong style="color: #E8D4A2;">1. 核验财务原件：</strong>提供官方 FY2023–FY2025 IRS Form 990 PDF 与最新银行余额，同步刷新模型期初现金。</li>
+          <li style="color: rgba(255,255,255,0.9);"><strong style="color: #E8D4A2;">2. 资产主权归位：</strong>开通机构 1Password Nonprofit，统一纳管 GoDaddy / Wix / WP / Sawyer / Acuity / PayPal 超管权限。</li>
+          <li style="color: rgba(255,255,255,0.9);"><strong style="color: #E8D4A2;">3. 委聘外部律所：</strong>批准 $3,500 专款，第 1 周递交 <code>wt-counsel-pack</code> 证据包与 3 份厂商 <code>§ 312.8(c)</code> 函。</li>
+          <li style="color: rgba(255,255,255,0.9);"><strong style="color: #E8D4A2;">4. 确认 $14,500 封顶：</strong>授权启动 Milestone 1 六周装配，严守 $60,000 现金底线与四道 <code>HARD STOP</code> 门禁。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Compact 6-Week Execution & Rollback Ribbon -->
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 16.6%;">Week 1 · 证据与委聘</th>
+          <th style="width: 16.6%;">Week 2 · H1 放行</th>
+          <th style="width: 16.6%;">Week 3 · 并行装配</th>
+          <th style="width: 16.6%;">Week 4 · H2 资金验</th>
+          <th style="width: 16.6%;">Week 5 · H3 哨兵绿</th>
+          <th style="width: 17%;">Week 6 · H4 切流</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>核 990 PDF、收归 1Password、导 HAR、发律师包与厂商函</td>
+          <td>律师签核 D-LEGAL-001~003；通过 <strong>H1</strong>；启动 W2/W3/W4</td>
+          <td>主站、Sawyer 全目录与像素隔离、Zeffy、收据表单、LP 急救</td>
+          <td>$1 真实闭环验证 + QB CSV 导入；通过 <strong>H2</strong>；启哨兵首扫</td>
+          <td>清零缺陷、Acuity 并行对账演练、协调员培训；通过 <strong>H3</strong></td>
+          <td>T-48h TTL=300s；过 <strong>H4</strong> 切流；5 分钟回滚就绪 + 开 Cron</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="ftr">
+    <span>Ahalearning Inc. (501(c)(3)) · Milestone 1 全智能体合规装配执行总览 · 完</span>
+    <span class="ftr-page">PAGE 08 / 08</span>
+  </div>
+</section>
+
+</body>
+</html>

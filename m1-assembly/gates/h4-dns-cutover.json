@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "gate_id": "H4",
+  "gate_name": "HARD STOP GATE H4 — Owner Authorization for Zero-Downtime Production DNS Cutover",
+  "task_slug": "12-19-aha-learning-m1-assembly",
+  "owner_workstream": "W5 (wt-compliance-sentinel)",
+  "decision_ref": "D-OPS-001",
+  "status": "PENDING_OWNER_DNS_APPROVAL",
+  "blocks_production_deploy": true,
+  "allows_staging_assembly": true,
+  "enforcement_policy": {
+    "staging": "PERMITTED — Cloudflare Pages preview deployments and local Playwright Sentinel verification may run freely prior to DNS cutover.",
+    "production": "HARD BLOCKED — Modifying production GoDaddy A/CNAME records for ahalearninginc.org is programmatically halted by compliance-sentinel/scripts/check-release-gates.mjs until H1, H2, and H3 are verified, status == 'APPROVED_FOR_DNS_CUTOVER', blocks_production_deploy == false, all required_preconditions are VERIFIED, and President Lin Chen signs owner_signoff_record."
+  },
+  "target_dns_cutover": {
+    "primary_domain": "ahalearninginc.org",
+    "secondary_domains_monitored": [
+      "brighterbeeacad.com",
+      "learningpeers.net"
+    ],
+    "legacy_host": "GoDaddy Website Builder 8.0 (retained read-only for 30 days post-cutover)",
+    "target_host": "Cloudflare Pages (static edge + /api/receipt Pages Function)",
+    "recommended_window": "Sunday 21:00 ET (off-peak low-traffic window)",
+    "target_ttl_seconds": 300,
+    "rollback_rto_seconds": 300,
+    "runbook_ref": "aha-learning-5yr/m1-assembly/ops-handoff/01-dns-cutover-and-rollback-runbook.md"
+  },
+  "required_preconditions": {
+    "upstream_gates_h1_h2_h3_green": {
+      "status": "PENDING",
+      "description": "HARD STOP GATES H1 (External Licensed Counsel sign-off), H2 (Owner $1 payment & QuickBooks 6-Class binding), and H3 (Playwright 6-Suite Sentinel 100% green staging proof with zero ad-tech requests) are all complete.",
+      "h1_approved": false,
+      "h2_verified": false,
+      "h3_staging_pass_100_pct": true,
+      "verified_at": null
+    },
+    "t_minus_48h_ttl_300s": {
+      "status": "PENDING",
+      "description": "At T-48 hours before cutover, lower GoDaddy DNS A/CNAME TTL for ahalearninginc.org (and www) to 300 seconds and confirm propagation via dig ahalearninginc.org.",
+      "ttl_seconds_verified": null,
+      "dig_verification_output_ref": null,
+      "verified_at": null
+    },
+    "godaddy_zone_and_30day_snapshot": {
+      "status": "PENDING",
+      "description": "Export complete GoDaddy DNS Zone file backup to Ahalearning Inc. 1Password Nonprofit vault and confirm GoDaddy Website Builder 8.0 legacy site stays intact as a 30-day read-only rollback snapshot.",
+      "zone_backup_archived_in_1password": false,
+      "zone_backup_sha256": null,
+      "legacy_godaddy_30day_retention_confirmed": false,
+      "verified_at": null
+    },
+    "five_minute_rollback_drill": {
+      "status": "PENDING",
+      "description": "Rehearse and verify the 5-minute DNS rollback procedure (exact original GoDaddy A/CNAME values pre-staged and ready to restore within 300s if any P0 defect occurs).",
+      "rollback_records_staged": false,
+      "drill_completed_by": null,
+      "verified_at": null
+    },
+    "onepassword_nonprofit_superadmin_handoff": {
+      "status": "PENDING",
+      "description": "Confirm 100% of domain and SaaS super-admin credentials reside in Ahalearning Inc.'s organization-owned 1Password Nonprofit vault (zero personal contractor lock-in).",
+      "vault_accounts_verified": {
+        "godaddy_dns": false,
+        "cloudflare_pages": false,
+        "github_org_repo": false,
+        "sawyer_for_business": false,
+        "zeffy_nonprofit": false,
+        "techsoup_quickbooks_online_plus": false,
+        "course_pod": false
+      },
+      "verified_at": null
+    },
+    "post_cutover_t_plus_1h_plan": {
+      "status": "PENDING",
+      "description": "Schedule immediate T+1h live production Playwright Sentinel run (Suites A–F) with zero-ad-tech HAR archival plus $1 live Zeffy donation & /payment receipt smoke verification.",
+      "t_plus_1h_operator": null,
+      "har_archive_destination": "Ahalearning Inc. Compliance Vault (Google Workspace + 1Password Nonprofit)",
+      "verified_at": null
+    },
+    "acuity_parallel_run_retention": {
+      "status": "PENDING",
+      "description": "Confirm Brighter Bee Acuity (brighterbeeacad.as.me) remains read-only/parallel for 1 full enrollment cohort until 100% order and 10% sibling discount reconciliation completes before cancelling ($324/yr savings).",
+      "parallel_run_playbook_ref": "aha-learning-5yr/m1-assembly/payments-qb/acuity-parallel-run-playbook.md",
+      "acuity_kept_parallel_confirmed": false,
+      "verified_at": null
+    }
+  },
+  "owner_signoff_record": {
+    "president_name": "Lin Chen",
+    "operations_coordinator_name": null,
+    "cutover_window_et": null,
+    "cutover_window_utc": null,
+    "rollback_owner_name": null,
+    "signed_authorization_ref": null,
+    "approved_at": null
+  },
+  "unlock_protocol": {
+    "summary": "Only the President (Lin Chen) of Ahalearning Inc. may authorize production DNS cutover and unlock HARD STOP GATE H4 after H1, H2, and H3 are verified and T-48h TTL=300s + backup + rollback drill are complete. Engineering agents are strictly prohibited from self-approving H4.",
+    "steps": [
+      "1. Confirm H1 (External Counsel sign-off), H2 (Owner $1 payment & QuickBooks binding), and H3 (Playwright 6-Suite Sentinel 100% green staging proof) are all unlocked.",
+      "2. At T-48h, execute Section 1 of ops-handoff/01-dns-cutover-and-rollback-runbook.md: lower GoDaddy DNS TTL to 300s, export the full Zone file backup, and confirm dig propagation.",
+      "3. Verify all 7 super-admin accounts are stored in Ahalearning Inc.'s 1Password Nonprofit vault and complete the 5-minute rollback readiness check.",
+      "4. Update decisions/decision-register.json (D-OPS-001) to status 'APPROVED_BY_OWNER' with signed_at timestamp.",
+      "5. Update this manifest (gates/h4-dns-cutover.json): mark all 7 required_preconditions 'VERIFIED', populate owner_signoff_record, set status to 'APPROVED_FOR_DNS_CUTOVER', and set blocks_production_deploy to false.",
+      "6. Run node aha-learning-5yr/m1-assembly/compliance-sentinel/scripts/check-release-gates.mjs and confirm Exit Code 0 before updating production DNS records.",
+      "7. At T+1h post-cutover, run BASE_URL=https://ahalearninginc.org RECORD_HAR=1 npx playwright test, archive the zero-ad-tech HAR proof, and update gates/h3-sentinel-evidence.json production_post_cutover_status to 'PASS_100_PERCENT'."
+    ]
+  }
+}
