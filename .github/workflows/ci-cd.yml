@@ -1,0 +1,313 @@
+name: Aha Learning CI/CD Pipeline
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions: {}
+
+env:
+  CF_SEND_TELEMETRY: 'false'
+
+jobs:
+  verify-and-build:
+    name: verify-and-build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Verify 5-Year Financial & TCO Model
+        run: python3 scripts/verify_financial_model.py > /dev/null
+
+      - name: Run TechSoup QuickBooks 6-Class CSV Unit Tests
+        run: node m1-assembly/payments-qb/test_qb_export.mjs
+
+      - name: Run 6-Suite Local Staging Compliance Sentinel (386 Assertions)
+        run: node m1-assembly/compliance-sentinel/scripts/run-local-sentinel.mjs
+
+      - name: Verify HARD STOP GATES H1-H4 Release Enforcer (Staging Lock Integrity)
+        run: node m1-assembly/compliance-sentinel/scripts/check-release-gates.mjs --expect-blocked
+
+      - name: Build Cloudflare Worker & Static Assets
+        run: npx cf build
+
+      - name: Validate Prebuilt Cloudflare Worker Output (Dry Run)
+        run: npx cf deploy --prebuilt --dry-run
+
+      - name: Upload Immutable Cloudflare Build Output
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloudflare-build-output
+          path: .cloudflare/output
+          include-hidden-files: true
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: Build Cloudflare Preview Output (PR Only)
+        if: github.event_name == 'pull_request'
+        env:
+          CLOUDFLARE_PREVIEW_BUILD: 'true'
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          npx cf build
+          npx cf previews deploy --prebuilt --preview-name "pr-${PR_NUMBER}" --dry-run
+
+      - name: Upload Immutable Cloudflare Preview Build Output (PR Only)
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloudflare-preview-build-output
+          path: .cloudflare/output
+          include-hidden-files: true
+          retention-days: 1
+          if-no-files-found: error
+
+  playwright-chromium:
+    name: playwright-chromium
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: m1-assembly/compliance-sentinel
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install Playwright Dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Install Chromium Browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Run 6-Suite Chromium Playwright Compliance Sentinel
+        env:
+          START_LOCAL_SERVER: '1'
+          BASE_URL: 'http://127.0.0.1:8788'
+        run: npx playwright test
+
+      - name: Upload Playwright Sentinel Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-sentinel-artifacts-${{ github.run_id }}
+          path: m1-assembly/compliance-sentinel/artifacts
+          retention-days: 14
+          if-no-files-found: ignore
+
+  pr-preview:
+    name: pr-preview
+    needs:
+      - verify-and-build
+      - playwright-chromium
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    concurrency:
+      group: pr-preview-${{ github.event.pull_request.number }}
+      cancel-in-progress: false
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Download Prebuilt Cloudflare Preview Output
+        uses: actions/download-artifact@v4
+        with:
+          name: cloudflare-preview-build-output
+          path: .cloudflare/output
+
+      - name: Deploy Ephemeral PR Preview to Cloudflare Workers
+        id: deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          PREVIEW_NAME="pr-${PR_NUMBER}"
+          if ! npx cf previews deploy --prebuilt --preview-name "$PREVIEW_NAME" > preview_stdout.json 2> preview_stderr.log; then
+            cat preview_stderr.log >&2
+            cat preview_stdout.json >&2 || true
+            exit 1
+          fi
+          cat preview_stderr.log >&2
+          cat preview_stdout.json
+
+          PREVIEW_URL="$(node --input-type=module -e '
+            import fs from "node:fs";
+            const stdout = fs.readFileSync("preview_stdout.json", "utf8");
+            const stderr = fs.readFileSync("preview_stderr.log", "utf8");
+            let url = "";
+            try {
+              const parsed = JSON.parse(stdout);
+              const candidates = [
+                ...(Array.isArray(parsed.preview_urls) ? parsed.preview_urls : []),
+                ...(Array.isArray(parsed.deployment_urls) ? parsed.deployment_urls : []),
+              ].filter((u) => typeof u === "string" && u.startsWith("https://"));
+              url = candidates.find((u) => u.includes(".workers.dev")) || candidates[0] || "";
+            } catch (_) {}
+            if (!url) {
+              const combined = `${stdout}\n${stderr}`;
+              const matches = combined.match(/https:\/\/[A-Za-z0-9.-]+\.workers\.dev/g) || [];
+              url = matches[0] || "";
+            }
+            if (!url) {
+              url = `https://pr-${process.env.PR_NUMBER}-aha-learning.ahalearning-inc.workers.dev`;
+            }
+            process.stdout.write(url.replace(/\/+$/, ""));
+          ')"
+
+          echo "preview_name=${PREVIEW_NAME}" >> "$GITHUB_OUTPUT"
+          echo "preview_url=${PREVIEW_URL}" >> "$GITHUB_OUTPUT"
+          echo "Deployed Cloudflare PR Preview: ${PREVIEW_URL}"
+
+      - name: Run Post-Deploy Live Smoke Verification
+        env:
+          PREVIEW_URL: ${{ steps.deploy.outputs.preview_url }}
+        run: node scripts/post-deploy-smoke.mjs "$PREVIEW_URL"
+
+      - name: Create or Update Sticky PR Preview Comment
+        uses: actions/github-script@v7
+        env:
+          PREVIEW_NAME: ${{ steps.deploy.outputs.preview_name }}
+          PREVIEW_URL: ${{ steps.deploy.outputs.preview_url }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const issueNumber = context.issue.number;
+            const marker = '<!-- aha-learning-pr-preview -->';
+            const previewName = process.env.PREVIEW_NAME;
+            const previewUrl = process.env.PREVIEW_URL;
+            const sha = context.payload.pull_request?.head?.sha || context.sha;
+            const shortSha = sha.slice(0, 7);
+            const runUrl = `${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`;
+
+            const body = [
+              marker,
+              '### Cloudflare Workers PR Preview — Ready',
+              '',
+              '![Post-Deploy Smoke](https://img.shields.io/badge/post--deploy%20smoke-PASS-2ea44f)',
+              '',
+              '| Field | Value |',
+              '|---|---|',
+              `| **Live Preview URL** | ${previewUrl} |`,
+              `| **Preview Name** | \`${previewName}\` |`,
+              `| **Commit SHA** | \`${shortSha}\` (\`${sha}\`) |`,
+              `| **Verification** | Financial model + QB 6-Class + 386-assertion Sentinel + Chromium Playwright Suites A-F + Live Edge Smoke PASS |`,
+              `| **Workflow Run** | [View GitHub Actions run](${runUrl}) |`,
+              '',
+              '_This ephemeral preview is automatically deleted by `pr-preview-cleanup.yml` when the PR is closed or merged._',
+            ].join('\n');
+
+            const { data: comments } = await github.rest.issues.listComments({
+              owner,
+              repo,
+              issue_number: issueNumber,
+              per_page: 100,
+            });
+
+            const existing = comments.find(
+              (comment) => typeof comment.body === 'string' && comment.body.includes(marker)
+            );
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner,
+                repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number: issueNumber,
+                body,
+              });
+            }
+
+  deploy-staging:
+    name: deploy-staging
+    needs:
+      - verify-and-build
+      - playwright-chromium
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    environment:
+      name: staging
+      url: https://aha-learning.ahalearning-inc.workers.dev
+    concurrency:
+      group: deploy-staging
+      cancel-in-progress: false
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Download Prebuilt Cloudflare Build Output
+        uses: actions/download-artifact@v4
+        with:
+          name: cloudflare-build-output
+          path: .cloudflare/output
+
+      - name: Deploy Prebuilt Worker to Cloudflare Staging
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx cf deploy --prebuilt
+
+      - name: Run Post-Deploy Live Smoke Verification
+        run: node scripts/post-deploy-smoke.mjs https://aha-learning.ahalearning-inc.workers.dev

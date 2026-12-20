@@ -11,9 +11,11 @@
     "deploy:dry-run": "cf deploy --dry-run",
     "sentinel": "node m1-assembly/compliance-sentinel/scripts/run-local-sentinel.mjs",
     "gates:check": "node m1-assembly/compliance-sentinel/scripts/check-release-gates.mjs --expect-blocked",
+    "smoke:post-deploy": "node scripts/post-deploy-smoke.mjs",
     "test:qb": "node m1-assembly/payments-qb/test_qb_export.mjs",
     "test:finance": "python3 scripts/verify_financial_model.py",
-    "verify:all": "npm run test:finance && npm run test:qb && npm run sentinel && npm run gates:check"
+    "verify:all": "npm run test:finance && npm run test:qb && npm run sentinel && npm run gates:check",
+    "verify:production": "npm run test:finance && npm run test:qb && npm run sentinel && node m1-assembly/compliance-sentinel/scripts/check-release-gates.mjs"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0",

@@ -1,0 +1,82 @@
+name: Promote Production (H1-H4 Hard-Gated)
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_gates_cleared:
+        description: 'Enter true to confirm HARD STOP GATES H1, H2, H3, and H4 are all cleared for custom-domain production release'
+        required: true
+        default: 'false'
+        type: string
+
+permissions: {}
+
+env:
+  CF_SEND_TELEMETRY: 'false'
+
+concurrency:
+  group: promote-production
+  cancel-in-progress: false
+
+jobs:
+  promote-production:
+    name: promote-production
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://ahalearninginc.org
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # Step 1: Strictly enforce HARD STOP GATES H1-H4 WITHOUT --expect-blocked.
+      # Hard-fails (exit 1) while ANY of H1, H2, H3, or H4 remains open.
+      - name: Enforce HARD STOP GATES H1-H4 (Strict Production Mode)
+        run: node m1-assembly/compliance-sentinel/scripts/check-release-gates.mjs
+
+      - name: Verify Explicit Operator Gate Confirmation
+        env:
+          CONFIRM_GATES_CLEARED: ${{ inputs.confirm_gates_cleared }}
+        run: |
+          if [ "$CONFIRM_GATES_CLEARED" != "true" ]; then
+            echo "::error::Production promotion aborted: confirm_gates_cleared must be 'true'."
+            exit 1
+          fi
+
+      - name: Install dependencies
+        run: npm ci
+
+      # Runs financial model, QB 6-Class tests, 386-assertion sentinel, and strict H1-H4 gate check
+      # (instead of staging-only verify:all which invokes --expect-blocked).
+      - name: Run Full Production Verification Suite
+        run: npm run verify:production
+
+      - name: Build Cloudflare Worker & Static Assets
+        run: npx cf build
+
+      - name: Validate Prebuilt Cloudflare Worker Output (Dry Run)
+        run: npx cf deploy --prebuilt --dry-run
+
+      - name: Deploy Prebuilt Worker to Cloudflare Production
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx cf deploy --prebuilt
+
+      - name: Run Post-Deploy Live Production Smoke Verification
+        env:
+          TARGET_URL: ${{ vars.SENTINEL_TARGET_URL || 'https://ahalearninginc.org' }}
+        run: node scripts/post-deploy-smoke.mjs "$TARGET_URL"

@@ -1,0 +1,157 @@
+name: Weekly Live Compliance Sentinel
+
+on:
+  schedule:
+    # Weekly Sunday 02:00 ET (07:00 UTC)
+    - cron: '0 7 * * 0'
+  workflow_dispatch:
+    inputs:
+      target_url:
+        description: 'Optional override URL (defaults to repo var SENTINEL_TARGET_URL or Cloudflare Workers staging URL)'
+        required: false
+        default: ''
+        type: string
+
+permissions: {}
+
+env:
+  CF_SEND_TELEMETRY: 'false'
+
+concurrency:
+  group: weekly-live-sentinel
+  cancel-in-progress: false
+
+jobs:
+  live-compliance-sentinel:
+    name: live-compliance-sentinel
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    defaults:
+      run:
+        working-directory: m1-assembly/compliance-sentinel
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Resolve Sentinel Target URL
+        id: target
+        env:
+          INPUT_TARGET_URL: ${{ inputs.target_url }}
+          VAR_TARGET_URL: ${{ vars.SENTINEL_TARGET_URL }}
+        run: |
+          TARGET_URL="${INPUT_TARGET_URL:-${VAR_TARGET_URL:-https://aha-learning.ahalearning-inc.workers.dev}}"
+          TARGET_URL="${TARGET_URL%/}"
+          echo "url=${TARGET_URL}" >> "$GITHUB_OUTPUT"
+          echo "Live Compliance Sentinel target URL: ${TARGET_URL}"
+
+      - name: Install Playwright Dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Install Chromium Browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Run 6-Suite Live Chromium Compliance Sentinel (with HAR Audit)
+        env:
+          BASE_URL: ${{ steps.target.outputs.url }}
+          RECORD_HAR: '1'
+          START_LOCAL_SERVER: '0'
+        run: npx playwright test
+
+      - name: Archive 90-Day Compliance Reports & Zero-Ad-Tech HAR Evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-compliance-sentinel-${{ github.run_id }}
+          path: m1-assembly/compliance-sentinel/artifacts
+          retention-days: 90
+          if-no-files-found: ignore
+
+      - name: Open or Update Deduplicated compliance-p0 Alert Issue
+        if: failure()
+        uses: actions/github-script@v7
+        env:
+          TARGET_URL: ${{ steps.target.outputs.url }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const labelName = 'compliance-p0';
+            const marker = '<!-- aha-learning-compliance-p0 -->';
+            const targetUrl = process.env.TARGET_URL || 'https://aha-learning.ahalearning-inc.workers.dev';
+            const runUrl = `${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`;
+            const timestamp = new Date().toISOString();
+
+            try {
+              await github.rest.issues.getLabel({ owner, repo, name: labelName });
+            } catch (err) {
+              if (err.status === 404) {
+                await github.rest.issues.createLabel({
+                  owner,
+                  repo,
+                  name: labelName,
+                  color: 'b60205',
+                  description: 'P0 NJDPA/COPPA/Conversion Compliance Sentinel regression',
+                });
+              } else {
+                throw err;
+              }
+            }
+
+            const body = [
+              marker,
+              '## P0 Live Compliance Sentinel Failure — Aha Learning Inc.',
+              '',
+              `- **Target URL:** ${targetUrl}`,
+              `- **Failed Workflow Run:** ${runUrl}`,
+              `- **Trigger:** \`${context.eventName}\``,
+              `- **Detected At (UTC):** \`${timestamp}\``,
+              '- **Response Runbook:** `m1-assembly/ops-handoff/04-sentinel-alert-response-guide.md`',
+              '',
+              'Review the 90-day Playwright report and `njdpa-zero-adtech-audit.har` artifact attached to the failed workflow run.',
+            ].join('\n');
+
+            const { data: openIssues } = await github.rest.issues.listForRepo({
+              owner,
+              repo,
+              state: 'open',
+              labels: labelName,
+              per_page: 50,
+            });
+
+            const existing = openIssues.find(
+              (issue) => !issue.pull_request && typeof issue.body === 'string' && issue.body.includes(marker)
+            );
+
+            if (existing) {
+              await github.rest.issues.update({
+                owner,
+                repo,
+                issue_number: existing.number,
+                body,
+              });
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number: existing.number,
+                body: `Live Compliance Sentinel failure recurred at \`${timestamp}\` against ${targetUrl} — [inspect failed run](${runUrl}).`,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner,
+                repo,
+                title: '[P0 Compliance Sentinel] Live NJDPA/Conversion Regression Detected',
+                body,
+                labels: [labelName],
+              });
+            }

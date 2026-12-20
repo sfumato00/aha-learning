@@ -8,5 +8,6 @@ dist/
 .env.*
 !.env.example
 m1-assembly/compliance-sentinel/node_modules/
+m1-assembly/compliance-sentinel/artifacts/
 m1-assembly/compliance-sentinel/playwright-report/
 m1-assembly/compliance-sentinel/test-results/

@@ -1,0 +1,54 @@
+name: PR Preview Cleanup
+
+on:
+  pull_request:
+    types:
+      - closed
+
+permissions: {}
+
+env:
+  CF_SEND_TELEMETRY: 'false'
+
+jobs:
+  cleanup-preview:
+    name: cleanup-preview
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Delete Ephemeral Cloudflare PR Preview
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set +e
+          PREVIEW_NAME="pr-${PR_NUMBER}"
+          OUTPUT="$(npx cf previews delete "$PREVIEW_NAME" --worker aha-learning --force 2>&1)"
+          STATUS=$?
+          set -e
+          echo "$OUTPUT"
+          if [ "$STATUS" -eq 0 ]; then
+            echo "Successfully deleted Cloudflare preview: ${PREVIEW_NAME}"
+            exit 0
+          fi
+          if echo "$OUTPUT" | grep -qiE '(404|not found|10025|does not exist|no preview)'; then
+            echo "Cloudflare preview ${PREVIEW_NAME} not found (already cleaned or never deployed); exiting cleanly."
+            exit 0
+          fi
+          echo "::error::Failed to delete Cloudflare preview ${PREVIEW_NAME} (exit ${STATUS})."
+          exit "$STATUS"
